@@ -1,5 +1,3 @@
-**[[HOME|Home]] » [[NetTools|nettools]] » Transit Manager**
-
 # Overview
 
 TRMG2 contains a generalized transit manager. Given a list of project IDs, it

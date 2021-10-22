@@ -1,5 +1,3 @@
-**[[HOME|Home]] » [[NetTools|nettools]] » Roadway Manager**
-
 ## Intro
 In TRMG2, highway projects are managed using a master network and a list of
 project IDs to include in each scenario.  When a scenario is being created, the
