@@ -29,7 +29,7 @@ Find it in the TRMG2 drop down menu:
 
 TRMG2 -> Utilities -> Fixed OD Assignment
 
-![UI](images/roadway_manager/project_list_location.png)
+![UI](images/fixed_od_assignment/ui.png)
 
 - Use the browse button and select a scenario that has been run through the full
   model.
