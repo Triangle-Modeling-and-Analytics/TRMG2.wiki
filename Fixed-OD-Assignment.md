@@ -17,11 +17,11 @@ converged travel demand. This is done using the Fixed OD Assignment utility.
 
 ## Create a new scenario
 
-Create a new scenario following the [[scenario creation
-guide|Scenario-Creation]]. This scenario should look almost the same as a
-scenario you have already fully run, but it may have an extra project included
-or you might make manual changes in the roadway network after the automated
-creation.
+Create a new scenario following the 
+[[scenario creation guide|Scenario-Creation]]. This scenario should look almost 
+the same as a scenario you have already fully run, but it may have an extra
+project included or you might make manual changes in the roadway network after
+the automated creation.
 
 ## Using the tool
 
