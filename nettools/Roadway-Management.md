@@ -71,3 +71,41 @@ closures, the project lanes fields contain -99.  If the project is included in
 the scenario, the -99 lane information will cause the link to be removed. New
 location projects have -99 base lane attribute information.  This way, the links
 are removed unless the project is selected for that scenario.
+
+## Turn Penalties
+
+Turn penalties are used to penalize or prohibit entirely vehicle flows in the
+model that cannot (or are not) made in the real world. For example, as freeway
+congestion increases, the model send vehicles down off ramps and back up the
+on ramp to make use of the excess capacity. A turn penalty is often employed
+to prevent this movement.
+
+However, turn penalties are stored in a separate file and are not visible when
+looking at the link layer. In addition, the turn penalties are based on link
+IDs. These link IDs can change over time as people edit the master link layer,
+and they will often forget to check/update turn penalties. Because of this,
+the preferred approach is to use link geography to prevent flows. This way,
+when future editors are working on the layer, it is clear what the restrictions
+are.
+
+An example of this is shown below. The US-1 / I-40 interchange near Crossroads
+have auxillary lanes that are used by vehicles exiting and entering the
+freeway. In the real world, it is physically possible for cars to use those
+lanes for through travel, but no meaningful volume does so. The image below
+shows how the TRMG2 link layer is modified to reflect this without using
+turn penalties. Vehicles can follow the red or green paths, but they cannot
+travel directly through the interchange on the auxillary lane as the red and
+green paths do not intersect at a node.
+
+![Interchange 2](images/roadway_manager/turnpen1.png)
+
+A second example is shown below at the interchange of US 70 and NC 540 in Brier
+Creek. Again, an auxillary exists and technically could be used for through
+trips. In the model, there is a small disconnect between the red and green
+links. This preserves the look of the link layer but prevents flow. (If the
+appearance is not important, the red link could be removed entirely.)
+
+![Interchange 2](images/roadway_manager/turnpen1.png)
+
+In nearly every case, turn penalties can be avoided with by editing the
+link layer.
