@@ -107,5 +107,5 @@ appearance is not important, the red link could be removed entirely.)
 
 ![Interchange 2](images/roadway_manager/turnpen2.png)
 
-In nearly every case, turn penalties can be avoided with by editing the
+In nearly every case, turn penalties can be avoided by editing the
 link layer.
