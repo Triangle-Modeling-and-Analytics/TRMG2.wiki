@@ -4,6 +4,20 @@ TRMG2 is written entirely in GISDK using the native flowchart interface in
 TransCAD. As a consequence, model installation is as simple as opening the
 trmg2.model file.
 
+## TransCAD and Computer Info
+
+TRMG2 was built to run in TransCAD 9 build 32765.
+
+Caliper achieved the best run times running on the latest (as of 2022) Dell
+machines with 12-th gen Intel CPUs.
+
+**Dell XPS Desktop 8950**
+- 12th Gen Intel(R) Core(TM) i9-12900K processor (16-Core, 30MB Cache, 3.2GHz to 5.2GHz )
+- Performance CPU liquid cooling (optional)
+- 64GB DDR5, 2x 32GB, at 4400MHz
+- 2TB M.2 PCIe NVMe Solid State Drive
+- Windows 11 Pro (this is key for optimum performance)
+
 ## Downloading the model
 
 The model can be downloaded in two ways:
