@@ -105,7 +105,7 @@ trips. In the model, there is a small disconnect between the red and green
 links. This preserves the look of the link layer but prevents flow. (If the
 appearance is not important, the red link could be removed entirely.)
 
-![Interchange 2](images/roadway_manager/turnpen1.png)
+![Interchange 2](images/roadway_manager/turnpen2.png)
 
 In nearly every case, turn penalties can be avoided with by editing the
 link layer.
