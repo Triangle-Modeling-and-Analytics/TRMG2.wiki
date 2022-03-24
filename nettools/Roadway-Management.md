@@ -67,7 +67,7 @@ the model takes a second pass of the network.  If any link has -99 lanes in both
 directions it is removed.
 
 Knowing this, coding road closures or new-location projects is simple.  For road
-closures, the project lanes fields contain -99.  If the project is included in
+closures, the project lane fields contain -99.  If the project is included in
 the scenario, the -99 lane information will cause the link to be removed. New
 location projects have -99 base lane attribute information.  This way, the links
 are removed unless the project is selected for that scenario.
