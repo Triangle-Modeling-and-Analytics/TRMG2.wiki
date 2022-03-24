@@ -76,7 +76,7 @@ are removed unless the project is selected for that scenario.
 
 Turn penalties are used to penalize or prohibit entirely vehicle flows in the
 model that cannot (or are not) made in the real world. For example, as freeway
-congestion increases, the model send vehicles down off ramps and back up the
+congestion increases, the model might send vehicles down off ramps and back up the
 on ramp to make use of the excess capacity. A turn penalty is often employed
 to prevent this movement.
 
