@@ -100,7 +100,7 @@ green paths do not intersect at a node.
 ![Interchange 2](images/roadway_manager/turnpen1.png)
 
 A second example is shown below at the interchange of US 70 and NC 540 in Brier
-Creek. Again, an auxillary exists and technically could be used for through
+Creek. Again, an auxillary lane exists and technically could be used for through
 trips. In the model, there is a small disconnect between the red and green
 links. This preserves the look of the link layer but prevents flow. (If the
 appearance is not important, the red link could be removed entirely.)
