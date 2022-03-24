@@ -57,7 +57,7 @@ value will remain 2.
 
 There are multiple sets project fields (e.g. p1ID, p2ID, p3ID). These are to
 accomomdate links with overlapping projects. If the p1 fields are filled with
-attributes of the A121 project, then project A121 attributes can be placed in
+attributes of the A121 project, then project A122 attributes can be placed in
 the p2 fields. If you include both A121 and A122 in the same scenario, the one
 listed last in RoadwayProjectList.csv will be used.
 
