@@ -89,7 +89,7 @@ when future editors are working on the layer, it is clear what the restrictions
 are.
 
 An example of this is shown below. The US-1 / I-40 interchange near Crossroads
-have auxillary lanes that are used by vehicles exiting and entering the
+has auxillary lanes that are used by vehicles exiting and entering the
 freeway. In the real world, it is physically possible for cars to use those
 lanes for through travel, but no meaningful volume does so. The image below
 shows how the TRMG2 link layer is modified to reflect this without using
