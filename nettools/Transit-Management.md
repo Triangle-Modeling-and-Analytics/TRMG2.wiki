@@ -12,7 +12,7 @@ The scenario route is then created by drawing a route along the path of
 scenario nodes.
 
 In future year scenarios, areas of the highway network can look very different
-than the base year. For example, a road where a bus ran in the base year may
+from the base year. For example, a road where a bus ran in the base year may
 be closed. This tool will find a new shortest path between the stops that
 haven't changed.
 
@@ -50,6 +50,9 @@ columns (as in the picture below), empty cells simply mean that the master
 attribute will be used.
 
 ![](images/transit_manager/transitprojectlist2.png)
+
+Note on mode codes: see the 'Mode_ID' field in networks/transit_mode_table.csv
+to see which integer mode codes line up with which tranit types.
 
 ## rts_creation_results.csv
 

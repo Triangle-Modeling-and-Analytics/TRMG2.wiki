@@ -11,7 +11,7 @@ converged travel demand. This is done using the Fixed OD Assignment utility.
   persons.
 - Changes in the transit network require a new model run to update modal
   choices.
-- Large changes in the roadway network (that might effect destination choice
+- Large changes in the roadway network (that might affect destination choice
   decisions) require a full model run. For example, a new alternative with many
   new projects included.
 
