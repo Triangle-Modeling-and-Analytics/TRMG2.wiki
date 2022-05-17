@@ -19,6 +19,8 @@ TRMG2 -> Utilities -> Merge Tool
 - Polygon layer: defines a subarea of the link layer to update. DCHC and CAMPO
   layers are provided for convenience, but any custom polygon can be used, as
   well.
+- Create Map: optional button. Creates a map of all three layers to assist in
+  review before performing the merge.
 
 If you are unsure of the extent of the changes between two layers, you can use
 the diff tool to highlight differences (TRMG2 -> Utilities -> Diff Tool).
