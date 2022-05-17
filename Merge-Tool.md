@@ -14,8 +14,8 @@ TRMG2 -> Utilities -> Merge Tool
 
 ### Input
 
-- Original master layer: The layer to update.
-- New master layer: the layer that contains updated links.
+- Original Layer: The link layer to update.
+- New Layer: the layer that contains updated links.
 - Polygon layer: defines a subarea of the link layer to update. DCHC and CAMPO
   layers are provided for convenience, but any custom polygon can be used, as
   well.
