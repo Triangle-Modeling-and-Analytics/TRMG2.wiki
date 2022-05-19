@@ -1,0 +1,53 @@
+This is a page of acronyms found in the model. These are often used to shorten
+file, field, or matrix core names.
+
+## Market Segments
+
+- v0: zero-vehicle
+- ilvi: income-low; vehicle-insufficient
+- ilvs: income-low; vehicle-sufficient
+- ihvi: income-high; vehicle-insufficient
+- ihvs: income-high; vehicle-sufficient
+
+## Transit
+
+Transit networks/skims/assignment files have the following pattern:
+[access mode]_[primary mode])
+
+- Access Mode
+  - w: walk
+  - pnr: park and ride
+  - knr: kiss and ride
+- Primary Mode
+  - lb: local bus
+  - eb: express bus
+  - cr: commuter rail
+  - lr: light rail
+  - brt: bus rapid transit
+
+## Trip Types
+
+Trip types have the following pattern:
+
+[tour type]\_[homebased]\_[purpose]\_[duration]
+
+- TourType
+  - W: Work
+  - N: Non-work
+- Homebased
+  - H: Home-based (one trip end at home)
+  - N: Non-home-based
+- Purpose
+  - Work tours:
+    - W: Work
+    - WR: Work related (e.g. a delivery)
+    - EK12: Escort child to school
+    - O: Other
+  - Non-work tours:
+    - K12: school (K-12)
+    - OME: Maintenance, shopping, dining
+    - OMED: Medical
+- Duration
+  - Long: Activity above 30 minutes
+  - Short: Activity below 30 minutes
+  - All: Long and short durations (meaning duration was not used to stratify)
