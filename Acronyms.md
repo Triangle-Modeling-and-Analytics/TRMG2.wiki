@@ -47,6 +47,7 @@ Trip types have the following pattern:
     - K12: school (K-12)
     - OME: Maintenance, shopping, dining
     - OMED: Medical
+    - OD: Other / discretionary (all other trips)
 - Duration
   - Long: Activity above 30 minutes
   - Short: Activity below 30 minutes
