@@ -35,8 +35,8 @@ Trip types have the following pattern:
   - W: Work
   - N: Non-work
 - Homebased
-  - H: Home-based (one trip end at home)
-  - N: Non-home-based
+  - HB: Home-based (one trip end at home)
+  - NH: Non-home-based
 - Purpose
   - Work tours:
     - W: Work
