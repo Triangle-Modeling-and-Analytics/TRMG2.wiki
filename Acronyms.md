@@ -25,6 +25,16 @@ Transit networks/skims/assignment files have the following pattern:
   - lr: light rail
   - brt: bus rapid transit
 
+## Other Modes
+
+- SOV: Single-occupancy vehicle
+- HOV2: High-occupancy vehicle (2 passengers)
+- HOV3: High-occupancy vehicle (3+ passengers)
+- Auto Pay (Uber/Lyft/Taxi)
+- CV: commercial vehicle
+- SUT: Single-unit trucks
+- MUT: Multi-unit trucks
+
 ## Trip Types
 
 Trip types have the following pattern:
@@ -51,3 +61,4 @@ Trip types have the following pattern:
   - Long: Activity above 30 minutes
   - Short: Activity below 30 minutes
   - All: Long and short durations (meaning duration was not used to stratify)
+
