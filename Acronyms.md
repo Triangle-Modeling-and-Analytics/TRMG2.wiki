@@ -45,8 +45,8 @@ Trip types have the following pattern:
   - W: Work
   - N: Non-work
 - Homebased
-  - H: Home-based (one trip end at home)
-  - N: Non-home-based
+  - HB: Home-based (one trip end at home)
+  - NH: Non-home-based
 - Purpose
   - Work tours:
     - W: Work
@@ -57,6 +57,7 @@ Trip types have the following pattern:
     - K12: school (K-12)
     - OME: Maintenance, shopping, dining
     - OMED: Medical
+    - OD: Other / discretionary (all other trips)
 - Duration
   - Long: Activity above 30 minutes
   - Short: Activity below 30 minutes
