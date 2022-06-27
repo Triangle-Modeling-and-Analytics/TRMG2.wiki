@@ -18,6 +18,8 @@ TRMG2 -> Utilities -> Update SE Data
 - Original SE: The original se data file. This is used to calculate county
   control totals. Is not modified by the tool.
 - New SE: new se data where some zones have been modified. Is modified by the tool.
+- Base SE: Optional argument. If provided, only the growth since the base year
+  is modified (no zone will have less than base year se data).
 - TAZ Layer: defaults to the master TAZ layer. The TAZ layer is not modified,
   and is only used to lookup the county for each zone.
 - Update: performs the adjustment
