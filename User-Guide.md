@@ -1,5 +1,5 @@
 <div id="model-steps" class="section level1">
-<h1>Model Steps</h1>
+<h1>4 Model Step Details</h1>
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
