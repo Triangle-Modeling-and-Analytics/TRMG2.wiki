@@ -108,7 +108,7 @@ None of the input files are modified. Instead, a new geographic file is created
 in a "merge_tool" folder in the same directory as the original layer. Review
 the results before deciding to replace the original link layer.
 
-#Scenario comparison tool
+# Scenario comparison tool
 
 The scenario comparison tool allows you to quickly generate maps and reports that show differences between two previously-run scenarios. With the model flowchart open, find the tool in the TRMG2 dropdown menu:
 
