@@ -4,7 +4,7 @@
 <thead>
 <tr>
 <th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
-Sub-step
+Sub-step (rsc file)
 </th>
 <th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
 Brief Explanation
@@ -25,7 +25,7 @@ Output Files
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Create Initial Output Files
+Create Initial Output Files (01 - CreateScenario.rsc)
 </td>
 <td style="text-align:left;">
 Scenario folder structure and geographic files are produced.
@@ -39,7 +39,7 @@ scenario network, routes, TAZs
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Network Calculators
+Network Calculators (02 - NetworkCalculations.rsc)
 </td>
 <td style="text-align:left;">
 Initial network calculations (capacity and speed); network and SE data
@@ -57,7 +57,7 @@ prepared line layers, networks and skims
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Accessibility
+Accessibility (03 - Accessibility.rsc)
 </td>
 <td style="text-align:left;">
 Calculates accessibility measures: Gini-Simpson Diversity Index,
@@ -73,7 +73,7 @@ modified SE data, accessibiity skims
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Population Synthesis
+Population Synthesis (04 - PopulationSynthesis.rsc)
 </td>
 <td style="text-align:left;">
 Calculates popsyn marginals from ACS data using disaggregate curves for
@@ -95,7 +95,7 @@ synthesized HHs, synthesized population
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Home-based Productions
+Home-based Productions (05 - ResidentProductions.rsc)
 </td>
 <td style="text-align:left;">
 Household and person data are modified to create seniors, children,
@@ -113,7 +113,7 @@ resident trip productions by time of day within scenario_se.bin
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Airport
+Airport (Airport.rsc)
 </td>
 <td style="text-align:left;">
 Simple airport model that generates and distributes airport trips. Mode
@@ -130,7 +130,7 @@ periods = 12 matrices)
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-University
+University (University.rsc)
 </td>
 <td style="text-align:left;">
 Separate model that generates and distributes university trips by 6
@@ -146,7 +146,7 @@ university_trips (x 4 time periods = 4 matrices)
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Externals
+Externals (External Models.rsc)
 </td>
 <td style="text-align:left;">
 Model that generates and distributes EE, IE and EI trips.
@@ -161,7 +161,7 @@ ie_pa_trips.mtx, ie_od_trips.mtx
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Commercial Vehicles
+Commercial Vehicles (Commercial Vehicles.rsc)
 </td>
 <td style="text-align:left;">
 Applies a basic QRFM approach with Ps = As and GM trip distribution.
@@ -180,7 +180,7 @@ cv_gravity (x 4 time periods = 4 matrices)
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-NonMotorized Choice
+NonMotorized Choice (06 - NonMotorized.rsc)
 </td>
 <td style="text-align:left;">
 Vehicles per adult, income per person, and age variables are calculated.
@@ -200,7 +200,7 @@ files) nm_gravity matrix
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-NM Distribution
+NM Distribution (06 - NonMotorized.rsc)
 </td>
 <td style="text-align:left;">
 Trips are aggregated to TAZs and a gravity model is applied using walk
@@ -215,7 +215,7 @@ NA
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-NM Time-of-Day
+NM Time-of-Day (06 - NonMotorized.rsc)
 </td>
 <td style="text-align:left;">
 The trip table is split into NM trips by TOD using the same TOD factors.
@@ -234,7 +234,7 @@ NA
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Aggregation to Zones
+Aggregation to Zones (07 - Aggregation.rsc)
 </td>
 <td style="text-align:left;">
 Up to this point the models are disaggregate (by persons and/or HHs). At
@@ -250,7 +250,7 @@ scenario_se.bin
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Time of Day Split
+Time of Day Split (08 - Time of Day.rsc)
 </td>
 <td style="text-align:left;">
 TOD factors get applied to resident HB models. The remainder of the
@@ -270,7 +270,7 @@ resident trip productions by TOD in scenario_se.bin
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Roadway Skims
+Roadway Skims (10 - Skimming.rsc)
 </td>
 <td style="text-align:left;">
 A skim matrix for the highway network is created which includes
@@ -287,7 +287,7 @@ output
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Transit Skims
+Transit Skims (10 - Skimming.rsc)
 </td>
 <td style="text-align:left;">
 Skims for each transit mode and access mode by TOD are created.
@@ -307,7 +307,7 @@ output
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Parking Probabilities
+Parking Probabilities (11 - Parking.rsc)
 </td>
 <td style="text-align:left;">
 Auto travelers parking location and mode (walk or transit) from parking
@@ -324,7 +324,7 @@ output
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Mode Probabilities
+Mode Probabilities (12 - Mode Choice.rsc)
 </td>
 <td style="text-align:left;">
 Aggregate mode choice probabilities between zonal pairs are calculated.
@@ -339,7 +339,7 @@ output
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Destination Probabilities
+Destination Probabilities (13 - Destination Choice.rsc)
 </td>
 <td style="text-align:left;">
 Jobs are split into high- and low-earning and then destination choice
@@ -355,7 +355,7 @@ output
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Application of Probabilities
+Application of Probabilities (13 - Destination Choice.rsc)
 </td>
 <td style="text-align:left;">
 A destination choice matrix by trip purpose and TOD is created.
@@ -375,7 +375,7 @@ output_matrices
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-NHB Generation by Mode
+NHB Generation by Mode (14 - NHB Models.rsc)
 </td>
 <td style="text-align:left;">
 NHB trips based on HB trip attraction ends are generated.
@@ -389,7 +389,7 @@ nhb_dir + “/generation.bin”
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-NHB Destination Choice
+NHB Destination Choice (14 - NHB Models.rsc)
 </td>
 <td style="text-align:left;">
 The destination choice models for NHB purposes are run.
@@ -410,7 +410,7 @@ trips
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Airport MC
+Airport MC (Airport.rsc)
 </td>
 <td style="text-align:left;">
 Airport trips are generated and distributed.
@@ -425,7 +425,7 @@ Airport trips production in SE table, airport_pa_trips.mtx
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-University DC &amp; MC
+University DC &amp; MC (University.rsc)
 </td>
 <td style="text-align:left;">
 University trips are generated and distributed by mode and TOD.
@@ -440,7 +440,7 @@ Productions and attractions added to SE table, university_**.mtx
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Commercial Vehicles DC
+Commercial Vehicles DC (Commercial Vehicles.rsc)
 </td>
 <td style="text-align:left;">
 CV trips are generated and distributed.
@@ -459,7 +459,7 @@ cv trip generation in SE table
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Create Assignment Matrices
+Create Assignment Matrices (16 - Create Assignment Matrices.rsc)
 </td>
 <td style="text-align:left;">
 Four TOD matrices for HB, NHB, Airport and University trips are
@@ -477,7 +477,7 @@ trip_conservation.csv
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Pre Assignment
+Pre Assignment (17 - Roadway Assignment.rsc)
 </td>
 <td style="text-align:left;">
 Network check to see if HOV lanes exist. If present, HOV lanes will be
@@ -492,7 +492,7 @@ n/a
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-AM/MD/PM/NT Assignment
+AM/MD/PM/NT Assignment (17 - Roadway Assignment.rsc)
 </td>
 <td style="text-align:left;">
 Assigns trips in four TOD matrices to the roadway network in parallel
@@ -507,7 +507,7 @@ scenario_links and net_TOD_mode.net
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Post Assignment
+Post Assignment (17 - Roadway Assignment.rsc)
 </td>
 <td style="text-align:left;">
 Updates congested travel time on the route network, bus speeds, and
@@ -527,7 +527,7 @@ scenario_links, skim_sov/hov_TOD.mtx
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Convergence
+Convergence (17 - Roadway Assignment.rsc)
 </td>
 <td style="text-align:left;">
 Calculates %RMSE for each zonal pair on SOV/HOV TOD matrices used in
@@ -549,7 +549,7 @@ avg_skim_TOD_Purp_hov/sov.mtx
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Peak Hour Roadway Assignment
+Peak Hour Roadway Assignment (17 - Roadway Assignment.rsc)
 </td>
 <td style="text-align:left;">
 Assigns peak hour volumes of the PM period (pkhr factor = .39) to one
@@ -569,7 +569,7 @@ pmpk_hr_assn.bin, od_veh_trips_PM_PKHR.mtx
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Create Transit Matrices
+Create Transit Matrices (18 - Transit Assignment.rsc)
 </td>
 <td style="text-align:left;">
 Creates matrices including airport, NHB, university and external transit
@@ -584,7 +584,7 @@ trip_matrices
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Run Transit Assignment
+Run Transit Assignment (18 - Transit Assignment.rsc)
 </td>
 <td style="text-align:left;">
 Assigns combined transit matrix files to transit network and route
@@ -604,7 +604,7 @@ FlowTable, OnOff, TransitLinkFlows, WalkFlow
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Maps
+Maps (19 - Summaries.rsc)
 </td>
 <td style="text-align:left;">
 Creates maps that show count difference; speed by TOD; VOC by TOD for
@@ -619,7 +619,7 @@ output_summaries
 </tr>
 <tr>
 <td style="text-align:left;padding-left: 2em;" indentlevel="1">
-Calibration Reports
+Calibration Reports (19 - Summaries.rsc)
 </td>
 <td style="text-align:left;">
 Creates summary reports that show model results.
