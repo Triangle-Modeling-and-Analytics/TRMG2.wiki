@@ -2659,17 +2659,15 @@ bike, w_lb, walk
 <h1>Trip Details</h1>
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
-<thead>
-<tr>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;font-size: 20px;">
-Trip Purpose
-</th>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;font-size: 20px;">
-Description
-</th>
-</tr>
-</thead>
 <tbody>
+<tr>
+<td style="text-align:left;">
+<strong>Trip Purpose</strong>
+</td>
+<td style="text-align:left;">
+<strong>Description</strong>
+</td>
+</tr>
 <tr>
 <td style="text-align:left;">
 N_HB_K12
@@ -3047,21 +3045,21 @@ commuter rail
 </tbody>
 </table>
 </div>
+
 <div id="new-scenario" class="section level1">
 <h1>New Scenario</h1>
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
-<thead>
-<tr>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;font-size: 20px;">
-Question
-</th>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;font-size: 20px;">
-What is the general procedure to create a new scenario?
-</th>
-</tr>
-</thead>
+
 <tbody>
+<tr>
+<td style="text-align:left;">
+<strong>Question</strong>
+</td>
+<td style="text-align:left;">
+<strong>What is the general procedure to create a new scenario?</strong>
+</td>
+</tr>
 <tr>
 <td style="text-align:left;">
 1
@@ -3130,10 +3128,10 @@ In the upper menu, choose ‘TRMG2’ and ‘Create Scenario’
 </tr>
 <tr>
 <td style="text-align:left;font-weight: bold;font-size: 20px;">
-Question
+<strong>Question</strong>
 </td>
 <td style="text-align:left;font-weight: bold;font-size: 20px;">
-Any other helpful tips and tricks when creating scenarios?
+<strong>Any other helpful tips and tricks when creating scenarios?</strong>
 </td>
 </tr>
 <tr>
@@ -3178,10 +3176,10 @@ opened and totals are checked.
 </tr>
 <tr>
 <td style="text-align:left;font-weight: bold;font-size: 20px;">
-Question
+<strong>Question</strong>
 </td>
 <td style="text-align:left;font-weight: bold;font-size: 20px;">
-What are helpful network coding tips and tricks?
+<strong>What are helpful network coding tips and tricks?</strong>
 </td>
 </tr>
 <tr>
@@ -3352,10 +3350,10 @@ ramp.
 </tr>
 <tr>
 <td style="text-align:left;font-weight: bold;font-size: 20px;">
-Question
+<strong>Question</strong>
 </td>
 <td style="text-align:left;font-weight: bold;font-size: 20px;">
-What are helpful transit route system coding tips and tricks?
+<strong>What are helpful transit route system coding tips and tricks?</strong>
 </td>
 </tr>
 <tr>
@@ -3440,44 +3438,3 @@ and this only happens during the Create Scenario step.
 
 
 
-
-</div>
-
-<script>
-
-// add bootstrap table styles to pandoc tables
-function bootstrapStylePandocTables() {
-  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
-}
-$(document).ready(function () {
-  bootstrapStylePandocTables();
-});
-
-
-</script>
-
-<!-- tabsets -->
-
-<script>
-$(document).ready(function () {
-  window.buildTabsets("TOC");
-});
-
-$(document).ready(function () {
-  $('.tabset-dropdown > .nav-tabs > li').click(function () {
-    $(this).parent().toggleClass('nav-tabs-open');
-  });
-});
-</script>
-
-<!-- code folding -->
-<script>
-$(document).ready(function () {
-  window.initializeCodeFolding("hide" === "show");
-});
-</script>
-
-
-
-</body>
-</html>
