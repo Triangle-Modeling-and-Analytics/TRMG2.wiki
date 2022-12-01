@@ -12,7 +12,7 @@ Note: fields are added to the new link layer to track attribute changes
 
   TRMG2 -> Utilities -> Diff Tool
 
-![UI](images/diff_tool/ui.png)
+  ![UI](images/diff_tool/ui.png)
 
 - Input
 
