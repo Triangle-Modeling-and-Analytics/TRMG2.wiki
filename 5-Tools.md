@@ -81,32 +81,32 @@ The master link layer is managed jointly by DCHC MPO and CAMPO. This often
 requires them to make edits at the same time. This tool makes it easier to merge
 those disparate edits back together.
 
-## Using the Tool
+- Using the Tool
 
-Find it in the TRMG2 drop down menu:
+  Find it in the TRMG2 drop down menu:
 
-TRMG2 -> Utilities -> Merge Tool
+  TRMG2 -> Utilities -> Merge Tool
 
-![UI](images/merge_tool/ui.png)
+  ![UI](images/merge_tool/ui.png)
 
-### Input
+- Input
 
-- Original Layer: The link layer to update.
-- New Layer: the layer that contains updated links.
-- Polygon layer: defines a subarea of the link layer to update. DCHC and CAMPO
-  layers are provided for convenience, but any custom polygon can be used, as
-  well.
-- Create Map: optional button. Creates a map of all three layers to assist in
-  review before performing the merge.
+  - Original Layer: The link layer to update.
+  - New Layer: the layer that contains updated links.
+  - Polygon layer: defines a subarea of the link layer to update. DCHC and CAMPO
+    layers are provided for convenience, but any custom polygon can be used, as
+    well.
+  - Create Map: optional button. Creates a map of all three layers to assist in
+    review before performing the merge.
 
-If you are unsure of the extent of the changes between two layers, you can use
-the diff tool to highlight differences (TRMG2 -> Utilities -> Diff Tool).
+  If you are unsure of the extent of the changes between two layers, you can use
+  the diff tool to highlight differences (TRMG2 -> Utilities -> Diff Tool).
 
-### Output
+- Output
 
-None of the input files are modified. Instead, a new geographic file is created
-in a "merge_tool" folder in the same directory as the original layer. Review
-the results before deciding to replace the original link layer.
+  None of the input files are modified. Instead, a new geographic file is created
+  in a "merge_tool" folder in the same directory as the original layer. Review
+  the results before deciding to replace the original link layer.
 
 # Scenario comparison tool
 
@@ -118,25 +118,28 @@ The dialog box will ask you to select the two scenario folders you want to compa
 
 ![image](https://user-images.githubusercontent.com/10221750/195120763-7aaa9840-f6a4-424c-b5db-11a3ead65913.png)
 
-## Outputs
+- Outputs
 
-All outputs are stored in the "New Scenario" folder you selected in a new subfolder called "comparison_outputs". This output folder is created automatically.
+  All outputs are stored in the "New Scenario" folder you selected in a new subfolder called "comparison_outputs". This output folder is created 
+  automatically.
 
-![image](https://user-images.githubusercontent.com/10221750/195121434-7e0e44fb-793d-4e8b-af27-6fa329db3922.png)
+  ![image](https://user-images.githubusercontent.com/10221750/195121434-7e0e44fb-793d-4e8b-af27-6fa329db3922.png)
 
-In that folder are two subfolders.
+  In that folder are two subfolders.
 
-![image](https://user-images.githubusercontent.com/10221750/195121959-027e1fbb-71b7-400d-8830-879826e655a9.png)
+  ![image](https://user-images.githubusercontent.com/10221750/195121959-027e1fbb-71b7-400d-8830-879826e655a9.png)
 
-The folder "maps" contains a number of maps showing the differences of various metrics like input SE data and output link-level metrics.
+  The folder "maps" contains a number of maps showing the differences of various metrics like input SE data and output link-level metrics.
 
-![image](https://user-images.githubusercontent.com/10221750/195123840-a910e57c-d610-4c2e-aa9e-50c7a5885b6a.png)
+  ![image](https://user-images.githubusercontent.com/10221750/195123840-a910e57c-d610-4c2e-aa9e-50c7a5885b6a.png)
 
-The folder "output" is designed to mimic the scenario output folder. For example, the SE Data table is in output/sedata. There is the raw difference table as well as summary tables for the region (and optionally the subarea).
+  The folder "output" is designed to mimic the scenario output folder. For example, the SE Data table is in output/sedata. There is the raw difference 
+  table as well as summary tables for the region (and optionally the subarea).
 
-![image](https://user-images.githubusercontent.com/10221750/195123527-a6800431-e0cf-4cd4-88a0-d36565310c2a.png)
+  ![image](https://user-images.githubusercontent.com/10221750/195123527-a6800431-e0cf-4cd4-88a0-d36565310c2a.png)
 
-This organizational structure was adopted to allow for additional difference metrics/tables to be built over time. Any model output file could be added to the comparison tool in the future, and this way, it will always have an exact location in the "comparison_outputs" folder.
+  This organizational structure was adopted to allow for additional difference metrics/tables to be built over time. Any model output file could be 
+  added to the comparison tool in the future, and this way, it will always have an exact location in the "comparison_outputs" folder.
 
 # Update SE Tool
 
@@ -145,32 +148,31 @@ in several zones while maintaining the county-level totals. This tool facilitate
 that use case by adjusting all non-modified zones to maintain the original
 totals.
 
-## Using the Tool
+- Using the Tool
 
-Find it in the TRMG2 drop down menu:
+  Find it in the TRMG2 drop down menu:
 
-TRMG2 -> Utilities -> Update SE Data
+  TRMG2 -> Utilities -> Update SE Data
 
-![UI](images/se_update_tool/ui.png)
+  ![UI](images/se_update_tool/ui.png)
 
-### Input
+- Input
 
-- Original SE: The original se data file. This is used to calculate county
-  control totals. Is not modified by the tool.
-- New SE: new se data where some zones have been modified. Is modified by the tool.
-- Base SE: Optional argument. If provided, only the growth since the base year
-  is modified (no zone will have less than base year se data).
-- TAZ Layer: defaults to the master TAZ layer. The TAZ layer is not modified,
-  and is only used to lookup the county for each zone.
-- Update: performs the adjustment
+  - Original SE: The original se data file. This is used to calculate county
+    control totals. Is not modified by the tool.
+  - New SE: new se data where some zones have been modified. Is modified by the tool.
+  - Base SE: Optional argument. If provided, only the growth since the base year
+    is modified (no zone will have less than base year se data).
+  - TAZ Layer: defaults to the master TAZ layer. The TAZ layer is not modified,
+    and is only used to lookup the county for each zone.
+  - Update: performs the adjustment
 
-The following fields will be identified and adjusted by the tool as needed:
+  The following fields will be identified and adjusted by the tool as needed:
+    - HH
+    - HH_POP
+    - Employment fields
 
-- HH
-- HH_POP
-- Employment fields
+- Output
 
-### Output
-
-The 'New SE' file is modified by the tool to preserve county-level totals.
+  The 'New SE' file is modified by the tool to preserve county-level totals.
 
