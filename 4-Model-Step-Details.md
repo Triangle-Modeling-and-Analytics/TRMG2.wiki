@@ -24,7 +24,7 @@ Output Files
 </td>
 </tr>
 <tr>
-<td style="text-align:left;padding-left: 2em;" indentlevel="1">
+<td style="text-align:left;">
 Create Initial Output Files (01 - CreateScenario.rsc)
 </td>
 <td style="text-align:left;">
@@ -38,7 +38,7 @@ scenario network, routes, TAZs
 </td>
 </tr>
 <tr>
-<td style="text-align:left;padding-left: 2em;" indentlevel="1">
+<td style="text-align:left;">
 Network Calculators (02 - NetworkCalculations.rsc)
 </td>
 <td style="text-align:left;">
