@@ -6,7 +6,7 @@
 <th width = "10 pixels">
 Sub-step (rsc file)
 </th>
-<th width = "100 pixels">
+<th width = "200 pixels">
 Brief Explanation
 </th>
 <th width = "10 pixels">
