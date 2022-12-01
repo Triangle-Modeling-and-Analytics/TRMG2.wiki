@@ -3,16 +3,16 @@
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th width = "10 pixels">
 Sub-step (rsc file)
 </th>
-<th width = "100%">
+<th width = "100 pixels">
 Brief Explanation
 </th>
-<th width = "10%">
+<th width = "10 pixels">
 Input Files
 </th>
-<th width = "10%">
+<th width = "10 pixels">
 Output Files
 </th>
 </tr>
