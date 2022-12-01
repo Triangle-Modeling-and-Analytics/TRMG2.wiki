@@ -63,3 +63,10 @@ Trip types have the following pattern:
   - Short: Activity below 30 minutes
   - All: Long and short durations (meaning duration was not used to stratify)
 
+## University Trips
+
+- UC1: On Campus
+- UCC: Inter Campus (campus to campus)
+- UCO: Cambus-based-other (campus to other)
+- UNC: Home-based-campus (home to campus)
+- UHO: Home-based-other (home to other)
