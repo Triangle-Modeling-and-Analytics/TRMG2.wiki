@@ -732,13 +732,9 @@ Data Development
 </tr>
 </thead>
 <tbody>
-<tr>
-<td style="text-align:left;font-weight: bold;font-size: 16px;">
+<tr grouplength="3">
+<td colspan = "3"; style="text-align:left;font-weight: bold;font-size: 16px;">
 <strong>Accessibility</strong>
-</td>
-<td style="text-align:left;font-weight: bold;font-size: 16px;">
-</td>
-<td style="text-align:left;font-weight: bold;font-size: 16px;">
 </td>
 </tr>
 <tr>
@@ -765,12 +761,8 @@ Caliper
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>Airport</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -807,12 +799,8 @@ Caliper
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>Assignment</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -829,12 +817,8 @@ Caliper
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>CV</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -868,12 +852,8 @@ TOD factors by CV type.
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>External</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -961,12 +941,8 @@ Zone to zone IEEI transit trips by transit type and period.
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>Networks</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -1041,12 +1017,8 @@ Caliper
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>Resident</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -1539,12 +1511,8 @@ Household survey
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>TAZs</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -1560,12 +1528,8 @@ major roadways, rivers, lakes
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>University</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -1664,12 +1628,8 @@ Brief Description
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>_summaries</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -1884,12 +1844,8 @@ ongoing summary of trips through the generation process
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>airport</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -1923,12 +1879,8 @@ total airport trips by TOD (PA format)
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>assignment</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2041,12 +1993,8 @@ OD format
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>cv</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2060,12 +2008,8 @@ Zone to zone trip matrices for CV, SUT and MUT for four time periods
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>external</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2110,12 +2054,8 @@ IEEI PA trip table
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>networks</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2152,12 +2092,8 @@ locations
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>resident</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2475,12 +2411,8 @@ PA trip table as the results of HB destination choice
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>se_data</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2494,12 +2426,8 @@ zonal model output with 600+ columns
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>skims</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2578,12 +2506,8 @@ times and distances)
 </td>
 </tr>
 <tr>
-<td style="text-align:left;font-weight: bold;">
+<td colspan = "3"; style="text-align:left;font-weight: bold;">
 <strong>tazs</strong>
-</td>
-<td style="text-align:left;font-weight: bold;">
-</td>
-<td style="text-align:left;font-weight: bold;">
 </td>
 </tr>
 <tr>
@@ -2598,12 +2522,8 @@ approaches per sq mi)
 </td>
 </tr>
 <tr>
-<td style="text-align:left;">
+<td colspan = "3"; style="text-align:left;">
 <strong>university</strong>
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
 </td>
 </tr>
 <tr>
