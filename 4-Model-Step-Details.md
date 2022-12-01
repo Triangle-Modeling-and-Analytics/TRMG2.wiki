@@ -9,10 +9,10 @@ Sub-step (rsc file)
 <th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
 Brief Explanation
 </th>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th style="text-align:left;position: sticky; width = 50%; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
 Input Files
 </th>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th style="text-align:left;position: sticky; width = 50%; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
 Output Files
 </th>
 </tr>
