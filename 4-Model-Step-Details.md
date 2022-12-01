@@ -715,7 +715,7 @@ Census, MPOs, TJCOG (CommunityViz)
 </table>
 </div>
 
-<h2>Unodifiable Inputs</h2>
+<h2>Unmodifiable Inputs</h2>
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
@@ -1646,7 +1646,7 @@ University mode choice coefficients for four modes and five trip types
 </div>
 </div>
 
-<h1>Outpus</h1>
+<h1>Outputs</h1>
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
