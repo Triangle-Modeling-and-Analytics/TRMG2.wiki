@@ -6,13 +6,13 @@
 <th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
 Sub-step (rsc file)
 </th>
-<th style="text-align:left;position: sticky; width = 100%; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th width = "100%">
 Brief Explanation
 </th>
-<th style="text-align:left;position: sticky; width = 30%; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th width = "10%">
 Input Files
 </th>
-<th style="text-align:left;position: sticky; width = 30%; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th width = "10%">
 Output Files
 </th>
 </tr>
