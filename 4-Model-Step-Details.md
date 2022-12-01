@@ -9,10 +9,10 @@ Sub-step (rsc file)
 <th width = "200 pixels">
 Brief Explanation
 </th>
-<th width = "10 pixels">
+<th width = "5 pixels">
 Input Files
 </th>
-<th width = "10 pixels">
+<th width = "5 pixels">
 Output Files
 </th>
 </tr>
