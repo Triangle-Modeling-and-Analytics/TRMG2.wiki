@@ -41,28 +41,19 @@ In this file, you can see most of the output zonal-level data. For example:
 
 outputs/_summaries/
 
-This directory contains the most common maps and tables that you will reference.
+This directory contains many useful maps and tables, including:
 
-- V/C Maps
-- Speed maps (often more useful than V/C maps)
-- Link summaries (e.g. congested VMT or VHT by facility type and area type)
+- VOC maps
+- Speed maps (often more useful than VOC maps)
+- Count difference maps
+- Isochrome maps
+- Destination Choice and Mode Choice summaries (useful when comparing two scenarios)
+- Daily parking matrix (helpful given that parking is split over many different matrices and cores)
+- Transit summaries (transit is also split over a large number of files; the summaries - along with the link flows on the link layer - are valuable)
+  Congested cost summaries
+- Link summaries (e.g. congested VMT, VHT and delay by facility type and area type)
 
-There are also summaries of Destination Choice and Mode Choice. While these are
-most often referenced during model calibration, they can be useful when
-comparing two scenarios.
-
-The daily parking matrix is in this directory, which is helpful given that parking
-is split over many different matrices and cores. This is a fast way of seeing
-aggregate parking-related movements.
-
-Finally, transit summaries are in this directory. Like parking, transit
-information is split over a large number of files which are hard to combine
-manually. The summaries in this folder (along with the link flows on the link
-layer), are a valuable resource.
-
-Note: files in the trip_conservation folder were used during model development
-to ensure that trips weren't being lost between model steps. They can be largely
-ignored.
+Note: files in the trip_conservation folder were used during model development to ensure that trips weren't being lost between model steps. They can be largely ignored.
 
 ## Naming conventions
 
