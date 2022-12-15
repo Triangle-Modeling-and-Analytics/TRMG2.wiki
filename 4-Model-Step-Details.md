@@ -6,13 +6,13 @@
 <th width = 20%>
 Sub-step (rsc file)
 </th>
-<th width = 50%>
+<th width = 45%>
 Brief Explanation
 </th>
-<th width = 150%>
+<th width = 20%>
 Input Files
 </th>
-<th width = 150%>
+<th width = 15%>
 Output Files
 </th>
 </tr>
