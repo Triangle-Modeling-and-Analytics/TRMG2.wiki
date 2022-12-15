@@ -338,7 +338,7 @@ output
 </td>
 </tr>
 <tr>
-<td style="text-align:left;padding-left: 2em;" indentlevel="1">
+<td style="text-align:left;">
 Destination Probabilities (13 - Destination Choice.rsc)
 </td>
 <td style="text-align:left;">
