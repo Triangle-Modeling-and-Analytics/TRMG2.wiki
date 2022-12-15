@@ -19,11 +19,12 @@ Transit networks/skims/assignment files have the following pattern:
   - pnr: park and ride
   - knr: kiss and ride
 - Primary Mode
-  - lb: local bus
-  - eb: express bus
-  - cr: commuter rail
-  - lr: light rail
-  - brt: bus rapid transit
+  - lb: local bus (Mode = 2)
+  - eb: express bus (Mode = 3)
+  - brt: bus rapid transit (Mode = 4)
+  - cr: commuter rail (Mode = 5)
+  - lr: light rail (Mode = 6)
+
 
 ## Other Modes
 
