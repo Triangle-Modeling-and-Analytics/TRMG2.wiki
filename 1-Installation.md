@@ -6,7 +6,10 @@ trmg2.model file.
 
 ## TransCAD and Computer Info
 
-TRMG2 was built to run in TransCAD 9 build 32765.
+TRMG2 v1.0 was built to run in TransCAD 9 build 32765. Later versions require different 
+builds (e.g. v1.1 requires 32875). See the release notes for which build is required. 
+Also, if your build of TC is too old, you will see a warning when opening the flow chart
+that tells you which version of TC you need.
 
 Caliper achieved the best run times running on the latest (as of 2022) Dell
 machines with 12-th gen Intel CPUs.
