@@ -200,10 +200,20 @@ opened and totals are checked.
 </tr>
 <tr>
 <td style="text-align:left;">
+4
+</td>
+<td style="text-align:left;">
+Note that Area Type is dynamic. It is a calculated field based on the scenario's SE data and network geography. Apply caution when comparing TAZ area type across multiple scenarios, as the value and designation may change.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
 </td>
 <td style="text-align:left;">
 </td>
 </tr>
+
+
 <tr>
 <td style="text-align:left;font-weight: bold;font-size: 20px;">
 <strong>Question</strong>
@@ -372,6 +382,16 @@ are no HCMType = &lt;91&gt;ramp&lt;92&gt;, and the ramp field =
 ramp.
 </td>
 </tr>
+<tr>
+<td style="text-align:left;">
+14
+</td>
+<td style="text-align:left;">
+A continuous on/off ramp (auxiliary lane) may require special coding. Some examples include: A. I-40 WB from Wade Ave to Harrison Ave (a continuous on/off ramp between the two interchanges that is just over 1 mile) B. I-40 EB from Wade Ave to NC 54 (a continuous on/off ramp between Wade and NC 54). There is an informal agreement with FHWA (in regards to the MTP and AQ) that any auxiliary lane greater than 1 mile should be coded as an extra lane of capacity. Thus any auxiliary lane that is less than 1 mile should not be coded as an extra lane of capacity.
+</td>
+</tr>
+
+
 <tr>
 <td style="text-align:left;">
 </td>
