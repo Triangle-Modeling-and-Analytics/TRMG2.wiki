@@ -219,10 +219,3 @@ last stop.
 Another potential problem is a long express route with limited or no stops in
 the middle of the route. It is possible for the shortest path between stops
 to be a different route than what is coded in the master route.
-
-## Shape Stops
-To address this, the transit manager can make use of a `shape_stop` attribute
-on the master route system. If included in the stop attribute table, any stops
-marked with a 1 will be used to help build the route path, but are then removed.
-In this way, stops can be used as guideposts for the route without providing
-accessibility where none should exist.
