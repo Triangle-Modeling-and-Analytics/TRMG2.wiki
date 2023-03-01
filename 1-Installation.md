@@ -26,7 +26,7 @@ machines with 12-th gen Intel CPUs.
 The model can be downloaded in two ways:
 
 1. Download the model as a zip file from here: [Zip](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/releases)
-2. Clone the open source model repository from here: 
+2. Clone the open source model repository from here: [Repo](https://github.com/Triangle-Modeling-and-Analytics/TRMG2)
 
 The model downloaded from the repository will be the latest official version of
 TRMG2. The model can be cloned or unzipped into any directory you choose.
