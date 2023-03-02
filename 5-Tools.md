@@ -158,14 +158,14 @@ totals.
 
 - Input
 
-  - Original SE: The original se data file. This is used to calculate county
-    control totals. Is not modified by the tool.
-  - New SE: new se data where some zones have been modified. Is modified by the tool.
+  - Original SE: The original SE data file. This is used to calculate county
+    control totals. It is not modified by the tool.
+  - New SE: New SE data where some zones have been modified. It is modified by the tool.
   - Base SE: Optional argument. If provided, only the growth since the base year
     is modified (no zone will have less than base year se data).
-  - TAZ Layer: defaults to the master TAZ layer. The TAZ layer is not modified,
+  - TAZ Layer: Defaults to the master TAZ layer. The TAZ layer is not modified,
     and is only used to lookup the county for each zone.
-  - Update: performs the adjustment
+  - Update: Performs the adjustment.
 
   The following fields will be identified and adjusted by the tool as needed:
     - HH
@@ -176,3 +176,7 @@ totals.
 
   The 'New SE' file is modified by the tool to preserve county-level totals.
 
+- Notes
+
+  Make sure there are no negative values after running this tool. If negative values are 
+  found, manually change these to zeros. This will be fixed in the next model version.
