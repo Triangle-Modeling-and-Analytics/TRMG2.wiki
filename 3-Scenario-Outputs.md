@@ -50,7 +50,7 @@ This directory contains many useful maps and tables, including:
 - Destination Choice and Mode Choice summaries (useful when comparing two scenarios)
 - Daily parking matrix (helpful given that parking is split over many different matrices and cores)
 - Transit summaries (transit is also split over a large number of files; the summaries - along with the link flows on the link layer - are valuable)
-  Congested cost summaries
+- Congested cost summaries
 - Link summaries (e.g. congested VMT, VHT and delay by facility type and area type)
 
 Note: files in the trip_conservation folder were used during model development to ensure that trips weren't being lost between model steps. They can be largely ignored.
