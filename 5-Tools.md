@@ -1,3 +1,39 @@
+# Desire Lines Tool
+
+This tool facilitates the creation of desire line maps that are easy to
+interpret. Desire line maps that show all trips between all zones are difficult
+to use to find meaningful patterns. This tool helps isolate flows to/from
+specific zones or districts and uses aggregation to improve map readability.
+
+- Using the Tool
+
+  - Find it in the TRMG2 drop down menu: 
+  TRMG2 -> Utilities -> Highway Analysis -> Desire Lines
+
+  ![UI](images/desire_lines/pic1.png)
+
+- Input
+  - Origin or Destination
+    - Whether you want to see flows to or from the zones you select.
+  - Aggregation
+    - Whether you want the zones you select to be aggregated to a district or
+    remain separate zones.
+  - Create Selection Set
+    - This opens a map to let you select the zone(s) of interest.
+  - Time of Day
+    - Used to select which time period to view.
+  - Mode
+    - Used to select which mode of trips to view.
+
+As you select options, the tool will assist you by generating help text in the
+right window. This is a good way to ensure that the options you have chosen
+will give you the results you want.
+
+![UI](images/desire_lines/pic2.png)
+
+- Output
+  - A map with trip flows represented by desire lines.
+
 # Diff Tool
 
 This tool is used to track changes between two link layers. It tracks both
