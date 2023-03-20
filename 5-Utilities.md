@@ -1,3 +1,10 @@
+## Installation
+The reporting toolbox is embedded in the G2. No more installation required.
+
+## Running the tools
+The user can run these Utilities after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Utilities.” All tools can be called from there.
+
+
 # Highway Analysis
 
 ## Desire lines
