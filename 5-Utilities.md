@@ -1,4 +1,4 @@
-# Desire Lines Tool
+## Desire Lines Tool
 
 This tool facilitates the creation of desire line maps that are easy to
 interpret. Desire line maps that show all trips between all zones are difficult
@@ -34,7 +34,7 @@ will give you the results you want.
 - Output
   - A map with trip flows represented by desire lines.
 
-# Diff Tool
+## Diff Tool
 
 This tool is used to track changes between two link layers. It tracks both
 spatial and attribute changes. After selecting the base and new link layers, two
@@ -63,7 +63,7 @@ Note: fields are added to the new link layer to track attribute changes
   Note that the 'New DBD' is modified by having additional fields added. Existing
   fields are not modified.
 
-# Fixed OD Assignment
+## Fixed OD Assignment
 
 A common use of the model is to measure a small change to the roadway
 transportation network. In these cases, a full model run is often not required.
@@ -111,7 +111,7 @@ converged travel demand. This is done using the Fixed OD Assignment utility.
   New roadway map summaries are created along with summary tables. These can be
   used to measure and observe the impact of the project.
 
-# Merge Tool
+## Merge Tool
 
 The master link layer is managed jointly by DCHC MPO and CAMPO. This often
 requires them to make edits at the same time. This tool makes it easier to merge
@@ -144,7 +144,7 @@ those disparate edits back together.
   in a "merge_tool" folder in the same directory as the original layer. Review
   the results before deciding to replace the original link layer.
 
-# Scenario comparison tool
+## Scenario comparison tool
 
 The scenario comparison tool allows you to quickly generate maps and reports that show differences between two previously-run scenarios. With the model flowchart open, find the tool in the TRMG2 dropdown menu:
 
@@ -177,7 +177,7 @@ The dialog box will ask you to select the two scenario folders you want to compa
   This organizational structure was adopted to allow for additional difference metrics/tables to be built over time. Any model output file could be 
   added to the comparison tool in the future, and this way, it will always have an exact location in the "comparison_outputs" folder.
 
-# Update SE Tool
+## Update SE Tool
 
 For some applications, a modeler may want to increase the employment or housing
 in several zones while maintaining the county-level totals. This tool facilitates
