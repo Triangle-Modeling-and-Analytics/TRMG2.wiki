@@ -84,6 +84,21 @@ This tool estimates the number and percentage of regional population and employm
   - This tool generates one CSV report which includes the number and percentage of regional population and 
     employment that can be reached from each TAZ via auto and transit within the user-specified time threshold.
 
+## Transit poverty HH coverage
+
+This tool estimates the number and percent of poverty households within a user-defined radius of a transit stop or a transit route (e.g., 0.25 miles). A buffer is created and the number of poverty households within the buffer is estimated based on the buffer area. The tool calculates the coverage of poverty households for all transit modes for selected time of day and daily. The 2020 poverty definition comes from American Community Survey 5-Year estimates (2016-2020).
+
+- Using the tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit Poverty Coverage
+  - The tool requires two inputs outside of TRMG2; navigate to the block group and census poverty data files 
+    which are located under model root folder: other\_reportingtool.
+  - Use the dropdown menus to select a stop or route radius and the time of day period.
+
+- Output
+  - The outputs are saved in the scenario directory: \Output\_summaries \Transit_Poverty_HH_Coverage
+  - The tool creates CSV reports for the specified time period and buffer radius for each transit mode and also 
+    all modes combined. It also generates aggregated results by MPO and county.
+
 # Scenario comparison tools
 
 ## Scenario comparison
