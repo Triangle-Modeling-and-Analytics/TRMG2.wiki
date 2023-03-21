@@ -1,6 +1,6 @@
 The utilities are embedded in TRMG2 and no further installation required. The user can run these utilities after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Utilities.” All tools can be called from there.
 
-# Highway Analysis
+# Highway analysis
 
 ## Desire lines
 
@@ -74,6 +74,28 @@ converged travel demand and use the Fixed OD assignment utility.
 
   New roadway map summaries are created along with summary tables. These can be
   used to measure and observe the impact of the project.
+
+# Accessibility analysis
+
+## Population and employment accessibility
+
+This tool estimates the number and percentage of regional population and employment that can be reached from each TAZ via auto and transit within a user-specified time threshold. The tool uses the highway and transit skim matrices to calculate travel time in the selected time period between TAZs. Auto travel time uses the highway skim matrix. Transit travel time uses the “TotalTime” core in the transit skim matrix, which includes time for access/egress, waiting, transfer and in-vehicle.
+
+- Using the tool
+
+  - Find it in the TRMG2 drop down menu:
+    
+    TRMG2 -> Utilities -> Population and Employment Accessibility
+
+  - Use the dropdown menus to select time threshold in minutes and the time of day period.
+
+- Input
+  - The tool takes user customized inputs like time threshold and time of day.
+
+- Output
+  - The outputs of the tool are saved in the scenario directory: \Output\_summaries\ Pop_EmpReachedByHighwayTransit
+  - This tool generates one CSV report which includes the number and percentage of regional population and 
+    employment that can be reached from each TAZ via auto and transit within the user-specified time threshold.
 
 # Scenario comparison tools
 
