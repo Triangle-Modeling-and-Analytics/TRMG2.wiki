@@ -97,18 +97,11 @@ In the dialog box, select the two scenario folders to compare. The subarea polyg
 
   ![image](https://user-images.githubusercontent.com/10221750/195121434-7e0e44fb-793d-4e8b-af27-6fa329db3922.png)
 
-  In that folder are two subfolders.
-
-  ![image](https://user-images.githubusercontent.com/10221750/195121959-027e1fbb-71b7-400d-8830-879826e655a9.png)
-
-  The folder "maps" contains a number of maps showing the differences of various metrics like input SE data and output link-level metrics.
-
-  ![image](https://user-images.githubusercontent.com/10221750/195123840-a910e57c-d610-4c2e-aa9e-50c7a5885b6a.png)
+  In that folder are two subfolders. The folder "maps" contains a number of maps showing the differences of various metrics like input SE data and output 
+  link-level metrics.
 
   The folder "output" is designed to mimic the scenario output folder. For example, the SE Data table is in output/sedata. There is the raw difference 
   table as well as summary tables for the region (and optionally the subarea).
-
-  ![image](https://user-images.githubusercontent.com/10221750/195123527-a6800431-e0cf-4cd4-88a0-d36565310c2a.png)
 
   This organizational structure was adopted to allow for additional difference metrics/tables to be built over time. Any model output file could be 
   added to the comparison tool in the future, and this way, it will always have an exact location in the "comparison_outputs" folder.
