@@ -101,11 +101,11 @@ This tool estimates the number and percent of poverty households within a user-d
 
 ## Transit HH strata coverage
 This tool estimates the number of households by household strata within a user-defined radius around transit stops and/or transit routes based on selected time of day. A buffer is created around the transit stop or route using the radius. The number of households within the buffer is estimated based on the buffer area. There are five household strata categorizes based on income and vehicle availability: 
- income high vehicle insufficient (ihvi)
- income high vehicle sufficient (ihvs)
- income low vehicle insufficient (ilvi)
- income low vehicle sufficient (ilvs)
- zero car households (v0)
+ -income high vehicle insufficient (ihvi)
+ -income high vehicle sufficient (ihvs)
+ -income low vehicle insufficient (ilvi)
+ -income low vehicle sufficient (ilvs)
+ -zero car households (v0)
  
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit HH Strata Coverage
