@@ -239,3 +239,22 @@ that by adjusting all non-modified zones to maintain the original totals.
 - Notes
   - Make sure there are no negative values after running this tool. If negative values are 
   found, manually change these to zeros. This will be fixed in the next model version.
+
+# Performance measures
+
+## Concatenate CSV files
+This tool copies data from each of a model run's .csv files into the \output\_summaries folder.  This allows for ease of processing and reviewing the data since after it is consolidated into one output file.
+
+- Using the Tool
+  - First, using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on.   
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Utilities -> Performance Measures -> Concatenate CSV Files
+  - To edit the csv files that will export to the combined file, update the table names file located here: other\_reportingtool\concatenate_tablenames.csv
+
+- Output
+  - Outputs are saved here: \output\_summaries\concatenate_summary.csv   
+  - The data will be copied to a sheet in the .csv file (.csv export does not allow multiple sheets) starting with the records in the first file name.  You can remove file names from the list and they will not be exported or you can also rearrange the file names if you’d like the output in a different order.
+  - Note that if the tool cannot locate a file listed in this table -- concatenate_tablenames.csv -- it will create a warning note, but will continue running. If this happens, just click through the warnings.  
+  - Each time the tool is run, the concatenate_summary.csv output file will be overwritten with new data. Rename the file or save as an .xlsx file in order to keep the previous results.  
+
+
+
