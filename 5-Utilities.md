@@ -100,13 +100,7 @@ This tool estimates the number and percent of poverty households within a user-d
     all modes combined. It also generates aggregated results by MPO and county.
 
 ## Transit HH strata coverage
-This tool estimates the number of households by household strata within a user-defined radius around transit stops and/or transit routes based on selected time of day. A buffer is created around the transit stop or route using the radius. The number of households within the buffer is estimated based on the buffer area. The categorizes are based on income and vehicle availability: 
-- Household strata 
-  - income high vehicle insufficient (ihvi)
-  - income high vehicle sufficient (ihvs)
-  - income low vehicle insufficient (ilvi)
-  - income low vehicle sufficient (ilvs)
-  - zero car households (v0)
+This tool estimates the number of households by household strata within a user-defined radius around transit stops and/or transit routes based on selected time of day. A buffer is created around the transit stop or route using the radius. The number of households within the buffer is estimated based on the buffer area. Household strata categorizes are based on income and vehicle availability: income high vehicle insufficient (ihvi) ; income high vehicle sufficient (ihvs) ; income low vehicle insufficient (ilvi) ; income low vehicle sufficient (ilvs) ; zero car households (v0).
  
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit HH Strata Coverage
@@ -118,6 +112,32 @@ This tool estimates the number of households by household strata within a user-d
     also all modes combined. It also generates aggregated results by MPO and county.
 
 # Scenario comparison tools
+
+## Transit scenario comparison
+This tool compares the transit performance in a selected time period between any two scenarios. It calculates the difference in transit trip making and transit travel time aggregated from an origin zone. It also captures the change transit access for an origin zone. 
+
+- Using the tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit Scenario Comparison Tool
+  - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface. 
+
+- Output
+  - The outputs are saved in the new scenario directory: \output\_summaries\Transit_Scenario_Comparison
+  - The tool creates maps and CSV reports for the specified time period.
+
+## Zonal VMT comparison
+To evaluate a project’s impact on VMT, the metric - Zonal VMT Ratio - is used. VMT ratio is calculated using zonal and regional VMT as described below:
+
+Zonal VMT = ∑_(Zone 1)^(Zone n)▒〖Auto trips to zone*auto skim distance to zone〗 (n = number of TAZs)
+Zonal VMT per Capita = Zonal VMT / Zonal Population    
+Regional VMT per Capita = Regional VMT / Regional Population
+
+- Using the tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Zonal VMT comparison
+  - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface.
+
+- Output
+  - The outputs are saved in the new scenario directory: \output\_summaries\Zonal_VMT_Comparison
+  - The tool creates maps, matrices and CSV reports.
 
 ## Scenario comparison
 
