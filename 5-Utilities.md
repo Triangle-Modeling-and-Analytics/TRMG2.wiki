@@ -127,9 +127,9 @@ This tool compares the transit performance in a selected time period between any
 ## Zonal VMT comparison
 To evaluate a project’s impact on VMT, the metric - Zonal VMT Ratio - is used. VMT ratio is calculated using zonal and regional VMT as described below:
 
-Zonal VMT = ∑_(Zone 1)^(Zone n)▒〖Auto trips to zone*auto skim distance to zone〗 (n = number of TAZs)
-Zonal VMT per Capita = Zonal VMT / Zonal Population    
-Regional VMT per Capita = Regional VMT / Regional Population
+Zonal VMT = ∑_(Zone 1)^(Zone n)〖auto trips to zone*auto skim distance to zone〗 (n = number of TAZs)
+Zonal VMT per capita = zonal VMT / zonal population    
+Regional VMT per capita = regional VMT / regional population
 
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Zonal VMT comparison
