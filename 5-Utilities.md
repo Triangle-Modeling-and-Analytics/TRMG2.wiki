@@ -90,7 +90,7 @@ In the dialog box, select the two scenario folders to compare. The subarea polyg
 
 ![image](https://user-images.githubusercontent.com/10221750/195120763-7aaa9840-f6a4-424c-b5db-11a3ead65913.png)
 
-- Outputs
+- Output
 
   All outputs are stored in the "New Scenario" folder, in a new subfolder called "comparison_outputs". This output folder is created 
   automatically. In that folder are two subfolders. 
