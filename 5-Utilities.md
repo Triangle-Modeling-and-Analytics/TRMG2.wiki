@@ -1,9 +1,4 @@
-## Installation
-The utilities are embedded in TRMG2 and no further installation required.
-
-## Running the utilities
-The user can run these utilities after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Utilities.” All tools can be called from there.
-
+The utilities are embedded in TRMG2 and no further installation required. The user can run these utilities after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Utilities.” All tools can be called from there.
 
 # Highway Analysis
 
