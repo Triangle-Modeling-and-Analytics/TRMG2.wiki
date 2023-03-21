@@ -1,8 +1,8 @@
 ## Installation
-The reporting toolbox is embedded in the G2. No more installation required.
+The utilities are embedded in TRMG2 and no further installation required.
 
 ## Running the utilities
-The user can run these Utilities after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Utilities.” All tools can be called from there.
+The user can run these utilities after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Utilities.” All tools can be called from there.
 
 
 # Highway Analysis
@@ -11,7 +11,7 @@ The user can run these Utilities after one or two model runs are complete. These
 
 This tool facilitates the creation of desire line maps that are easy to
 interpret. Desire line maps that show all trips between all zones are difficult
-to use to find meaningful patterns. This tool helps isolate flows to/from
+to find meaningful patterns. This tool helps isolate flows to/from
 specific zones or districts and uses aggregation to improve map readability.
 
 - Using the Tool
@@ -22,21 +22,14 @@ specific zones or districts and uses aggregation to improve map readability.
   ![UI](images/desire_lines/pic1.png)
 
 - Input
-  - Origin or Destination
-    - Whether you want to see flows to or from the zones you select.
-  - Aggregation
-    - Whether you want the zones you select to be aggregated to a district or
-    remain separate zones.
-  - Create Selection Set
-    - This opens a map to let you select the zone(s) of interest.
-  - Time of Day
-    - Used to select which time period to view.
-  - Mode
-    - Used to select which mode of trips to view.
+  - Origin or Destination (flows to or from selected zones)
+  - Aggregation (selected zones aggregated to a district or remain separate)
+  - Create Selection Set (opens a map to select the zone(s) of interest)
+  - Time of Day (select which time period to view)
+  - Mode (select which mode of travel to view)
 
-As you select options, the tool will assist you by generating help text in the
-right window. This is a good way to ensure that the options you have chosen
-will give you the results you want.
+As options are selected, the tool generates help text in the right window. This ensures that the options selected 
+will produce the desired results.
 
 ![UI](images/desire_lines/pic2.png)
 
@@ -48,25 +41,21 @@ will give you the results you want.
 A common use of the model is to measure a small change to the roadway
 transportation network. In these cases, a full model run is often not required.
 Instead, TRMG2 lets you point to an already-completed scenario as the source of
-converged travel demand. This is done using the Fixed OD Assignment utility.
+converged travel demand and use the Fixed OD assignment utility.
 
 - When not to use this tool
 
-  - Changes in land use require a full model run to predict the demand for new
-  persons.
-  - Changes in the transit network require a new model run to update modal
-  choices.
-  - Large changes in the roadway network (that might affect destination choice
-  decisions) require a full model run. For example, a new alternative with many
-  new projects included.
+  - Changes in land use that add the demand for new persons.
+  - Changes in the transit that require an update modal choices.
+  - Large changes in the roadway network that might affect destination choice
+  decisions. For example, a new alternative with many new projects included.
 
 - Create a new scenario
 
   Create a new scenario following the 
   [[scenario creation guide|Scenario-Creation]]. This scenario should look almost 
-  the same as a scenario you have already fully run, but it may have an extra
-  project included or you might make manual changes in the roadway network after
-  the automated creation.
+  the same as an already run scenario, but it may have an extra project included 
+  or have small changes in the roadway network after the automated creation.
 
 - Using the tool
 
@@ -78,7 +67,7 @@ converged travel demand. This is done using the Fixed OD Assignment utility.
 
   - Use the browse button and select a scenario that has been run through the full
     model.
-  - Use the flowchart's dropdown menu to make your newly-created scenario active.
+  - Use the flowchart's dropdown menu to activate the newly-created scenario.
   - Press 'Run'.
 
 - What the tool does
