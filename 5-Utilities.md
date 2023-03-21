@@ -10,9 +10,7 @@ to find meaningful patterns. This tool helps isolate flows to/from
 specific zones or districts and uses aggregation to improve map readability.
 
 - Using the Tool
-
-  - Find it in the TRMG2 drop down menu: 
-  TRMG2 -> Utilities -> Highway Analysis -> Desire Lines
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Highway Analysis -> Desire Lines
 
   ![UI](images/desire_lines/pic1.png)
 
@@ -39,34 +37,27 @@ Instead, TRMG2 lets you point to an already-completed scenario as the source of
 converged travel demand and use the Fixed OD assignment utility.
 
 - When not to use this tool
-
   - Changes in land use that add the demand for new persons.
   - Changes in the transit that require an update modal choices.
   - Large changes in the roadway network that might affect destination choice
   decisions. For example, a new alternative with many new projects included.
 
 - Create a new scenario
-
   Create a new scenario following the 
   [[scenario creation guide|Scenario-Creation]]. This scenario should look almost 
   the same as an already run scenario, but it may have an extra project included 
   or have small changes in the roadway network after the automated creation.
 
 - Using the tool
-
-  - Find it in the TRMG2 drop down menu:
-
-    TRMG2 -> Utilities -> Fixed OD Assignment
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Fixed OD Assignment
 
     ![UI](images/fixed_od_assignment/ui.png)
 
-  - Use the browse button and select a scenario that has been run through the full
-    model.
+  - Use the browse button and select a scenario that has been run through the full model.
   - Use the flowchart's dropdown menu to activate the newly-created scenario.
   - Press 'Run'.
 
 - What the tool does
-
   - Initial Processing (including calculation of capacities and .net creation)
   - Copies the assignment matrices from your completed scenario
   - Runs roadway assignment
@@ -82,11 +73,7 @@ converged travel demand and use the Fixed OD assignment utility.
 This tool estimates the number and percentage of regional population and employment that can be reached from each TAZ via auto and transit within a user-specified time threshold. The tool uses the highway and transit skim matrices to calculate travel time in the selected time period between TAZs. Auto travel time uses the highway skim matrix. Transit travel time uses the “TotalTime” core in the transit skim matrix, which includes time for access/egress, waiting, transfer and in-vehicle.
 
 - Using the tool
-
-  - Find it in the TRMG2 drop down menu:
-    
-    TRMG2 -> Utilities -> Population and Employment Accessibility
-
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Population and Employment Accessibility
   - Use the dropdown menus to select time threshold in minutes and the time of day period.
 
 - Input
@@ -108,17 +95,13 @@ In the dialog box, select the two scenario folders to compare. The subarea polyg
 ![image](https://user-images.githubusercontent.com/10221750/195120763-7aaa9840-f6a4-424c-b5db-11a3ead65913.png)
 
 - Output
-
-  All outputs are stored in the "New Scenario" folder, in a new subfolder called "comparison_outputs". This output folder is created 
+  - All outputs are stored in the "New Scenario" folder, in a new subfolder called "comparison_outputs" which is created 
   automatically. In that folder are two subfolders. 
-
-  The folder "maps" contains a number of maps showing the differences of various metrics like input SE data and output 
+  - The subfolder "maps" contains a number of maps showing the differences of various metrics like input SE data and output 
   link-level metrics.
-
-  The folder "output" is designed to mimic the scenario output folder. For example, the SE Data table is in output/sedata. There is the raw difference 
-  table as well as summary tables for the region (and optionally the subarea).
-
-  This organizational structure was adopted to allow for additional difference metrics/tables to be built over time. Any model output file could be 
+  - The subfolder "output" is designed to mimic the scenario output folder. For example, the SE Data table is in output/sedata. There is the raw 
+  difference table as well as summary tables for the region (and optionally the subarea).
+  - This organizational structure was adopted to allow for additional difference metrics/tables to be built over time. Any model output file could be 
   added to the comparison tool in the future, and this way, it will always have an exact location in the "comparison_outputs" folder.
 
 # Input data processing tools
@@ -131,25 +114,19 @@ maps will be created highlighting these differences.
 Note: fields are added to the new link layer to track attribute changes
 
 - Using the Tool
-
-  Find it in the TRMG2 drop down menu:
-
-  TRMG2 -> Utilities -> Diff Tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Diff Tool
 
   ![UI](images/diff_tool/ui.png)
 
 - Input
-
   - Old/base DBD: The original/unmodified layer. This will be displayed in the left
     map and any links deleted in the 'New DBD' will be highlighted.
   - New DBD: The modified layer. This will be displayed in the right map, and any 
     attribute or spatial changes will be highlighted.
 
 - Output
-
-  Two maps with selection sets are created to identify where changes have taken place.
-  Note that the 'New DBD' is modified by having additional fields added. Existing
-  fields are not modified. 
+  - Two maps with selection sets are created to identify where changes have taken place.
+  - Note that the 'New DBD' is modified by having additional fields added. Existing fields are not modified. 
 
 ## Merge line layers
 
@@ -158,20 +135,15 @@ requires them to make edits at the same time. This tool makes it easier to merge
 those disparate edits back together.
 
 - Using the Tool
-
-  Find it in the TRMG2 drop down menu:
-
-  TRMG2 -> Utilities -> Merge Tool
+  Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Merge Tool
 
   ![UI](images/merge_tool/ui.png)
 
 - Input
-
   - Original Layer: the link layer to update.
   - New Layer: the layer that contains updated links.
   - Polygon layer: defines a subarea of the link layer to update. DCHC and CAMPO
-    layers are provided for convenience, but any custom polygon can be used, as
-    well.
+    layers are provided for convenience, but any custom polygon can be used, as well.
   - Create Map: optional button that creates a map of all three layers to assist in
     review before performing the merge.
 
@@ -179,8 +151,7 @@ those disparate edits back together.
   highlight differences (TRMG2 -> Utilities -> Diff Tool).
 
 - Output
-
-  Input files are not modified. Instead, a new geographic file is created
+  - Input files are not modified. Instead, a new geographic file is created
   in a "merge_tool" folder in the same directory as the original layer. Review
   the results before replacing the original link layer.
 
@@ -191,15 +162,11 @@ in several zones while maintaining the county-level totals. This tool facilitate
 that by adjusting all non-modified zones to maintain the original totals.
 
 - Using the Tool
-
-  Find it in the TRMG2 drop down menu:
-
-  TRMG2 -> Utilities -> Update SE Data
+  Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Update SE Data
 
   ![UI](images/se_update_tool/ui.png)
 
 - Input
-
   - Original SE: the original SE data file which is used to calculate county
     control totals. It is not modified by the tool.
   - New SE: new SE data where some zones have been modified. This file is modified by the tool.
@@ -214,10 +181,8 @@ that by adjusting all non-modified zones to maintain the original totals.
     - Employment fields
 
 - Output
-
-  The 'New SE' file is modified by the tool to preserve county-level totals.
+  - The 'New SE' file is modified by the tool to preserve county-level totals.
 
 - Notes
-
-  Make sure there are no negative values after running this tool. If negative values are 
+  - Make sure there are no negative values after running this tool. If negative values are 
   found, manually change these to zeros. This will be fixed in the next model version.
