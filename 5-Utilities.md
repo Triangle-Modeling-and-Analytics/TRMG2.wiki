@@ -93,11 +93,9 @@ In the dialog box, select the two scenario folders to compare. The subarea polyg
 - Outputs
 
   All outputs are stored in the "New Scenario" folder, in a new subfolder called "comparison_outputs". This output folder is created 
-  automatically.
+  automatically. In that folder are two subfolders. 
 
-  ![image](https://user-images.githubusercontent.com/10221750/195121434-7e0e44fb-793d-4e8b-af27-6fa329db3922.png)
-
-  In that folder are two subfolders. The folder "maps" contains a number of maps showing the differences of various metrics like input SE data and output 
+  The folder "maps" contains a number of maps showing the differences of various metrics like input SE data and output 
   link-level metrics.
 
   The folder "output" is designed to mimic the scenario output folder. For example, the SE Data table is in output/sedata. There is the raw difference 
@@ -125,20 +123,20 @@ Note: fields are added to the new link layer to track attribute changes
 
 - Input
 
-  - Old/Base DBD: The original/modified layer. This will displayed in the left
+  - Old/base DBD: The original/unmodified layer. This will be displayed in the left
     map and any links deleted in the 'New DBD' will be highlighted.
-  - New DBD: This is the link layer that has been modified. It will be shown in
-    the right map, and any attribute or spatial changes will be highlighted.
+  - New DBD: The modified layer. This will be displayed in the right map, and any 
+    attribute or spatial changes will be highlighted.
 
 - Output
 
-  Two maps with selection sets created to identify where changes have taken place.
+  Two maps with selection sets are created to identify where changes have taken place.
   Note that the 'New DBD' is modified by having additional fields added. Existing
-  fields are not modified.
+  fields are not modified. 
 
 ## Merge line layers
 
-The master link layer is managed jointly by DCHC MPO and CAMPO. This often
+The master line layer is managed jointly by DCHC and CAMPO. This often
 requires them to make edits at the same time. This tool makes it easier to merge
 those disparate edits back together.
 
@@ -152,29 +150,28 @@ those disparate edits back together.
 
 - Input
 
-  - Original Layer: The link layer to update.
+  - Original Layer: the link layer to update.
   - New Layer: the layer that contains updated links.
   - Polygon layer: defines a subarea of the link layer to update. DCHC and CAMPO
     layers are provided for convenience, but any custom polygon can be used, as
     well.
-  - Create Map: optional button. Creates a map of all three layers to assist in
+  - Create Map: optional button that creates a map of all three layers to assist in
     review before performing the merge.
 
-  If you are unsure of the extent of the changes between two layers, you can use
-  the diff tool to highlight differences (TRMG2 -> Utilities -> Diff Tool).
+  If the extent of the changes between two layers are unclear, use the diff tool to 
+  highlight differences (TRMG2 -> Utilities -> Diff Tool).
 
 - Output
 
-  None of the input files are modified. Instead, a new geographic file is created
+  Input files are not modified. Instead, a new geographic file is created
   in a "merge_tool" folder in the same directory as the original layer. Review
-  the results before deciding to replace the original link layer.
+  the results before replacing the original link layer.
 
 ## Update SE data
 
 For some applications, a modeler may want to increase the employment or housing
 in several zones while maintaining the county-level totals. This tool facilitates
-that use case by adjusting all non-modified zones to maintain the original
-totals.
+that by adjusting all non-modified zones to maintain the original totals.
 
 - Using the Tool
 
@@ -186,16 +183,15 @@ totals.
 
 - Input
 
-  - Original SE: The original SE data file. This is used to calculate county
+  - Original SE: the original SE data file which is used to calculate county
     control totals. It is not modified by the tool.
-  - New SE: New SE data where some zones have been modified. It is modified by the tool.
-  - Base SE: Optional argument. If provided, only the growth since the base year
+  - New SE: new SE data where some zones have been modified. This file is modified by the tool.
+  - Base SE: Optional argument that if provided, only the growth since the base year
     is modified (no zone will have less than base year se data).
   - TAZ Layer: Defaults to the master TAZ layer. The TAZ layer is not modified,
     and is only used to lookup the county for each zone.
-  - Update: Performs the adjustment.
 
-  The following fields will be identified and adjusted by the tool as needed:
+  The following fields will be identified and adjusted by the tool:
     - HH
     - HH_POP
     - Employment fields
