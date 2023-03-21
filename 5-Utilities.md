@@ -95,9 +95,26 @@ This tool estimates the number and percent of poverty households within a user-d
   - Use the dropdown menus to select a stop or route radius and the time of day period.
 
 - Output
-  - The outputs are saved in the scenario directory: \Output\_summaries \Transit_Poverty_HH_Coverage
+  - The outputs are saved in the scenario directory: \output\_summaries \Transit_Poverty_HH_Coverage
   - The tool creates CSV reports for the specified time period and buffer radius for each transit mode and also 
     all modes combined. It also generates aggregated results by MPO and county.
+
+## Transit HH strata coverage
+This tool estimates the number of households by household strata within a user-defined radius around transit stops and/or transit routes based on selected time of day. A buffer is created around the transit stop or route using the radius. The number of households within the buffer is estimated based on the buffer area. There are five household strata categorizes based on income and vehicle availability: 
+ - income high vehicle insufficient (ihvi)
+ - income high vehicle sufficient (ihvs)
+ - income low vehicle insufficient (ilvi)
+ - income low vehicle sufficient (ilvs)
+ - zero car households (v0)
+ 
+- Using the tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit HH Strata Coverage
+  - Use the dropdown menus to select a stop or route radius and the time of day period.
+
+- Output
+  - The outputs are saved in the scenario directory: \output\_summaries \Transit_HH_Strata_Coverage
+  - The tool creates CSV reports for the specified time period and buffer radius, for each transit mode and 
+    also all modes combined. It also generates aggregated results by MPO and county.
 
 # Scenario comparison tools
 
