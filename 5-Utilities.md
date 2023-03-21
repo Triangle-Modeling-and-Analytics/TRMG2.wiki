@@ -84,17 +84,15 @@ converged travel demand and use the Fixed OD assignment utility.
 
 ## Scenario comparison
 
-The scenario comparison tool allows you to quickly generate maps and reports that show differences between two previously-run scenarios. With the model flowchart open, find the tool in the TRMG2 dropdown menu:
+The scenario comparison tool allows you to quickly generate maps and reports that show differences between two previously-run scenarios. With the model flowchart open, find the tool in the TRMG2 --> Utilities dropdown menu.
 
-![image](https://user-images.githubusercontent.com/10221750/195120207-3a5be1cd-ea1a-4c07-b9ff-28a3f98b00bb.png)
-
-The dialog box will ask you to select the two scenario folders you want to compare. The subarea polygon layer is optional, but if included, it will be added to maps and several reports will be calculated for the subarea as well as the entire model region.
+In the dialog box, select the two scenario folders to compare. The subarea polygon layer is optional, but if included, it will be added to maps and several reports will be calculated for the subarea as well as the entire model region.
 
 ![image](https://user-images.githubusercontent.com/10221750/195120763-7aaa9840-f6a4-424c-b5db-11a3ead65913.png)
 
 - Outputs
 
-  All outputs are stored in the "New Scenario" folder you selected in a new subfolder called "comparison_outputs". This output folder is created 
+  All outputs are stored in the "New Scenario" folder, in a new subfolder called "comparison_outputs". This output folder is created 
   automatically.
 
   ![image](https://user-images.githubusercontent.com/10221750/195121434-7e0e44fb-793d-4e8b-af27-6fa329db3922.png)
@@ -119,8 +117,7 @@ The dialog box will ask you to select the two scenario folders you want to compa
 
 ## Diff tool
 
-This tool is used to track changes between two link layers. It tracks both
-spatial and attribute changes. After selecting the base and new link layers, two
+This tool is used to track spatial and attribute changes between two link layers. After selecting the base and new link layers, two
 maps will be created highlighting these differences.
 
 Note: fields are added to the new link layer to track attribute changes
