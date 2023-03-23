@@ -96,6 +96,8 @@ This tool estimates the number and percent of poverty households within a user-d
     which are located under model root folder: other\_reportingtool.
   - Use the dropdown menus to select a stop or route radius and the time of day period.
 
+![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/TransitPovertyHHCoverage.png)
+
 - Output
   - The outputs are saved in the scenario directory: \output\_summaries \Transit_Poverty_HH_Coverage
   - The tool creates CSV reports for the specified time period and buffer radius for each transit mode and also 
@@ -124,6 +126,8 @@ This tool compares the transit performance in a selected time period between any
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit Scenario Comparison Tool
   - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface. 
 
+![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/TransitScenarioComparison.png)
+
 - Output
   - The outputs are saved in the new scenario directory: \output\_summaries\Transit_Scenario_Comparison
   - The tool creates maps and CSV reports for the specified time period.
@@ -138,6 +142,8 @@ Regional VMT per capita = regional VMT / regional population
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Zonal VMT comparison
   - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface.
+
+![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/ZonalVMT.png)
 
 - Output
   - The outputs are saved in the new scenario directory: \output\_summaries\Zonal_VMT_Comparison
