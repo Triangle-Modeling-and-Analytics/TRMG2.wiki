@@ -74,10 +74,9 @@ This tool estimates the number and percentage of regional population and employm
 
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Population and Employment Accessibility
+  - Use the dropdown menus to select time threshold in minutes and the time of day period.
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/PopEmpAccessTool.png)
-
-  - Use the dropdown menus to select time threshold in minutes and the time of day period.
 
 - Input
   - The tool takes user customized inputs like time threshold and time of day.
