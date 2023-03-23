@@ -106,6 +106,8 @@ This tool estimates the number of households by household strata within a user-d
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit HH Strata Coverage
   - Use the dropdown menus to select a stop or route radius and the time of day period.
 
+![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/TransitHHStrataCoverage.png)
+
 - Output
   - The outputs are saved in the scenario directory: \output\_summaries \Transit_HH_Strata_Coverage
   - The tool creates CSV reports for the specified time period and buffer radius, for each transit mode and 
