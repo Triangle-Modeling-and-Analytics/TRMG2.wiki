@@ -24,6 +24,7 @@ Transit networks/skims/assignment files have the following pattern:
   - brt: bus rapid transit (Mode = 4)
   - cr: commuter rail (Mode = 5)
   - lr: light rail (Mode = 6)
+  - all: non-home-based transit trips which use any transit mode
 
 
 ## Other Modes
