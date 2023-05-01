@@ -276,6 +276,24 @@ that by adjusting all non-modified zones to maintain the original totals.
 
 # Performance measures
 
+## MOVES Input Preparation
+This tool uses TRMG2 output data to develop MOVES3 air quality analysis input files. MPOs will run MOVES3 to obtain emissions values that are included in their Metropolitan Transportation Plans.
+
+- Using the Tool
+  - First, using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on.   
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Utilities -> Performance Measures -> MOVES Input Preparation
+  - A user can run this tool for each MPO area, county, or the entire region. The tool uses outputs from the scenario selected in the G2 interface. The user manually selects the scenario year using the dropdown list.
+  - Five MOVES3 input files are generated:
+  - 1.	Road Type: This file describes the allocation of total VMT to the four MOVES3 road types. It is calculated as 𝑟𝑜𝑎𝑑𝑇𝑦𝑝𝑒𝑉𝑀𝑇𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛 =VMT for road type/∑All VMT
+  - 2.	Speed: This file describes the average speed distribution including a fraction in each of 16 speed bins. Collectively, these sums to one for each hour of the day. These vary by hour, weekday or weekend, road type, and source type. The fractions are based on time (vehicle hours traveled) spent in each speed bin. All source types within the same speed bin and hour will have the same distribution. Hours in the same time-of-day will have the same distribution. 𝑎𝑣𝑔𝑆𝑝𝑒𝑒𝑑𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛 = 𝑆𝑒𝑔𝑚𝑒𝑛𝑡𝑇𝑖𝑚𝑒/∑𝐵in1-16(𝑆𝑒𝑔𝑚𝑒𝑛𝑡𝑇𝑖𝑚𝑒)
+  - 3.	Source type VMT: VMT for each source type is proportional to the source type population based on total VMT from the model and monthly adjustment factor. Weekend VMT is factored using a file containing weekend to weekday VMT ratios.
+  - 4.	Hour VMT: Hourly VMT distributions describe how models allocate daily total VMT to 24 hours since the model uses time-of-day periods and not individual hours. The hours in the same time-of-day period will be considered equal. Weekend data will be left as is.
+  - 5.	Vehicles: The number of vehicles by county or region is provided.
+
+- Output
+  - Outputs are saved here: \output\_summaries\MOVES
+  - Five csv files are generated: Road type fraction, Source type VMT, Speed, Vehicle, Hourly VMT fraction 
+
 ## Concatenate CSV files
 This tool copies data from each of a model run's .csv files into the \output\_summaries folder.  This allows for ease of processing and reviewing the data since after it is consolidated into one output file.
 
