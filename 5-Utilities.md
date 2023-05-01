@@ -117,6 +117,30 @@ This tool estimates the number of households by household strata within a user-d
   - The tool creates CSV reports for the specified time period and buffer radius, for each transit mode and 
     also all modes combined. It also generates aggregated results by MPO and county.
 
+# Matrix Aggregation
+
+## Motorized Trip Matrix Aggregation
+TRMG2 generates disaggregate results and users may want to combine outputs for analysis. This tool mimics a traditional trip based model by restructuring motorized production-attraction person trip matrices (resident, university, and non-home based) into 5 trip purposes: HBW, HBSch, HBO, HBU, and NHB.
+
+- Using the tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Matrix Aggregation –> Motorized Trip Matrix Aggregation
+  - Outputs from the scenario selected in the G2 interface will be aggregated.
+
+- Output
+  - The outputs are saved in the new scenario directory: \output\_summaries\PersonTrip_aggregation
+  - PA motorized trip tables for each time period and daily are created
+
+## Nonmotorized Trip Matrix Aggregation
+TRMG2 generates disaggregate results and users may want to combine outputs for analysis. This tool mimics a traditional trip based model by restructuring nonmotorized production-attraction person trip matrices (resident, university, and non-home based) into 5 trip purposes: HBW, HBSch, HBO, HBU, and NHB.
+
+- Using the tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Matrix Aggregation –> NM Trip Matrix Aggregation
+  - Outputs from the scenario selected in the G2 interface will be aggregated.
+
+- Output
+  - The outputs are saved in the new scenario directory: \output\_summaries\PersonTrip_aggregation
+  - PA nonmotorized trip tables for each time period and daily are created
+
 # Scenario comparison tools
 
 ## Transit scenario comparison
