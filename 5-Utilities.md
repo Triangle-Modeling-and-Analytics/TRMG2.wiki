@@ -124,6 +124,9 @@ TRMG2 generates disaggregate results and users may want to combine outputs for a
 
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Matrix Aggregation –> Motorized Trip Matrix Aggregation
+
+![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/agg.png)
+
   - Outputs from the scenario selected in the G2 interface will be aggregated.
 
 - Output
@@ -135,6 +138,9 @@ TRMG2 generates disaggregate results and users may want to combine outputs for a
 
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Matrix Aggregation –> NM Trip Matrix Aggregation
+
+![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/NMagg.png)
+
   - Outputs from the scenario selected in the G2 interface will be aggregated.
 
 - Output
