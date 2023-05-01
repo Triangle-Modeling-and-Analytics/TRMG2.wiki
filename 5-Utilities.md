@@ -282,6 +282,9 @@ This tool uses TRMG2 output data to develop MOVES3 air quality analysis input fi
 - Using the Tool
   - First, using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on.   
   - Find the tool in the TRMG2 drop down menu: TRMG2 -> Utilities -> Performance Measures -> MOVES Input Preparation
+
+![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/moves.png)
+
   - A user can run this tool for each MPO area, county, or the entire region. The tool uses outputs from the scenario selected in the G2 interface. The user manually selects the scenario year using the dropdown list.
   - Five MOVES3 input files are generated:
   - 1.	Road Type: This file describes the allocation of total VMT to the four MOVES3 road types. It is calculated as 𝑟𝑜𝑎𝑑𝑇𝑦𝑝𝑒𝑉𝑀𝑇𝐹𝑟𝑎𝑐𝑡𝑖𝑜𝑛 =VMT for road type/∑All VMT
