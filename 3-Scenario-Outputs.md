@@ -53,6 +53,20 @@ This directory contains many useful maps, tables and matrices including:
 
 Note: files in the trip_conservation folder were used during model development to ensure that trips weren't being lost between model steps. They can be largely ignored.
 
+### Communities of Concern
+
+outputs/_summaries/Communities_of_Concern
+
+This directory has summaries and maps that focus on EJ communities of concern
+(e.g. poverty, zero car, and seniors).
+
+As an example, the maps below show the number of jobs that each Poverty CoC zone
+can reach in 30 minutes.
+
+![auto](images/community_of_concern/Poverty_CoC_Jobs_auto.png)
+
+![auto](images/community_of_concern/Poverty_CoC_Jobs_transit.png)
+
 ## Naming conventions
 
 Various fields and matrix cores follow a trip type naming convention with four
