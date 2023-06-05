@@ -1,12 +1,12 @@
 # Roadway Management
 
 ## Intro
-In TRMG2, highway projects are managed using a master network and a list of
+In TRMG2, highway projects are managed using a master link layer and a list of
 project IDs to include in each scenario.  When a scenario is being created, the
-model reads the user-provided list of project IDs, and includes those projects in
+scenario creation tool reads the user-provided list of project IDs, and includes those projects in
 the scenario network.
 
-This arrangement facilitates model application in a number of ways.
+This arrangement facilitates model application several ways.
 
 - Central database of projects
 - Avoids repetitive coding tasks
@@ -17,7 +17,7 @@ has been designed to be lightweight and easy to learn.
 
 ## RoadwayProjectList.csv
 
-Each scenario must have a copy of this file as an input.  It is located in the
+Each scenario must have a copy of this file as an input.  It is in the
 top level of the scenario directory.
 
 ![PList Location](images/roadway_manager/project_list_location.png)
@@ -32,12 +32,12 @@ This file must be present even if no projects are being included in the scenario
 RoadwayProjectList.csv file with the ProjID column without including any IDs.
 
 ## Master Link Layer
-This layer is located in the "master/networks" folder.
+This layer is in the "master/networks" folder.
 
 ![Master Network](images/roadway_manager/master_links.png)
 
-The database contains fields for base and project attributes. During scenario
-creation, if the project ID is listed in RoadwayProjectList.csv, the project
+The layer contains fields for base and project attributes. During scenario
+creation, if the project ID is listed in the RoadwayProjectList.csv file, the project
 attributes overwrite their base counterparts.
 
 The project attribute fields look like the following.
@@ -56,15 +56,40 @@ Say a link has the following attributes:
 
 If project ID A121 is included in the RoadwayProjectList.csv, then the scenario
 network will have an ABLanes value of 3. If A121 is not included, the ABLanes
-value will remain 2.
+value will remain 2. During scenario creation, all the fields for a selected 
+project will be copied over to the base project attributes (even fields with 
+null values) and the field ‘UpdatedWithP’ will be populated with the project ID.
+For example, if you add a project in the p1ID field, then you must fill out the 
+rest of the p1 fields, unless leave blank intentionally, to ensure the scenario 
+will build correctly.
 
 There are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These are to
 accommodate links with overlapping projects. If the p1 fields are filled with
 attributes of the A121 project, then project A122 attributes can be placed in
-the p2 fields. If you include both A121 and A122 in the same scenario, the one
-listed last in RoadwayProjectList.csv will be used. Also, keep projects within
-the same project group. In other words, do not use the p1 fields for some links
-of A121 and the p2 fields for others.
+the p2 fields. **If you include both A121 and A122 in the same scenario, the one**
+**listed last in RoadwayProjectList.csv will be used and is the one listed in the 
+'UpdatedWithP' field.** Also, keep projects within the same project group. In 
+other words, do not use the p1 fields for some links of A121 and the p2 fields for 
+others. If projects are split between groups, the scenario creation tool will 
+attempt to clean up the project IDs by putting them in different groups. If this 
+occurs and the scenario tool can reconcile the project IDs into different groups, 
+then the scenario tool will need to be restarted to complete the building of the 
+scenario.
+
+If you change a two-way link to one-way, then change the direction on the project 
+(p1Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the 
+topology and link direction. If not, the scenario will build correctly, but the 
+model run will result in an error. 
+
+The project ID fields (p1ID, P2Id, etc) are text fields. In the master_links layer, 
+the project ID field can be a decimal number and end in zero (e.g., 182.10), however, 
+when a scenario is built using the RoadwayProjectList.csv file and the project ID is 
+included in the .csv file, these projects will be treated as numbers and will lose 
+the zero at the end. Therefore, if you use project IDs that are numbers, do not end 
+them in a zero (e.g.,182.10).  If you begin the project ID with a letter (e.g., A421.10), 
+then the project ID will be treated as a text field in the .csv file and will retain 
+the zero.
+
 
 ### New location and road closure projects
 During scenario creation, after selecting the appropriate project attributes,
@@ -72,10 +97,11 @@ the model takes a second pass of the network.  If any link has -99 lanes in both
 directions it is removed.
 
 Knowing this, coding road closures or new-location projects is simple.  For road
-closures, the project lane fields contain -99.  If the project is included in
-the scenario, the -99 lane information will cause the link to be removed. New
-location projects have -99 base lane attribute information.  This way, the links
-are removed unless the project is selected for that scenario.
+closures, the project lane fields (e.g., p1ABLanes/p1BALanes) contain -99.  If 
+the project is included in the scenario, the -99 lane information will cause the 
+link to be removed. New location projects have a -99 in the base lane fields 
+(e.g., ABLanes/BALanes) attribute information.  This way, the links are removed 
+unless the project is selected for that scenario.
 
 ## Turn Penalties
 
@@ -112,8 +138,13 @@ appearance is not important, the red link could be removed entirely.)
 
 ![Interchange 2](images/roadway_manager/turnpen2.png)
 
+A third case is at the intersection of Walnut Street and Piney Plains.
+
+![Interchange 2](images/roadway_manager/turnpen2.png)
+
 In nearly every case, turn penalties can be avoided by editing the
 link layer.
+
 
 # Transit Management
 ## Overview
