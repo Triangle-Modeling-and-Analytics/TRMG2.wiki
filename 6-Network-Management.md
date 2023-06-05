@@ -169,7 +169,7 @@ HCMMedian should be coded consistently across the region:
 - Restrictive - 8% capacity increase, with median or barrier and divided facility.
 - NonRestrictive - 4% capacity increase, center turn lanes, one-way streets. 
 - None – no median, typically two or four lane highways with no turn lane or median 
-> or barrier. 
+  or barrier. 
 
 Ignored for freeways and superstreets (restrictive median is assumed). 
 
@@ -191,13 +191,16 @@ off-ramp end. For example, in these cases it might classify the on-ramp end as
 For control of access facilities with ramps. If there is an auxiliary lane or 
 continuous lane between ramp termini, then the lane should be coded as an additional 
 general-purpose lane. If the distance is less than one mile, the auxiliary lane 
-should not be added to the number of through lanes.
+should not be added to the number of through lanes. Note that in the transfer of the 
+routes from the master routes layer to the scenario routes layer that the route IDs 
+will change.  However, in the scenario_routes layer, the ProjID, the scenario route 
+ID (Route_ID) and the master route ID (Master_Route_ID) will be included.
 
 # Transit Management
 ## Overview
 
-TRMG2 contains a generalized transit manager. Given a list of project IDs, it
-transfers routes from a master link layer to a scenario link layer. It
+TRMG2 contains a generalized transit manager. Given a list of transit project IDs, 
+it transfers routes from a master link layer to a scenario link layer. It
 also includes reporting features to review how well the process performed.
 
 ## How it works
