@@ -7,7 +7,7 @@ trmg2.model file.
 ## TransCAD and Computer Info
 
 TRMG2 v1.0 was built to run in TransCAD 9 build 32765. Later versions require different 
-builds (e.g. v1.1 requires 32875). See the release notes for which build is required. 
+builds (e.g. v1.1 requires 32875 ; v1.2 requires 32885). See the release notes for which build is required. 
 Also, if your build of TC is too old, you will see a warning when opening the flow chart
 that tells you which version of TC you need.
 
@@ -18,7 +18,7 @@ machines with 12-th gen Intel CPUs.
 - 12th Gen Intel(R) Core(TM) i9-12900K processor (16-Core, 30MB Cache, 3.2GHz to 5.2GHz )
 - Performance CPU liquid cooling (optional)
 - 64GB DDR5, 2x 32GB, at 4400MHz
-- 2TB M.2 PCIe NVMe Solid State Drive
+- 2TB M.2 PCIe NVMe solid state drive
 - Windows 11 Pro (this is key for optimum performance)
 
 ## Downloading the model
