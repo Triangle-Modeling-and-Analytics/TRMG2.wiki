@@ -154,7 +154,8 @@ This tool compares the transit performance in a selected time period between any
 
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit Scenario Comparison Tool
-  - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface. 
+  - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface.
+  - The base/old scenario is optional. If you leave it blank, the tool will only generate results for the new scenario instead of doing comparison.
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/TransitScenarioComparison.png)
 
