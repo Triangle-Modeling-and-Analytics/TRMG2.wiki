@@ -1,4 +1,4 @@
-The utilities are embedded in TRMG2 and no further installation required. The user can run these utilities after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Utilities.” All tools can be called from there.
+Tools are embedded in TRMG2 and no further installation required. The user can run these tools after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Tools”. All tools can be called from there.
 
 # Highway analysis
 
@@ -10,7 +10,7 @@ to find meaningful patterns. This tool helps isolate flows to/from
 specific zones or districts and uses aggregation to improve map readability.
 
 - Using the Tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Highway Analysis -> Desire Lines
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Highway Analysis -> Desire Lines
 
   ![UI](images/desire_lines/pic1.png)
 
@@ -49,7 +49,7 @@ converged travel demand and use the Fixed OD assignment utility.
   or have small changes in the roadway network after the automated creation.
 
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Fixed OD Assignment
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Fixed OD Assignment
 
     ![UI](images/fixed_od_assignment/ui.png)
 
@@ -73,7 +73,7 @@ converged travel demand and use the Fixed OD assignment utility.
 This tool estimates the number and percentage of regional population and employment that can be reached from each TAZ via auto and transit within a user-specified time threshold. The tool uses the highway and transit skim matrices to calculate travel time in the selected time period between TAZs. Auto travel time uses the highway skim matrix. Transit travel time uses the “TotalTime” core in the transit skim matrix, which includes time for access/egress, waiting, transfer and in-vehicle.
 
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Population and Employment Accessibility
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Population and Employment Accessibility
   - Use the dropdown menus to select time threshold in minutes and the time of day period.
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/PopEmpAccessTool.png)
@@ -91,7 +91,7 @@ This tool estimates the number and percentage of regional population and employm
 This tool estimates the number and percent of poverty households within a user-defined radius of a transit stop or a transit route (e.g., 0.25 miles). A buffer is created and the number of poverty households within the buffer is estimated based on the buffer area. The tool calculates the coverage of poverty households for all transit modes for selected time of day and daily. The 2020 poverty definition comes from American Community Survey 5-Year estimates (2016-2020).
 
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit Poverty Coverage
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Transit Poverty Coverage
   - The tool requires two inputs outside of TRMG2; navigate to the block group and census poverty data files 
     which are located under model root folder: other\_reportingtool.
   - Use the dropdown menus to select a stop or route radius and the time of day period.
@@ -107,7 +107,7 @@ This tool estimates the number and percent of poverty households within a user-d
 This tool estimates the number of households by household strata within a user-defined radius around transit stops and/or transit routes based on selected time of day. A buffer is created around the transit stop or route using the radius. The number of households within the buffer is estimated based on the buffer area. Household strata categorizes are based on income and vehicle availability: income high vehicle insufficient (ihvi) ; income high vehicle sufficient (ihvs) ; income low vehicle insufficient (ilvi) ; income low vehicle sufficient (ilvs) ; zero car households (v0).
  
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit HH Strata Coverage
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Transit HH Strata Coverage
   - Use the dropdown menus to select a stop or route radius and the time of day period.
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/TransitHHStrataCoverage.png)
@@ -123,7 +123,7 @@ This tool estimates the number of households by household strata within a user-d
 TRMG2 generates disaggregate results and users may want to combine outputs for analysis. This tool mimics a traditional trip based model by restructuring motorized production-attraction person trip matrices (resident, university, and non-home based) into 5 trip purposes: HBW, HBSch, HBO, HBU, and NHB.
 
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Matrix Aggregation –> Motorized Trip Matrix Aggregation
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Matrix Aggregation –> Motorized Trip Matrix Aggregation
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/agg.png)
 
@@ -137,7 +137,7 @@ TRMG2 generates disaggregate results and users may want to combine outputs for a
 TRMG2 generates disaggregate results and users may want to combine outputs for analysis. This tool mimics a traditional trip based model by restructuring nonmotorized production-attraction person trip matrices (resident, university, and non-home based) into 5 trip purposes: HBW, HBSch, HBO, HBU, and NHB.
 
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Matrix Aggregation –> NM Trip Matrix Aggregation
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Matrix Aggregation –> NM Trip Matrix Aggregation
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/NMagg.png)
 
@@ -153,7 +153,7 @@ TRMG2 generates disaggregate results and users may want to combine outputs for a
 This tool compares the transit performance in a selected time period between any two scenarios. It calculates the difference in transit trip making and transit travel time aggregated from an origin zone. It also captures the change transit access for an origin zone. 
 
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Transit Scenario Comparison Tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Transit Scenario Comparison Tool
   - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface.
   - The base/old scenario is optional. If you leave it blank, the tool will only generate results for the new scenario instead of doing comparison.
 
@@ -171,7 +171,7 @@ Zonal VMT per capita = zonal VMT / zonal population
 Regional VMT per capita = regional VMT / regional population
 
 - Using the tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Zonal VMT comparison
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Zonal VMT comparison
   - Use the tool interface to select the old/base scenario. The new scenario is the one selected in the G2 interface.
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/ZonalVMT.png)
@@ -182,7 +182,7 @@ Regional VMT per capita = regional VMT / regional population
 
 ## Scenario comparison
 
-The scenario comparison tool allows you to quickly generate maps and reports that show differences between two previously-run scenarios. With the model flowchart open, find the tool in the TRMG2 --> Utilities dropdown menu.
+The scenario comparison tool allows you to quickly generate maps and reports that show differences between two previously-run scenarios. With the model flowchart open, find the tool in the TRMG2 --> Tools dropdown menu.
 
 In the dialog box, select the two scenario folders to compare. The subarea polygon layer is optional, but if included, it will be added to maps and several reports will be calculated for the subarea as well as the entire model region.
 
@@ -208,7 +208,7 @@ maps will be created highlighting these differences.
 Note: fields are added to the new link layer to track attribute changes
 
 - Using the Tool
-  - Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Diff Tool
+  - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Diff Tool
 
   ![UI](images/diff_tool/ui.png)
 
@@ -229,7 +229,7 @@ requires them to make edits at the same time. This tool makes it easier to merge
 those disparate edits back together.
 
 - Using the Tool
-  Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Merge Tool
+  Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Merge Tool
 
   ![UI](images/merge_tool/ui.png)
 
@@ -242,7 +242,7 @@ those disparate edits back together.
     review before performing the merge.
 
   If the extent of the changes between two layers are unclear, use the diff tool to 
-  highlight differences (TRMG2 -> Utilities -> Diff Tool).
+  highlight differences (TRMG2 -> Tools -> Diff Tool).
 
 - Output
   - Input files are not modified. Instead, a new geographic file is created
@@ -256,7 +256,7 @@ in several zones while maintaining the county-level totals. This tool facilitate
 that by adjusting all non-modified zones to maintain the original totals.
 
 - Using the Tool
-  Find it in the TRMG2 drop down menu: TRMG2 -> Utilities -> Update SE Data
+  Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Update SE Data
 
   ![UI](images/se_update_tool/ui.png)
 
@@ -288,7 +288,7 @@ This tool uses TRMG2 output data to develop MOVES3 air quality analysis input fi
 
 - Using the Tool
   - First, using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on.   
-  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Utilities -> Performance Measures -> MOVES Input Preparation
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Performance Measures -> MOVES Input Preparation
 
 ![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/moves.png)
 
@@ -309,7 +309,7 @@ This tool copies data from each of a model run's .csv files into the \output\_su
 
 - Using the Tool
   - First, using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on.   
-  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Utilities -> Performance Measures -> Concatenate CSV Files
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Performance Measures -> Concatenate CSV Files
   - To edit the csv files that will export to the combined file, update the table names file located here: other\_reportingtool\concatenate_tablenames.csv
 
 - Output
