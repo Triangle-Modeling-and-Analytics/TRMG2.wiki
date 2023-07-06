@@ -117,7 +117,7 @@ This tool estimates the number of households by household strata within a user-d
   - The tool creates CSV reports for the specified time period and buffer radius, for each transit mode and 
     also all modes combined. It also generates aggregated results by MPO and county.
 
-# Matrix Aggregation
+# Matrix Aggregation and Deletion
 
 ## Motorized Trip Matrix Aggregation
 TRMG2 generates disaggregate results and users may want to combine outputs for analysis. This tool mimics a traditional trip based model by restructuring motorized production-attraction person trip matrices (resident, university, and non-home based) into 5 trip purposes: HBW, HBSch, HBO, HBU, and NHB.
@@ -146,6 +146,39 @@ TRMG2 generates disaggregate results and users may want to combine outputs for a
 - Output
   - The outputs are saved in the new scenario directory: \output\_summaries\PersonTrip_aggregation
   - PA nonmotorized trip tables for each time period and daily are created
+
+## Daily Matrix Creation
+This tool is used to combine AM, MD, PM, NT time of day matrices into Daily for three markets: auto OD, transit OD, and university OD.  
+
+- Using the tool
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Matrix Aggregation and Deletion -> Daily Matrix Creation
+
+- Input
+  - Time of day auto OD matrices under “/output/assignment/roadway”
+  - Time of day transit OD matrices under “/output/assignment/transit”
+  - Time of day university OD matrices under “/output/university”
+
+- Output
+  - Daily auto OD matrices under “/output/assignment/roadway”
+  - Daily transit OD matrices under “/output/assignment/transit”
+  - Daily university OD matrices under “/output/university”
+
+## Delete Matrix Files
+This tool creates a “slim model run” by deleting logsums and probability matrices that typical model users do not use. This reduces the output folder by ~50 GB. 
+
+- Using the tool
+  - First, using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on.
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Matrix Aggregation and Deletion -> Delete Matrix Files
+
+- Output
+After running this tool, matrix files under the following folders will be deleted:
+  - "/output/resident/mode/logsums"
+  - "/output/resident/mode/probabilities"
+  - "/output/resident/dc/logsums"
+  - "/output/resident/dc/probabilities"
+  - "/output/university/dc/logsums"
+  - "/output/university/dc/probabilities"
+  - "/output/ resident/nhb/dc/probabilities"
 
 # Scenario comparison tools
 
