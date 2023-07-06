@@ -170,8 +170,7 @@ This tool creates a “slim model run” by deleting logsums and probability mat
   - First, using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on.
   - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Matrix Aggregation and Deletion -> Delete Matrix Files
 
-- Output
-After running this tool, matrix files under the following folders will be deleted:
+- After running this tool, matrix files under the following folders will be deleted:
   - "/output/resident/mode/logsums"
   - "/output/resident/mode/probabilities"
   - "/output/resident/dc/logsums"
