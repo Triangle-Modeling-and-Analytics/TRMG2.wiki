@@ -1,5 +1,4 @@
-<h1>Inputs</h1>
-<h2>Modifiable Inputs</h2>
+<h1>Modifiable Inputs</h1>
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
@@ -78,7 +77,7 @@ Census, MPOs, TJCOG (CommunityViz)
 </table>
 </div>
 
-<h2>Unmodifiable Inputs</h2>
+<h1>Unmodifiable Inputs</h1>
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
