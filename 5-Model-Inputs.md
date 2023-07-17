@@ -3,20 +3,20 @@
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;font-size: 20px;">
 Files
 </th>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;font-size: 20px;">
 Brief Description
 </th>
-<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;color: white !important;background-color: grey !important;font-size: 20px;">
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;font-size: 20px;">
 Data Development
 </th>
 </tr>
 </thead>
 <tbody>
 <tr grouplength="3">
-<td colspan="3" style="size:16; background-color: lightgrey">
+<td colspan = "3"; style="text-align:left;font-weight: bold;font-size: 16px;">
 <strong>Networks</strong>
 </td>
 </tr>
