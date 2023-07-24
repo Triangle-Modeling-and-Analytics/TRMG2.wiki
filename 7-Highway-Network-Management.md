@@ -34,44 +34,40 @@ This layer is in the "master/networks" folder.
 
 ![Master Network](images/roadway_manager/master_links.png)
 
-The layer contains fields for base and project attributes. During scenario
-creation, if the project ID is listed in the RoadwayProjectList.csv file, the project
-attributes overwrite their base counterparts.
+The layer contains fields for base and project attributes. 
 
-The project attribute fields look like the following.
+# Project Coding
 
-- p1ID
-- p1ABLanes
-- p1BALanes
-- p1PostedSpeed
-- etc.
+Use 'highway projects' to represent roadway widenings, new alignments or closings. Each project is associated with a user-defined project ID. During scenario creation, if the project ID is listed in the RoadwayProjectList.csv file, the project attributes overwrite their base counterparts.
 
-Say a link has the following attributes:
+The project attribute fields include:p1ID, p1ABLanes, p1BALanes, p1PostedSpeed, etc.
+
+Here is an example of a link with the following attributes within the master link layer:
 
 - ABLanes: 2
 - p1ID: A121
 - p1ABLanes: 3
 
 If project ID A121 is included in the RoadwayProjectList.csv, then the scenario
-network will have an ABLanes value of 3. If A121 is not included, the ABLanes
-value will remain 2. During scenario creation, all the fields for a selected 
+network will have an ABLanes value of 3 for this link. If A121 is not included, the ABLanes
+value will remain 2. 
+
+During scenario creation, ALL fields for a selected 
 project will be copied over to the base project attributes (even fields with 
 null values) and the field ‘UpdatedWithP’ will be populated with the project ID.
-For example, if you add a project in the p1ID field, then you must fill out the 
-rest of the p1 fields, unless leave blank intentionally, to ensure the scenario 
-will build correctly.
+Thus, a project is in the p1ID field, then fill out all remaining p1 fields. If it is left blank intentionally, those scenario values will also be blank (or zero). A good way to avoid this is to copy and paste all network attributes into the p1 attribute fields and manually change those associated with the project. 
 
-There are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These are to
+Also note that there are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These 
 accommodate links with overlapping projects. If the p1 fields are filled with
 attributes of the A121 project, then project A122 attributes can be placed in
 the p2 fields. **If you include both A121 and A122 in the same scenario, the one**
 **listed last in RoadwayProjectList.csv will be used and is the one listed in the 
-'UpdatedWithP' field.** Also, keep projects within the same project group. In 
+'UpdatedWithP' field.** 
+
+It is important to keep projects within the same project group. In 
 other words, do not use the p1 fields for some links of A121 and the p2 fields for 
 others. If projects are split between groups, the scenario creation tool will 
-attempt to clean up the project IDs by putting them in different groups. If this 
-occurs and the scenario tool can reconcile the project IDs into different groups, 
-then the scenario tool will need to be restarted to complete the building of the 
+attempt to clean up the project IDs by putting them in different groups; the scenario tool will need to be restarted to complete the building of the 
 scenario.
 
 If you change a two-way link to one-way, then change the direction on the project 
@@ -85,9 +81,8 @@ when a scenario is built using the RoadwayProjectList.csv file and the project I
 included in the .csv file, these projects will be treated as numbers and will lose 
 the zero at the end. Therefore, if you use project IDs that are numbers, do not end 
 them in a zero (e.g.,182.10).  If you begin the project ID with a letter (e.g., A421.10), 
-then the project ID will be treated as a text field in the .csv file and will retain 
+the project ID will be treated as a text field in the .csv file and will retain 
 the zero.
-
 
 ## New location and road closure projects
 During scenario creation, after selecting the appropriate project attributes,
