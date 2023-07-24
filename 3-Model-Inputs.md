@@ -896,7 +896,7 @@ major roadways, rivers, lakes
 </tr>
 <tr>
 <td style="text-align:left;">
-university_attraction_rates.csv
+university_ attraction_rates.csv
 </td>
 <td style="text-align:left;">
 Attraction rates (intercept, retail_emp, student_off) for uho_on,
@@ -907,7 +907,7 @@ uho_off and uco.
 </tr>
 <tr>
 <td style="text-align:left;">
-university_directionality.csv
+university_ directionality.csv
 </td>
 <td style="text-align:left;">
 P&amp;A direction factors for university trips by TOD.
@@ -917,7 +917,7 @@ P&amp;A direction factors for university trips by TOD.
 </tr>
 <tr>
 <td style="text-align:left;">
-university_gravity.csv
+university_ gravity.csv
 </td>
 <td style="text-align:left;">
 P&amp;A rates for each major university and trip type.
@@ -927,7 +927,7 @@ P&amp;A rates for each major university and trip type.
 </tr>
 <tr>
 <td style="text-align:left;">
-university_production_rates.csv
+university_ production_rates.csv
 </td>
 <td style="text-align:left;">
 Trip production rates by university trip type
@@ -939,7 +939,7 @@ compared for reasonableness to the Virginia university surveys.
 </tr>
 <tr>
 <td style="text-align:left;">
-university_tod.csv
+university_ tod.csv
 </td>
 <td style="text-align:left;">
 University TOD factors for each trip type.
@@ -949,7 +949,7 @@ University TOD factors for each trip type.
 </tr>
 <tr>
 <td style="text-align:left;">
-university_trip_rates_other.csv
+university_ trip_rates_other.csv
 </td>
 <td style="text-align:left;">
 Trip rates for other modes (auto, w_lb, walk, bike).
