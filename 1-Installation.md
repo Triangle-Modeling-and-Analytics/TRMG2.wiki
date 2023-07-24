@@ -1,10 +1,10 @@
-## Intro
+<h1>Introduction</h1>
 
 TRMG2 is written entirely in GISDK using the native flowchart interface in
 TransCAD. As a consequence, model installation occurs by opening the
 trmg2.model file.
 
-## TransCAD and Computer Info
+<h1>TransCAD and Computer Information</h1>
 
 TRMG2 v1.0 uses TransCAD 9 Build 32765. Later versions require different 
 Builds (e.g. v1.1 requires 32875 ; v1.2 requires 32885). See the release notes for which Build is required. 
@@ -20,7 +20,7 @@ machines with 12-th gen Intel CPUs.
 - 2TB M.2 PCIe NVMe solid state drive
 - Windows 11 Pro (this is key for optimum performance)
 
-## Downloading the model
+<h1>Downloading the model</h1>
 
 The model can be downloaded in two ways:
 
@@ -30,7 +30,7 @@ The model can be downloaded in two ways:
 The model downloaded from the repository will be the latest official version of
 TRMG2. The model can be cloned or unzipped into any directory you choose.
 
-## Opening the model
+<h1>Opening the model</h1>
 
 Find the 'trmg2.model' file, drag and drop it into TransCAD (or from TC, use File -> Open).
 
