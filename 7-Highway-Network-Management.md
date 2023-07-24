@@ -1,6 +1,4 @@
-# Roadway Management
-
-## Intro
+# Intro
 In TRMG2, highway projects are managed using a master link layer and a list of
 project IDs to include in each scenario.  When a scenario is being created, the
 scenario creation tool reads the user-provided list of project IDs, and includes those projects in
@@ -15,7 +13,7 @@ This arrangement facilitates model application several ways.
 This page provides guidance on how to use the project management system, which
 has been designed to be lightweight and easy to learn.
 
-## RoadwayProjectList.csv
+# RoadwayProjectList.csv
 
 Each scenario must have a copy of this file as an input.  It is in the
 top level of the scenario directory.
@@ -31,7 +29,7 @@ This file must be present even if no projects are being included in the scenario
 (a base year network). To create a base year network, simply create a
 RoadwayProjectList.csv file with the ProjID column without including any IDs.
 
-## Master Link Layer
+# Master Link Layer
 This layer is in the "master/networks" folder.
 
 ![Master Network](images/roadway_manager/master_links.png)
@@ -91,7 +89,7 @@ then the project ID will be treated as a text field in the .csv file and will re
 the zero.
 
 
-### New location and road closure projects
+## New location and road closure projects
 During scenario creation, after selecting the appropriate project attributes,
 the model takes a second pass of the network.  If any link has -99 lanes in both
 directions it is removed.
@@ -103,7 +101,7 @@ link to be removed. New location projects have a -99 in the base lane fields
 (e.g., ABLanes/BALanes) attribute information.  This way, the links are removed 
 unless the project is selected for that scenario.
 
-## Turn Penalties
+# Turn Penalties
 
 Turn penalties are used to penalize or prohibit vehicle flows in the
 model that cannot (or are not) made in the real world. For example, as freeway
@@ -145,7 +143,7 @@ A third case is at the intersection of Walnut Street and Piney Plains.
 In nearly every case, turn penalties can be avoided by editing the
 link layer.
 
-## Coding of Toll Links
+# Coding of Toll Links
 
 For toll links, enter the toll cost on the base field TollCostT/TollCostNT and 
 identify the toll type in the project (p1-p5) TollType field. Note that the 
@@ -163,7 +161,7 @@ all vehicles as: SOV – 1x, HOV – 1x, SUT – 2x, MUT – 4x); TollType = 'HO
 Note that the percentage of vehicles with transponders (TollCostT vs TollCostNT) 
 can be changed in the model setup. See parameter 'TransponderRatio'.
 
-## Coding of HCMedian Type
+# Coding of HCMedian Type
 
 HCMMedian should be coded consistently across the region: 
 - Restrictive - 8% capacity increase, with median or barrier and divided facility.
@@ -173,7 +171,7 @@ HCMMedian should be coded consistently across the region:
 
 Ignored for freeways and superstreets (restrictive median is assumed). 
 
-## Coding of Ramps
+# Coding of Ramps
 
 Ramps are treated differently. Capacities of ramps are not required. During a model 
 run, the ramp HCMType takes the classification of a link that it is attached to. 
@@ -186,7 +184,7 @@ classification, especially where ramps are split between the on-ramp end and the
 off-ramp end. For example, in these cases it might classify the on-ramp end as 
 “Freeway” and the off-ramp end as “Arterial.”
 
-## Coding of Auxiliary Lanes
+# Coding of Auxiliary Lanes
 
 For control of access facilities with ramps. If there is an auxiliary lane or 
 continuous lane between ramp termini, then the lane should be coded as an additional 
