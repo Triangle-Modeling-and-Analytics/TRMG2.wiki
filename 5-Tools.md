@@ -1,6 +1,6 @@
 Tools are embedded in TRMG2 and no further installation required. The user can run these tools after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Tools”. All tools can be called from there.
 
-# Highway analysis
+# Highway Analysis
 
 ## Desire lines
 
@@ -66,7 +66,7 @@ converged travel demand and use the Fixed OD assignment utility.
   New roadway map summaries are created along with summary tables. These can be
   used to measure and observe the impact of the project.
 
-# Accessibility analysis
+# Accessibility Analysis
 
 ## Population and employment accessibility
 
@@ -179,7 +179,7 @@ This tool creates a “slim model run” by deleting logsums and probability mat
   - "/output/university/dc/probabilities"
   - "/output/ resident/nhb/dc/probabilities"
 
-# Scenario comparison tools
+# Scenario Comparison 
 
 ## Transit scenario comparison
 This tool compares the transit performance in a selected time period between any two scenarios. It calculates the difference in transit trip making and transit travel time aggregated from an origin zone. It also captures the change transit access for an origin zone. 
@@ -230,7 +230,7 @@ In the dialog box, select the two scenario folders to compare. The subarea polyg
   - This organizational structure was adopted to allow for additional difference metrics/tables to be built over time. Any model output file could be 
   added to the comparison tool in the future, and this way, it will always have an exact location in the "comparison_outputs" folder.
 
-# Input data processing tools
+# Input Data Processing 
 
 ## Diff tool
 
@@ -313,7 +313,7 @@ that by adjusting all non-modified zones to maintain the original totals.
   - Make sure there are no negative values after running this tool. If negative values are 
   found, manually change these to zeros. This will be fixed in the next model version.
 
-# Performance measures
+# Performance Measures
 
 ## MOVES Input Preparation
 This tool uses TRMG2 output data to develop MOVES3 air quality analysis input files. MPOs will run MOVES3 to obtain emissions values that are included in their Metropolitan Transportation Plans.
