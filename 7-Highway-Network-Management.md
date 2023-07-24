@@ -105,15 +105,14 @@ on ramp to make use of the excess capacity. A turn penalty is often employed
 to prevent this movement.
 
 However, turn penalties are stored in a separate file and are not visible when
-looking at the link layer. In addition, the turn penalties are based on link
+looking at the link layer. Turn penalties are based on link
 IDs. These link IDs can change over time as people edit the master link layer,
-and they will often forget to check/update turn penalties. Because of this,
+and they will often forget to check/update turn penalties. Therefore,
 the preferred approach is to use link geography to prevent flows. This way,
-when future editors are working on the layer, it is clear what the restrictions
-are.
+when others are working on the layer, flow restrictions are clear.
 
 An example of this is shown below. The US-1 / I-40 interchange near Crossroads
-has auxiliary lanes that are used by vehicles exiting and entering the
+has auxiliary lanes that vehicles use to exit and enter the
 freeway. In the real world, it is physically possible for cars to use those
 lanes for through travel, but no meaningful volume does so. The image below
 shows how the TRMG2 link layer is modified to reflect this without using
@@ -149,10 +148,13 @@ length. A link should not be identified with TollCostT/TollCostNT unless it has
 TollCost assigned to it. For now, since the TollCost is a base data item, the 
 toll cost value cannot be adjusted in a scenario. If toll gantries are being 
 used, care must be taken to make sure that all links on the toll road are 
-covered by a gantry to prevent assignment by non-tolled vehicles. For TollCost, 
-TollType = 'none' (toll is not applied); TollType = 'Toll' (toll is applied to 
-all vehicles as: SOV – 1x, HOV – 1x, SUT – 2x, MUT – 4x); TollType = 'HOT' 
-(all vehicles pay toll except HOV: SOV – 1x, HOV – 0x, SUT – 2x; MUT – 4x). 
+covered by a gantry to prevent assignment by non-tolled vehicles. 
+
+For TollCost: 
+TollType = 'none' (toll is not applied)
+TollType = 'Toll' (toll is applied to all vehicles as: SOV – 1x, HOV – 1x, SUT – 2x, MUT – 4x)
+TollType = 'HOT' (all vehicles pay toll except HOV: SOV – 1x, HOV – 0x, SUT – 2x; MUT – 4x)
+
 Note that the percentage of vehicles with transponders (TollCostT vs TollCostNT) 
 can be changed in the model setup. See parameter 'TransponderRatio'.
 
@@ -161,8 +163,7 @@ can be changed in the model setup. See parameter 'TransponderRatio'.
 HCMMedian should be coded consistently across the region: 
 - Restrictive - 8% capacity increase, with median or barrier and divided facility.
 - NonRestrictive - 4% capacity increase, center turn lanes, one-way streets. 
-- None – no median, typically two or four lane highways with no turn lane or median 
-  or barrier. 
+- None – no median, typically two- or four-lane highways with no turn lane, median or barrier. 
 
 Ignored for freeways and superstreets (restrictive median is assumed). 
 
@@ -172,20 +173,15 @@ Ramps are treated differently. Capacities of ramps are not required. During a mo
 run, the ramp HCMType takes the classification of a link that it is attached to. 
 This change is noted in the scenario_links.dbd layer in the field ‘ramp’. This 
 field is added to note that it was originally classified as a ramp but the HCMType 
-was changed during the model run. In a scenario_links.dbd file, notice that there 
-are no HCMType = ‘ramp’, and the ramp field = ‘yes’ for any link that was originally 
-classified as a ramp. Note also that this classification may result in unexpected 
+was changed during the model run. 
+
+In a scenario_links.dbd file, notice that there are no HCMType = ‘ramp’, and the ramp field = ‘yes’ for any link that was originally classified as a ramp. Note also that this classification may result in unexpected 
 classification, especially where ramps are split between the on-ramp end and the 
 off-ramp end. For example, in these cases it might classify the on-ramp end as 
 “Freeway” and the off-ramp end as “Arterial.”
 
 # Auxiliary Lanes
 
-For control of access facilities with ramps. If there is an auxiliary lane or 
-continuous lane between ramp termini, then the lane should be coded as an additional 
-general-purpose lane. If the distance is less than one mile, the auxiliary lane 
-should not be added to the number of through lanes. Note that in the transfer of the 
-routes from the master routes layer to the scenario routes layer that the route IDs 
-will change.  However, in the scenario_routes layer, the ProjID, the scenario route 
-ID (Route_ID) and the master route ID (Master_Route_ID) will be included.
-
+For controlled access facilities with ramps, if there is an auxiliary lane or 
+continuous lane between ramp termini that is greater than 1 mile in length, the lane should be coded as an additional general-purpose lane. If the distance is less than 1 mile, the auxiliary lane 
+should not be added to the number of through lanes. 
