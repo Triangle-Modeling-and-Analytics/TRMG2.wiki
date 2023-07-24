@@ -1,10 +1,10 @@
-## Intro
+# Intro
 
-Each scenario run generates many output files. This wiki page highlights some
+Each scenario run generates many output files. This page first highlights some
 of the most important output files that are likely to be reviewed after each
-run.
+run. Also, all model outputs are summarized in a table below.
 
-## Loaded Network
+# Loaded Network
 
 outputs/networks/scenario_links.dbd
 
@@ -12,7 +12,7 @@ This roadway layer contains all the detailed assignment results in addition to
 summary fields (e.g. daily flows). This is the layer used
 to create all maps and any summary tables related to flows by facility type.
 
-Some key fields to get started:
+Some key fields include:
 
 - AB_Flow_Daily / BA_Flow_Daily
 - Total_Flow_Daily
@@ -20,14 +20,14 @@ Some key fields to get started:
 - AB_VOC_AM (for each period)
 - AB_TransitFlow / BA_TransitFlow
 
-Keep in mind that most, if not all, fields have pop-up help. Hover over the
+Keep in mind that most fields have pop-up explanation. Hover your cursor over the
 field names to get more information.
 
-## SE Data
+# SE Data
 
 outputs/sedata/scenario_se.bin
 
-The output SE data contains a large number of fields. Remember that you can
+The output SE data contains numerous informative fields. Remember that you can
 filter which fields are visible using Dataview -> Fields -> Show/Hide... From
 that menu, you can start typing the name of a field to find it quickly.
 
@@ -37,7 +37,7 @@ In this file, you can see most of the output zonal-level data. For example:
 - access_walk (walk accessibility)
 - Productions/Attractions for various models (e.g. 'CV' and 'CVa')
 
-## Summaries
+# Summaries
 
 outputs/_summaries/
 
@@ -53,27 +53,13 @@ This directory contains many useful maps, tables and matrices including:
 
 Note: files in the trip_conservation folder were used during model development to ensure that trips weren't being lost between model steps. They can be largely ignored.
 
-### Communities of Concern
-
-outputs/_summaries/Communities_of_Concern
-
-This directory has summaries and maps that focus on EJ communities of concern
-(e.g. poverty, zero car, and seniors).
-
-As an example, the maps below show the number of jobs that each Poverty CoC zone
-can reach in 30 minutes.
-
-![auto](images/community_of_concern/Poverty_CoC_Jobs_auto.png)
-
-![auto](images/community_of_concern/Poverty_CoC_Jobs_transit.png)
-
-## Matrices
+# Matrices
 
 Matrices can be used to summarize and investigate various steps of the model.
 The list below shows for each major step of the model where you can find
 related matrices.
 
-### Residents
+## Residents
 - Parking: output/resident/parking/
 - Mode Choice: output/resident/mode (for logsums and probabilities)
 - Destination Choice: output/resident/dc (for logsums and probabilities)
