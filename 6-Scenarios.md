@@ -41,7 +41,7 @@ inheriting anything by highlighting "Scenarios" before clicking the button.
 ![add_scenario](images/scenario_creation/add_scenario.png)
 
 This will have the same parameters as the base year scenario, but importantly,
-any changes made to the base scenario's paramters will not affect the test
+any changes made to the base scenario's parameters will not affect the test
 scenario. For child scenarios, changes made to parent scenarios are inherited.
 
 Name the new scenario, accepting all other defaults, and click "OK."
@@ -53,23 +53,29 @@ Click "OK" again to close the scenario dialog box.
 Select the "test" scenario from the scenario dropdown box and double click empty
 space in the flowchart to open the parameter editor. 
 
-The most common parameter to edit will be the scenario folder found here:
+Some common parameters to edit include:
 
 ![scen_folder](images/scenario_creation/scen_folder.png)
 
-Another common one is which master SE data file to use. Change that here:
+The SE data file is located here:
 
 ![master_se](images/scenario_creation/master_se.png)
 
 Note: using the browse button currently removes the relative path and replaces
 it with an absolute path. For now, just type the new file name manually.
 
+## Initial Congested Time
+Change the initial congested time to 2020 or 2050 (e.g. init_cong_time_2050.bin ) based on the scenario being run.  This will reduce model run time.  
+
+## Saving Turns
+The save turning movement tool will not run during a regular model run by default, unless the user turns it on. It can be turned on by making the saveturn parameter=1 in the assignment section in the scenario parameter manager. To turn it on, click the "Modify parameters" button highlighted below and find the assignment section. Then change the value to 1 (default is 0).
+
 Other parameters are unlikely to be changed for most model applications.
 
 Many of the model's parameters are stored in CSV files to make viewing them
 in GitHub easier. The flowchart can be used to browse to those files or open
 them in TransCAD. Currently, CSV files cannot be edited in TransCAD, but this is
-under active development and will change.
+under active development.
 
 # Running the scenario
 
