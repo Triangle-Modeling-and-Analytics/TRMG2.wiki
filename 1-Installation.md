@@ -20,7 +20,7 @@ machines with 12-th gen Intel CPUs.
 - 2TB M.2 PCIe NVMe solid state drive
 - Windows 11 Pro (this is key for optimum performance)
 
-<h1>Downloading the model</h1>
+<h1>Download the model</h1>
 
 The model can be downloaded in two ways:
 
@@ -30,7 +30,7 @@ The model can be downloaded in two ways:
 The model downloaded from the repository will be the latest official version of
 TRMG2. The model can be cloned or unzipped into any directory you choose.
 
-<h1>Opening the model</h1>
+<h1>Open the model</h1>
 
 Find the 'trmg2.model' file, drag and drop it into TransCAD (or from TC, use File -> Open).
 
