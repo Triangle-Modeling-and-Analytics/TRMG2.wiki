@@ -1,6 +1,6 @@
 Find answers to commonly asked questions
 
-## Frequently asked questions
+# Frequently asked questions
 <div id="new-scenario" class="section level1">
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 
