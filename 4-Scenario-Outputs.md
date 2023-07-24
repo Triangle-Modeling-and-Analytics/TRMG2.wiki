@@ -59,24 +59,22 @@ Matrices can be used to summarize and investigate various steps of the model.
 The list below shows for each major step of the model where you can find
 related matrices.
 
-## Residents
+Resident matrices include:
 - Parking: output/resident/parking/
 - Mode Choice: output/resident/mode (for logsums and probabilities)
 - Destination Choice: output/resident/dc (for logsums and probabilities)
 - PA trips: output/resident/trip_tables
 
 The PA trip matrices above contain cores from MC and DC. For example:
-
 - dc_v0: person trip matrix from DC for the v0 segment
 - mc_sov: person trip SOV matrix from MC
 - sov: final person trip SOV matrix that has parking convlution applied
 
 Because NHB models are run after HB models, those matrices are stored separately
-here:
-
-output/resident/nhb/dc/trip_matrices
+here: output/resident/nhb/dc/trip_matrices
 
 <h1>Outputs</h1>
+This table summarizes all model outputs.
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
