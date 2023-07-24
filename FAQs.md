@@ -29,7 +29,7 @@ Using File Explorer, create a new scenario subfolder in the folder.
 Create and populate the highway and transit project lists that will be
 used to create the scenario (RoadwayProjectList.csv,
 TransitProjectList.csv). They should be placed in the main scenario
-folder: _name.
+folder: \scenarios\.
 </td>
 </tr>
 <tr>
@@ -103,7 +103,7 @@ the scenario links layer, the scenario_se.bin file, etc.
 </td>
 <td style="text-align:left;">
 Note that the field ‘UpdatedWithP’ will indicate which project was the
-last one to update the base network attributes. If it is empty, the
+last one to update on the base network attributes. If it is empty, the
 scenario links layer for that link is using the base master link layer
 attributes. This field is at the end of the master links layer field
 list just prior to the scenario link attribute calculations.
@@ -266,7 +266,7 @@ correctly, but the model run will result in an error.
 Turn prohibitors/penalties are not used in TRMG2. If a turn prohibitor
 is needed, then edit the network geography to prevent specific turns. In
 most cases, this involves bifurcating the links at an intersection. See
-note in user guide.
+note in [here](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/wiki/7-Highway-Network-Management#turn-penalties).
 </td>
 </tr>
 <tr>
