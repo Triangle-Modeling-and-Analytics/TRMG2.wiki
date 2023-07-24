@@ -73,7 +73,7 @@ The PA trip matrices above contain cores from MC and DC. For example:
 Because NHB models are run after HB models, those matrices are stored separately
 here: output/resident/nhb/dc/trip_matrices
 
-<h1>Outputs</h1>
+# All Outputs
 This table summarizes all model outputs.
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
