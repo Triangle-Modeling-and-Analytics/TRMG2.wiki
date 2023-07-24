@@ -143,7 +143,7 @@ A third case is at the intersection of Walnut Street and Piney Plains.
 In nearly every case, turn penalties can be avoided by editing the
 link layer.
 
-# Coding of Toll Links
+# Toll Links
 
 For toll links, enter the toll cost on the base field TollCostT/TollCostNT and 
 identify the toll type in the project (p1-p5) TollType field. Note that the 
@@ -161,7 +161,7 @@ all vehicles as: SOV – 1x, HOV – 1x, SUT – 2x, MUT – 4x); TollType = 'HO
 Note that the percentage of vehicles with transponders (TollCostT vs TollCostNT) 
 can be changed in the model setup. See parameter 'TransponderRatio'.
 
-# Coding of HCMedian Type
+# HCMedian Type
 
 HCMMedian should be coded consistently across the region: 
 - Restrictive - 8% capacity increase, with median or barrier and divided facility.
@@ -171,7 +171,7 @@ HCMMedian should be coded consistently across the region:
 
 Ignored for freeways and superstreets (restrictive median is assumed). 
 
-# Coding of Ramps
+# Ramps
 
 Ramps are treated differently. Capacities of ramps are not required. During a model 
 run, the ramp HCMType takes the classification of a link that it is attached to. 
@@ -184,7 +184,7 @@ classification, especially where ramps are split between the on-ramp end and the
 off-ramp end. For example, in these cases it might classify the on-ramp end as 
 “Freeway” and the off-ramp end as “Arterial.”
 
-# Coding of Auxiliary Lanes
+# Auxiliary Lanes
 
 For control of access facilities with ramps. If there is an auxiliary lane or 
 continuous lane between ramp termini, then the lane should be coded as an additional 
