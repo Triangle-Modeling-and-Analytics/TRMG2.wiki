@@ -207,10 +207,10 @@ Trips are aggregated to TAZs and a gravity model is applied using walk
 accessibility attractions and walk skims.
 </td>
 <td style="text-align:left;">
-NA
+n/a
 </td>
 <td style="text-align:left;">
-NA
+n/a
 </td>
 </tr>
 <tr>
@@ -221,10 +221,10 @@ NM Time-of-Day (06 - NonMotorized.rsc)
 The trip table is split into NM trips by TOD using the same TOD factors.
 </td>
 <td style="text-align:left;">
-NA
+n/a
 </td>
 <td style="text-align:left;">
-NA
+n/a
 </td>
 </tr>
 <tr grouplength="2">
@@ -576,7 +576,7 @@ Creates matrices including airport, NHB, university and external transit
 trips.
 </td>
 <td style="text-align:left;">
-NA
+n/a
 </td>
 <td style="text-align:left;">
 trip_matrices
