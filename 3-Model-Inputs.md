@@ -129,7 +129,7 @@ Caliper
 </tr>
 <tr>
 <td style="text-align:left;">
-airport_directionality.csv
+airport_ directionality.csv
 </td>
 <td style="text-align:left;">
 Directionality factors to convert airport PA matrix into OD format.
@@ -244,7 +244,7 @@ three vehicle types (auto, SUT, MUT).
 </tr>
 <tr>
 <td style="text-align:left;">
-ieei_directionality.csv
+ieei_ directionality.csv
 </td>
 <td style="text-align:left;">
 IEEI PA factors by vehicle type and TOD. Same value across vehicle
@@ -309,7 +309,7 @@ Zone to zone IEEI transit trips by transit type and period.
 </tr>
 <tr>
 <td style="text-align:left;">
-_rts_creation_results.csv
+_rts_creation _results.csv
 </td>
 <td style="text-align:left;">
 Output file comparing scenario transit route dimensions to the master.
@@ -345,7 +345,7 @@ Caliper
 </tr>
 <tr>
 <td style="text-align:left;">
-capacity_period_factors.csv
+capacity_period_ factors.csv
 </td>
 <td style="text-align:left;">
 Hours of capacity assigned to each TOD period.
@@ -356,7 +356,7 @@ Caliper
 </tr>
 <tr>
 <td style="text-align:left;">
-ff_speed_alpha_beta.csv
+ff_speed_ alpha_beta.csv
 </td>
 <td style="text-align:left;">
 Adjustment factors applied to posted speeds to reflect realistic travel
@@ -368,7 +368,7 @@ Caliper
 </tr>
 <tr>
 <td style="text-align:left;">
-transit_mode_table.csv
+transit_mode_ table.csv
 </td>
 <td style="text-align:left;">
 Classifiction of transit modes in the network and the in vehicle trave
@@ -416,7 +416,7 @@ predictions
 </tr>
 <tr>
 <td style="text-align:left;">
-dc_attr_rates.csv
+dc_attr_ rates.csv
 </td>
 <td style="text-align:left;">
 Attraction rate for home based work trips (double constrain)
@@ -523,7 +523,7 @@ Estimated from CTPP data
 </tr>
 <tr>
 <td style="text-align:left;">
-calibration_factors.csv
+calibration_ factors.csv
 </td>
 <td style="text-align:left;">
 The calibration factors are the ratio of the observed to modeled trips.
@@ -536,7 +536,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-production_rates.csv
+production_ rates.csv
 </td>
 <td style="text-align:left;">
 Trip generation production rates for 8 trip types.
@@ -556,7 +556,7 @@ Household survey use decision Trees (DT)
 </tr>
 <tr>
 <td style="text-align:left;">
-Target_HB_MCShares.csv
+Target_HB_ MCShares.csv
 </td>
 <td style="text-align:left;">
 The targets of home-based trips that the mode choice ASCs were
@@ -606,7 +606,7 @@ does not exist today)
 </tr>
 <tr>
 <td style="text-align:left;">
-nhb_dc_size_terms.csv
+nhb_dc_size_ terms.csv
 </td>
 <td style="text-align:left;">
 Factor for each destination zone representing how many individual
@@ -619,7 +619,7 @@ Developed based on observed choice data (observed OD)
 </tr>
 <tr>
 <td style="text-align:left;">
-nhb_n_auto_dc.csv
+nhb_n_ auto_dc.csv
 </td>
 <td style="text-align:left;">
 Destination choice model coefficients for non-work non-HB trips by auto
@@ -630,7 +630,7 @@ Observed OD
 </tr>
 <tr>
 <td style="text-align:left;">
-nhb_transit_dc.csv
+nhb_ transit_dc.csv
 </td>
 <td style="text-align:left;">
 Destination choice model coefficients for non-HB trips by transit
@@ -641,7 +641,7 @@ Observed OD
 </tr>
 <tr>
 <td style="text-align:left;">
-nhb_w_auto_dc.csv
+nhb_w_ auto_dc.csv
 </td>
 <td style="text-align:left;">
 Destination choice model coefficients for work non-HB trips by auto
@@ -652,7 +652,7 @@ Observed OD
 </tr>
 <tr>
 <td style="text-align:left;">
-nhb_walkbike_dc.csv
+nhb_ walkbike_dc.csv
 </td>
 <td style="text-align:left;">
 Destination choice model coefficients for non-work non-HB NM trips
@@ -731,7 +731,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-ParkandShuttle_CBD/Univ.csv
+ParkandShuttle _CBD/Univ.csv
 </td>
 <td style="text-align:left;">
 Model for whether auto travelers will park and take transit to their
@@ -743,7 +743,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-ParkandWalk_CBD/Univ.csv
+ParkandWalk _CBD/Univ.csv
 </td>
 <td style="text-align:left;">
 Model for whether auto travelers will park and walk to their ultimate
@@ -764,7 +764,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-HHSeed_PUMP_TRM.bin
+HHSeed_PUMP _TRM.bin
 </td>
 <td style="text-align:left;">
 Household seed needed for IPF to generate synthetic households.
@@ -775,7 +775,7 @@ ACS 2014-2018 data
 </tr>
 <tr>
 <td style="text-align:left;">
-PersonSeed_PUMS_TRM.bin
+PersonSeed_PUMS _TRM.bin
 </td>
 <td style="text-align:left;">
 Person seed needed for IPF to generate synthetic population.
@@ -795,7 +795,7 @@ ACS 2014-2018 data
 </tr>
 <tr>
 <td style="text-align:left;">
-directionality_factors.csv
+directionality _factors.csv
 </td>
 <td style="text-align:left;">
 Percentage of trips that start from home for each purpose and TOD.
@@ -806,7 +806,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-directionality_skim_factors.csv
+directionality_ skim_factors.csv
 </td>
 <td style="text-align:left;">
 Directional factors used to average skims. Note: a simple 50/50 split
@@ -818,7 +818,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-hov3_occ_factors_hb.csv
+hov3_occ_factors _hb.csv
 </td>
 <td style="text-align:left;">
 Factors used to convert HB PA to OD for HOV3 trips.
@@ -829,7 +829,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-hov3_occ_factors_nhb.csv
+hov3_occ_factors _nhb.csv
 </td>
 <td style="text-align:left;">
 Factors used to convert NHB PA to OD for HOV3 trips.
@@ -851,7 +851,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-other_shares_nhb.csv
+other_shares _nhb.csv
 </td>
 <td style="text-align:left;">
 Shares of SOV, HOV2, HOV3 for NHB trips by tour type.
@@ -862,7 +862,7 @@ Household survey
 </tr>
 <tr>
 <td style="text-align:left;">
-time_of_day_factors.csv
+time_of_day _factors.csv
 </td>
 <td style="text-align:left;">
 Resident TOD factors or the percentage of each trip type into each of
