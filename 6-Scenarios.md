@@ -1,11 +1,11 @@
-## Intro
+# Intro
 
 Models are used to predict travel behavior given various scenarios of land use
 and transport capacity. Base year scenarios are used to verify that model
 predictions are reasonable while future year scenarios are used to make
 planning decisions.
 
-## Base year scenario
+# Base year scenario
 
 The model comes with the base year scenario folder included. Find it under
 the "scenarios" directory. Note that it includes both the highway and transit
@@ -22,7 +22,7 @@ Once selected, find the TRMG2 drop down menu and choose "Create Scenario."
 This will build the scenario from the master files and include the appropriate
 transit routes and roadway projects.
 
-## Custom scenarios
+# Custom scenarios
 
 Custom scenarios can be created using the following steps.
 
@@ -71,7 +71,7 @@ in GitHub easier. The flowchart can be used to browse to those files or open
 them in TransCAD. Currently, CSV files cannot be edited in TransCAD, but this is
 under active development and will change.
 
-## Running the scenario
+# Running the scenario
 
 The scenario can be run using the green play arrow in the toolbar. This is the
 most common method. Alternatively, individual model steps can be run by right
