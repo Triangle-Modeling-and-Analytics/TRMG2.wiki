@@ -1,11 +1,10 @@
-# Transit Management
-## Overview
+# Overview
 
 TRMG2 contains a generalized transit manager. Given a list of transit project IDs, 
 it transfers routes from a master link layer to a scenario link layer. It
 also includes reporting features to review how well the process performed.
 
-## How it works
+# How it works
 
 In the master route system, each route includes specific stop locations. These
 stop locations are spatially joined to the scenario highway network's node layer.
@@ -17,9 +16,9 @@ from the base year. For example, a road where a bus ran in the base year may
 be closed. This tool will find a new shortest path between the stops that
 haven't changed.
 
-## How to manage transit using this tool
+# How to manage transit using this tool
 
-### Master Transit Route System
+## Master Transit Route System
 
 The first requirement is that the model makes use of a master route system. This
 route system has every route of interest coded. Scenarios are then created
@@ -36,7 +35,7 @@ areas, the stops placed along that path will make sure the scenario route
 matches. If a scenario route does not match well, consider adding more stops
 (or shape stops - see below).
 
-### TransitProjectList.csv
+## TransitProjectList.csv
 
 This file, specific to each scenario, contains a list of transit project IDs to
 include.
@@ -55,7 +54,7 @@ attribute will be used.
 Note on mode codes: see the 'Mode_ID' field in networks/transit_mode_table.csv
 to see which integer mode codes line up with which tranit types.
 
-### rts_creation_results.csv
+## rts_creation_results.csv
 
 This report will be located in the same directory as the scenario route system
 created by the transit manager. It contains information used to determine if
@@ -68,12 +67,12 @@ scenario route systems. Large deviations, either in absolute or percentage
 terms, indicate a problem that needs manual review. Additionally, a count of
 the number of missing stops is provided.
 
-## Example issues and solutions
+# Example issues and solutions
 
 The two most common problems encountered are that the scenario route will either
 be longer or shorter than the master route.
 
-### Scenario route is too long
+## Scenario route is too long
 
 Sometimes, the scenario route will be longer than the master route. This usually
 happens when the spatial join assigns a stop to an incorrect scenario node. The
@@ -89,7 +88,7 @@ opposing directions of a highway.
 The solution here is to move the orange stop to the correct blue node in the
 master network.
 
-### Scenario route is too short
+## Scenario route is too short
 
 When checking the report, you may find that the scenario route is instead much
 shorter than the master route. This can often be caused by missing stops in the
