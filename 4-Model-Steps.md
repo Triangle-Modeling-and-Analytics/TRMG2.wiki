@@ -1,4 +1,4 @@
-<h1>Model Steps</h1>
+This table contains the name and description of each model step along with which input files are used and which output files are created or edited.
 
 <table class="table table-striped" style="font-family: helvetica; margin-left: auto; margin-right: auto;">
 <thead>
