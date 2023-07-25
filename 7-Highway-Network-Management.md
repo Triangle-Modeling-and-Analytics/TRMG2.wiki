@@ -17,8 +17,8 @@ This layer is in the "master/networks" folder.
 
 ![Master Network](images/roadway_manager/master_links.png)
 
-The layer contains fields for base and project attributes. **All projects should be coded within this layer, using the coding guidance provided below.** There is space for links to have up to 5 associated projects.
-Note that the master route system is built off of the master link layer. 
+The layer contains fields for base and project attributes. **All future year projects should be coded within this layer, using the coding guidance provided below.** There is space for links to have up to 5 associated projects.
+Note that the master route system is built off of the master link layer.  
 
 # RoadwayProjectList.csv
 
@@ -55,6 +55,8 @@ value will remain 2.
 During scenario creation, ALL fields for a selected 
 project will be copied over to the base project attributes (even fields with 
 null values). Thus, if a project is in the p1ID field, then **fill out ALL p1 attribute fields**. If it is left blank intentionally, those attribute values will also be blank (or zero). A good way to avoid this is to copy and paste all network attributes into the p1 attribute fields and manually change those associated with the project. Note that the project ID that was used to update attributes will appear in the ‘UpdatedWithP’ field.
+
+In general, create the .net file before starting any highway coding. Also, keep the MasterRoutes.rts file open (but it can be hidden) during highway coding. This method allows the transit route system to update automatically for most highway attribute changes.
 
 ## Links with Multiple Projects
 Also note that there are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These 
