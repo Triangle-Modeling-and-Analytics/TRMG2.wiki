@@ -40,10 +40,9 @@ attribute will be used.
 Note on mode codes: see the 'Mode_ID' field in networks/transit_mode_table.csv
 to see which integer mode codes line up with which transit types.
 
-# rts_creation_results.csv
+# Comparing Scenario Routes with Master Routes 
 
-This report gets generated upon running the Create Scenario model step. It will be located in the same directory as the scenario route system
-and it contains information to determine if the transfer from the master to the scenario worked well.
+The rts_creation_results.csv file is generated upon running the Create Scenario model step. It will be located in the same directory as the scenario route system and it contains information to determine if the transfer from the master to the scenario worked well.
 
 ![](images/transit_manager/rts_creation_results.png)
 
@@ -52,7 +51,7 @@ scenario route systems. Large deviations, either in absolute or percentage
 terms, indicate a problem that needs manual review. Additionally, a count of
 the number of missing stops is provided.
 
-# Example issues and solutions
+# Transfer issues and solutions
 
 The two most common problems encountered are that the scenario route will either
 be longer or shorter than the master route.
