@@ -106,17 +106,18 @@ model that cannot (or are not) made in the real world. For example, as freeway
 congestion increases, the model might send vehicles down off-ramps and back up 
 on-ramps to make use of excess capacity. 
 
-A turn penalty is often employed to prevent this movement. However, turn penalties are stored in separate files and are are based on link
-IDs. These link IDs can change over time as people edit the master link layer,
-and they will often forget to check/update turn penalties. Therefore,
-the preferred approach is to use link geography to prevent flows. This way,
-when others are working on the layer, flow restrictions are clear.
+A turn penalty is often employed to prevent this movement. However, turn penalties are based on link
+IDs which can change over time as people edit the master link layer.
+Updating the turn penalty file may get forgotten. 
 
-An example of this is shown below. The US-1 / I-40 interchange near Crossroads
+The preferred approach is to use link geography to prevent flows. This way,
+flow restrictions are clear.
+
+An example is shown below. The US-1 / I-40 interchange near Crossroads
 has auxiliary lanes that vehicles use to exit and enter the
 freeway. In the real world, it is physically possible for cars to use those
 lanes for through travel, but no meaningful volume does so. The image below
-shows how the TRMG2 link layer is modified to reflect this without using
+shows how the link layer is modified to reflect this without using
 turn penalties. Vehicles can follow the red or green paths, but they cannot
 travel directly through the interchange on the auxiliary lane as the red and
 green paths do not intersect at a node.
@@ -140,12 +141,14 @@ link layer.
 
 ## Toll Links
 
-For toll links, enter the toll cost on the base field TollCostT/TollCostNT and 
+For all toll links, enter the toll cost on the base field TollCostT/TollCostNT and 
 identify the toll type in the project (p1-p5) TollType field. Note that the 
 TollCost represents the total toll for that link. It can be entered as a lump 
 sum for a particular section of toll road (e.g., at a toll gantry) or as a cost 
 on all links of a project by multiplying the toll cost per mile by the link 
-length. A link should not be identified with TollCostT/TollCostNT unless it has 
+length. 
+
+A link should not be identified with TollCostT/TollCostNT unless it has 
 TollCost assigned to it. For now, since the TollCost is a base data item, the 
 toll cost value cannot be adjusted in a scenario. If toll gantries are being 
 used, care must be taken to make sure that all links on the toll road are 
@@ -170,14 +173,13 @@ Ignored for freeways and superstreets (restrictive median is assumed).
 
 ## Ramps
 
-Ramps are treated differently. Capacities of ramps are not required. During a model 
+Ramps are treated differently in TRMG2. Capacities of ramps are not required. During a model 
 run, the ramp HCMType takes the classification of a link that it is attached to. 
 This change is noted in the scenario_links.dbd layer in the field ‘ramp’. This 
 field is added to note that it was originally classified as a ramp but the HCMType 
 was changed during the model run. 
 
-In a scenario_links.dbd file, notice that there are no HCMType = ‘ramp’, and the ramp field = ‘yes’ for any link that was originally classified as a ramp. Note also that this classification may result in unexpected 
-classification, especially where ramps are split between the on-ramp end and the 
+In a scenario_links.dbd file, notice that there are no HCMType = ‘ramp’ and Ramp = ‘yes’ for any link that was originally classified as a ramp. Note also that this may result in unexpected classification, especially where ramps are split between the on-ramp end and the 
 off-ramp end. For example, in these cases it might classify the on-ramp end as 
 “Freeway” and the off-ramp end as “Arterial.”
 
