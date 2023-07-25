@@ -1,10 +1,8 @@
 # Intro
 
 TRMG2 contains a generalized transit manager. Given a list of transit project IDs, 
-it transfers routes from a master link layer to a scenario link layer. It
+it transfers routes from a master route layer to a scenario route layer. It
 also includes reporting features to review how well the process performed.
-
-# How it works
 
 In the master route system, each route includes specific stop locations. These
 stop locations are spatially joined to the scenario highway network's node layer.
@@ -15,21 +13,19 @@ In future year scenarios, areas of the highway network can look very different
 from the base year. For example, a road where a bus route was located in the base year may
 be closed. This tool will find a new shortest path between the transit stops.
 
-# How to manage transit using this tool
-
-## Master Transit Route System
+# Master Transit Route System
 
 The model uses a master route system. This route system should have every route coded. Scenarios are then created
-by choosing from these master routes using a transit project list. To facilitate this, each master route must have a
+by choosing from routes using a transit project list. To facilitate this, each master route must have a
 project ID in a field labeled "ProjID". Multiple routes can have the same project ID. This allows them to be grouped and turned on or off together. This
 is particularly helpful given the need to break real-world transit routes into two directional routes in the model. Including "Project 1" in a scenario can turn on both the east- and westbound sections of that project.
 
 Because the scenario route system is created by linking stops together, stops
 also work as guideposts. If a route takes an odd path to serve additional
 areas, the stops placed along that path will make sure the scenario route
-matches. If a scenario route does not match well, consider adding more stops.
+matches. 
 
-## TransitProjectList.csv
+# TransitProjectList.csv
 
 This file, specific to each scenario, contains a list of transit project IDs to
 include.
