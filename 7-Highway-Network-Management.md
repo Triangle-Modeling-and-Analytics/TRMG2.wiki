@@ -28,7 +28,7 @@ top level of the scenario directory.
 ![PList Location](images/roadway_manager/project_list_location.png)
 
 The file contains a single column named "ProjID" along with a list of project
-IDs that will be included in the scenario. Note that the order projects appear is important. For example, take a network link that is associated with 2+ project IDs and within the project list, multiple projects appear. The project that appears LAST in the list will be used to populate attributes for this link. See Project Coding for further details.
+IDs that will be included in the scenario. Note that the order projects appear is important. Projects should be listed in the order that they will be implemented. The attributes associated with the link’s last project will be used to update values. See Project Coding for further details.
 
 ![PList](images/roadway_manager/project_list.png)
 
