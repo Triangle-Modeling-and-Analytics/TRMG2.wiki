@@ -42,7 +42,11 @@ to see which integer mode codes line up with which transit types.
 
 # Project Coding
 
-Open the MasterRoutes.rts file. Create a new .net file to activate the Route Editing toolbar.
+Within the master route layer, use 'transit projects' to represent new transit systems or routes or attribute changes to existing routes. Each project is associated with a user-defined project ID. During scenario creation, if the project ID is listed in the TransitProjectList.csv file, that route will be included and the project attributes overwrite the base attributes.
+
+The project attribute fields include: Fare and Headway (AM, MD, PM, NT)
+
+To begin transit route coding, open the MasterRoutes.rts file. Create a new .net file, then activate the Route Editing toolbar.
 
 # Comparing Scenario Routes with Master Routes 
 
