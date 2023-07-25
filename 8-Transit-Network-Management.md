@@ -27,10 +27,12 @@ matches.
 
 # TransitProjectList.csv
 
-This file, specific to each scenario, contains a list of transit project IDs to
-include.
+Each scenario must have a copy of this file as an input. It is located in the top level of the scenario directory.
 
 ![](images/transit_manager/transitprojectlist1.png)
+
+This file, specific to each scenario, contains a list of transit project IDs to
+include.
 
 Optionally, it can also override the master route attributes. To do so, simply
 duplicate a field name from the master route system and enter a value. This
