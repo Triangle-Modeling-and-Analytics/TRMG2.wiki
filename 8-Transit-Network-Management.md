@@ -27,30 +27,23 @@ matches.
 
 # TransitProjectList.csv
 
-Each scenario must have a copy of this file as an input. It is located in the top level of the scenario directory.
+Each scenario must have a copy of this file as an input. It is located in the top level of the scenario directory. This file, specific to each scenario, contains a list of transit project IDs to include.
 
-![](images/transit_manager/transitprojectlist1.png)
-
-This file, specific to each scenario, contains a list of transit project IDs to
-include.
-
-Optionally, it can also override the master route attributes. To do so, simply
-duplicate a field name from the master route system and enter a value. This
+It can also override the master route attributes. To do so, enter the alternative attribute values within the data fields in the master route layer. This
 eliminates the need to code duplicate routes simply to capture attribute changes
 (e.g. an identical route but with shorter headways). If using the override
-columns (as in the picture below), empty cells simply mean that the master
+columns (as in the picture below), empty cells infer that the master
 attribute will be used.
 
 ![](images/transit_manager/transitprojectlist2.png)
 
 Note on mode codes: see the 'Mode_ID' field in networks/transit_mode_table.csv
-to see which integer mode codes line up with which tranit types.
+to see which integer mode codes line up with which transit types.
 
-## rts_creation_results.csv
+# rts_creation_results.csv
 
-This report will be located in the same directory as the scenario route system
-created by the transit manager. It contains information to determine if
-the transfer process worked well.
+This report gets generated upon running the Create Scenario model step. It will be located in the same directory as the scenario route system
+and it contains information to determine if the transfer from the master to the scenario worked well.
 
 ![](images/transit_manager/rts_creation_results.png)
 
