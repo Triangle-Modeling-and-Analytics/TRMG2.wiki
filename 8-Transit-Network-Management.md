@@ -48,6 +48,14 @@ The project attribute fields include: Fare and Headway (AM, MD, PM, NT)
 
 To begin transit route coding, open the MasterRoutes.rts file. Create a new .net file, then activate the Route Editing toolbar.
 
+## Tips for Successful Project Coding
+
+1. Initially code a new transit route without stops. Then begin to add stops by selecting the newly created route and all other existing routes along that corridor. Place new stops at the same location as existing stops (for other routes). This method allows stops for multiple routes to be associated to one node, including the beginning and end stops. This technique also minimizes instances of ‘node clusters’ along a highway link which results in excessive small link segments.
+
+2. For new routes that will traverse bifurcated or one-way links at any point, start the route on any of the one-way links to inform TRMG2 of directionality for the IB/OB route. The route can always be extended in either direction from this link. This method helps the user take advantage of the Add Reverse of Route tool within the Route Editing toolbar.
+
+3. New transit routes or alternative alignment for existing routes need to be coded in the Master Routes file. Transit route coding should not occur in a scenario route system. The stops associated with these routes need to be tagged or recognized by TRMG2 and this only happens during the Create Scenario step.
+
 # Comparing Scenario Routes with Master Routes 
 
 The rts_creation_results.csv file is generated upon running the Create Scenario model step. It will be located in the same directory as the scenario route system and it contains information to determine if the transfer from the master to the scenario worked well.
