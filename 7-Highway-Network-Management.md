@@ -4,24 +4,31 @@ project IDs to include in each scenario.  When a scenario is being created, the
 scenario creation tool reads the user-provided list of project IDs, and includes those projects in
 the scenario network.
 
-This arrangement facilitates model application several ways.
-
+This arrangement facilitates model application in several ways:
 - Central database of projects
 - Avoids repetitive coding tasks
-- Provides clarity as to which projects are included in a scenario
+- Provides clarity as to which projects are included in a given scenario
 
 This page provides guidance on how to use the project management system, which
 has been designed to be lightweight and easy to learn.
 
+# Master Link Layer
+This layer is in the "master/networks" folder.
+
+![Master Network](images/roadway_manager/master_links.png)
+
+The layer contains fields for base and project attributes. **All projects should be coded within this layer, using the coding guidance provided below.** There is space for links to have up to 5 associated projects.
+Note that the master route system is built off of the master link layer. 
+
 # RoadwayProjectList.csv
 
-Each scenario must have a copy of this file as an input.  It is in the
+Each scenario must have a copy of this file as an input.  It is located in the
 top level of the scenario directory.
 
 ![PList Location](images/roadway_manager/project_list_location.png)
 
 The file contains a single column named "ProjID" along with a list of project
-IDs that will be included in the scenario.
+IDs that will be included in the scenario. Note that the order projects appear is important. For example, take a network link that is associated with 2+ project IDs and within the project list, multiple projects appear. The project that appears LAST in the list will be used to populate attributes for this link. See Project Coding for further details.
 
 ![PList](images/roadway_manager/project_list.png)
 
@@ -29,18 +36,11 @@ This file must be present even if no projects are being included in the scenario
 (a base year network). To create a base year network, simply create a
 RoadwayProjectList.csv file with the ProjID column without including any IDs.
 
-# Master Link Layer
-This layer is in the "master/networks" folder.
-
-![Master Network](images/roadway_manager/master_links.png)
-
-The layer contains fields for base and project attributes. 
-
 # Project Coding
 
-Use 'highway projects' to represent roadway widenings, new alignments or closings. Each project is associated with a user-defined project ID. During scenario creation, if the project ID is listed in the RoadwayProjectList.csv file, the project attributes overwrite their base counterparts.
+Within the master link layer, use 'highway projects' to represent roadway widenings, new alignments or closings. Each project is associated with a user-defined project ID. During scenario creation, if the project ID is listed in the RoadwayProjectList.csv file, the project attributes overwrite the base attributes.
 
-The project attribute fields include:p1ID, p1ABLanes, p1BALanes, p1PostedSpeed, etc.
+The project attribute fields include:p1ID, p1ABLanes, p1BALanes, p1PostedSpeed, p1HCMMedian, p1DTWB, p1HOV, p1BOSSS and p1TollType
 
 Here is an example of a link with the following attributes within the master link layer:
 
@@ -54,9 +54,9 @@ value will remain 2.
 
 During scenario creation, ALL fields for a selected 
 project will be copied over to the base project attributes (even fields with 
-null values) and the field ‘UpdatedWithP’ will be populated with the project ID.
-Thus, a project is in the p1ID field, then fill out all remaining p1 fields. If it is left blank intentionally, those scenario values will also be blank (or zero). A good way to avoid this is to copy and paste all network attributes into the p1 attribute fields and manually change those associated with the project. 
+null values). Thus, if a project is in the p1ID field, then **fill out ALL p1 attribute fields**. If it is left blank intentionally, those attribute values will also be blank (or zero). A good way to avoid this is to copy and paste all network attributes into the p1 attribute fields and manually change those associated with the project. Note that the project ID that was used to update attributes will appear in the ‘UpdatedWithP’ field.
 
+## Links with Multiple Projects
 Also note that there are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These 
 accommodate links with overlapping projects. If the p1 fields are filled with
 attributes of the A121 project, then project A122 attributes can be placed in
@@ -64,17 +64,14 @@ the p2 fields. **If you include both A121 and A122 in the same scenario, the one
 **listed last in RoadwayProjectList.csv will be used and is the one listed in the 
 'UpdatedWithP' field.** 
 
+## Projects and Project Groups
 It is important to keep projects within the same project group. In 
 other words, do not use the p1 fields for some links of A121 and the p2 fields for 
 others. If projects are split between groups, the scenario creation tool will 
 attempt to clean up the project IDs by putting them in different groups; the scenario tool will need to be restarted to complete the building of the 
 scenario.
 
-If you change a two-way link to one-way, then change the direction on the project 
-(p1Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the 
-topology and link direction. If not, the scenario will build correctly, but the 
-model run will result in an error. 
-
+## Project ID naming convention
 The project ID fields (p1ID, P2Id, etc) are text fields. In the master_links layer, 
 the project ID field can be a decimal number and end in zero (e.g., 182.10), however, 
 when a scenario is built using the RoadwayProjectList.csv file and the project ID is 
@@ -84,28 +81,32 @@ them in a zero (e.g.,182.10).  If you begin the project ID with a letter (e.g., 
 the project ID will be treated as a text field in the .csv file and will retain 
 the zero.
 
-## New location and road closure projects
+## Link Directionality
+If you change a two-way link to one-way, then change the direction on the project 
+(p1Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the 
+topology and link direction. If not, the scenario will build correctly, but the 
+model run will result in an error. 
+
+## New Location and Road Closure Projects
 During scenario creation, after selecting the appropriate project attributes,
 the model takes a second pass of the network.  If any link has -99 lanes in both
 directions it is removed.
 
-Knowing this, coding road closures or new-location projects is simple.  For road
-closures, the project lane fields (e.g., p1ABLanes/p1BALanes) contain -99.  If 
+To represent road closures, make the project lane fields (e.g., p1ABLanes/p1BALanes) contain -99.  If 
 the project is included in the scenario, the -99 lane information will cause the 
-link to be removed. New location projects have a -99 in the base lane fields 
-(e.g., ABLanes/BALanes) attribute information.  This way, the links are removed 
-unless the project is selected for that scenario.
+link to be removed. 
 
-# Turn Penalties
+New location projects have a -99 in the base lane fields 
+(e.g., ABLanes/BALanes) attribute information.  If the project is included within the scenario project list, it remains in the network. If the project is not included in the scenario project list, these links get removed.
+
+## Turn Penalties
 
 Turn penalties are used to penalize or prohibit vehicle flows in the
 model that cannot (or are not) made in the real world. For example, as freeway
-congestion increases, the model might send vehicles down off ramps and back up the
-on ramp to make use of the excess capacity. A turn penalty is often employed
-to prevent this movement.
+congestion increases, the model might send vehicles down off-ramps and back up 
+on-ramps to make use of excess capacity. 
 
-However, turn penalties are stored in a separate file and are not visible when
-looking at the link layer. Turn penalties are based on link
+A turn penalty is often employed to prevent this movement. However, turn penalties are stored in separate files and are are based on link
 IDs. These link IDs can change over time as people edit the master link layer,
 and they will often forget to check/update turn penalties. Therefore,
 the preferred approach is to use link geography to prevent flows. This way,
@@ -137,7 +138,7 @@ A third case is at the intersection of Walnut Street and Piney Plains.
 In nearly every case, turn penalties can be avoided by editing the
 link layer.
 
-# Toll Links
+## Toll Links
 
 For toll links, enter the toll cost on the base field TollCostT/TollCostNT and 
 identify the toll type in the project (p1-p5) TollType field. Note that the 
@@ -158,7 +159,7 @@ TollType = 'HOT' (all vehicles pay toll except HOV: SOV – 1x, HOV – 0x, SUT 
 Note that the percentage of vehicles with transponders (TollCostT vs TollCostNT) 
 can be changed in the model setup. See parameter 'TransponderRatio'.
 
-# HCMedian Type
+## HCMedian Type
 
 HCMMedian should be coded consistently across the region: 
 - Restrictive - 8% capacity increase, with median or barrier and divided facility.
@@ -167,7 +168,7 @@ HCMMedian should be coded consistently across the region:
 
 Ignored for freeways and superstreets (restrictive median is assumed). 
 
-# Ramps
+## Ramps
 
 Ramps are treated differently. Capacities of ramps are not required. During a model 
 run, the ramp HCMType takes the classification of a link that it is attached to. 
@@ -180,7 +181,7 @@ classification, especially where ramps are split between the on-ramp end and the
 off-ramp end. For example, in these cases it might classify the on-ramp end as 
 “Freeway” and the off-ramp end as “Arterial.”
 
-# Auxiliary Lanes
+## Auxiliary Lanes
 
 For controlled access facilities with ramps, if there is an auxiliary lane or 
 continuous lane between ramp termini that is greater than 1 mile in length, the lane should be coded as an additional general-purpose lane. If the distance is less than 1 mile, the auxiliary lane 
