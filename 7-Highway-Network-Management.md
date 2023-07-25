@@ -65,11 +65,7 @@ the p2 fields. **If you include both A121 and A122 in the same scenario, the one
 'UpdatedWithP' field.** 
 
 ## Projects and Project Groups
-It is important to keep projects within the same project group. In 
-other words, do not use the p1 fields for some links of A121 and the p2 fields for 
-others. If projects are split between groups, the scenario creation tool will 
-attempt to clean up the project IDs by putting them in different groups; the scenario tool will need to be restarted to complete the building of the 
-scenario.
+Projects with the same project ID should be coded in the same field across links. For example, if project A1000 is added to p2ID on a given link, then A1000 should be added in at p2ID on all other links associated with this project. TRMG2 will check for this and update the scenario links layer, but the scenario creation step will need to be restarted to complete this model step. In some cases, the tool will not be able to reconcile the projects into the same group and will create an error. In this case, manually place the projects in the same group.
 
 ## Project ID naming convention
 The project ID fields (p1ID, P2Id, etc) are text fields. In the master_links layer, 
