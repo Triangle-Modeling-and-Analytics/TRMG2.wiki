@@ -1,13 +1,13 @@
 # Intro
 
 Models are used to predict travel behavior given various scenarios of land use
-and transport capacity. Base year scenarios are used to verify that model
+and transport capacity. Validation year scenarios are used to verify that model
 predictions are reasonable while future year scenarios are used to make
-planning decisions.
+planning decisions. The model package includes validation year, the MTP year, plus interim year scenarios.
 
-# Base year scenario
+# Validation year scenario
 
-The model comes with the base year scenario folder included. Find it under
+The model comes with the validation year scenario folder included. Find it under
 the "scenarios" directory. Note that it includes both the highway and transit
 project lists.
 
