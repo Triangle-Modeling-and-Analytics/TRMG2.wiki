@@ -187,4 +187,4 @@ For controlled access facilities with ramps, a continuous on/off ramp (auxiliary
 * I-40 WB from Wade Ave to Harrison Ave (a continuous on/off ramp between the two interchanges that is just over 1 mile) 
 * I-40 EB from Wade Ave to NC 54 (a continuous on/off ramp between Wade and NC 54) 
 
-There is an informal agreement with FHWA (in regards to the MTP and air quality) that any auxiliary lane greater than 1 mile should be coded as an extra lane of capacity. Thus any auxiliary lane that is less than 1 mile should not be coded as an extra lane of capacity.
+There is an informal agreement with FHWA (in regards to the MTP and air quality) that any auxiliary lane greater than 1 mile (measured from gore to gore) should be coded as an extra lane of capacity. Thus any auxiliary lane that is less than 1 mile should not be coded as an extra lane of capacity.
