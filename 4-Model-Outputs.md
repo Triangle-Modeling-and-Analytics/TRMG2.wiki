@@ -108,6 +108,17 @@ summary table of motorized and non-motorized trips for each trip purpose
 </tr>
 <tr>
 <td style="text-align:left;">
+/accessibility
+</td>
+<td style="text-align:left;">
+access_transit and access_walk
+</td>
+<td style="text-align:left;">
+Maps with walk and transit accessibility.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
 /maps
 </td>
 <td style="text-align:left;">
