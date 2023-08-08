@@ -130,6 +130,26 @@ TransCAD matrix file with skim data used to calculate the congested travel time,
 </tr>
 <tr>
 <td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+net_am.net
+</td>
+<td style="text-align:left;">
+TransCAD network file used to generate the above referenced skims
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+taz_designation.csv
+</td>
+<td style="text-align:left;">
+disadvantaged community designation
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
 /maps
 </td>
 <td style="text-align:left;">
