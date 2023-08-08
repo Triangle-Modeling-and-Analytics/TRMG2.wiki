@@ -150,6 +150,17 @@ disadvantaged community designation
 </tr>
 <tr>
 <td style="text-align:left;">
+/equity/maps
+</td>
+<td style="text-align:left;">
+DC_Jobs_*.map
+</td>
+<td style="text-align:left;">
+TransCAD maps showing jobs within 30 minutes by auto, nonauto, transit and walk (nonauto mode is both transit and walk)
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
 /maps
 </td>
 <td style="text-align:left;">
