@@ -161,6 +161,37 @@ TransCAD maps showing jobs within 30 minutes by auto, nonauto, transit and walk 
 </tr>
 <tr>
 <td style="text-align:left;">
+/equity/mode_shares
+</td>
+<td style="text-align:left;">
+hb_trip_mode_shares_*_by_all.csv
+</td>
+<td style="text-align:left;">
+mode share data for all home based trip purposes for disadvantaged community zones
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+hb_trip_stats_by_modeperiod_*_by_all.csv
+</td>
+<td style="text-align:left;">
+mode share data for all home based trip purposes by period for disadvantaged community zones
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+nm_summary_*.csv
+</td>
+<td style="text-align:left;">
+non-motorized share data by trip purposes for disadvantaged community zones
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
 /maps
 </td>
 <td style="text-align:left;">
