@@ -119,6 +119,17 @@ maps with walk and transit accessibility
 </tr>
 <tr>
 <td style="text-align:left;">
+/equity
+</td>
+<td style="text-align:left;">
+coc_skim_AM.mtx
+</td>
+<td style="text-align:left;">
+TransCAD matrix file with skim data used to calculate the congested travel time, transit time, delay and congested VMT for all disadvantaged communities
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
 /maps
 </td>
 <td style="text-align:left;">
