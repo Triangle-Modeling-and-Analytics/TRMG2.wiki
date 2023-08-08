@@ -53,6 +53,36 @@ This directory contains many useful maps, tables and matrices including:
 
 Note: files in the trip_conservation folder were used during model development to ensure that trips weren't being lost between model steps. They can be largely ignored.
 
+## Equity
+The TRMG2 built-in summaries include output performance measures that can support the evaluation of equity for plans or projects. TRMG2’s  synthetic population is used to create three categories of disadvantaged communities at the zonal level. Here, “disadvantaged communities” refer to zones that are identified as having a majority disadvantaged communities/ persons for the given the criteria. 
+
+Calculations: for the given criteria, calculate the percentage of households with that criteria per zone for all zones. Use the zonal percentages to determine the 75th percentile threshold for the region. Any zone above the threshold is identified as a disadvantaged community for the given criteria.    
+
+* Zero car: households with no vehicles 
+* Poverty: poverty households defined by Census using income, household size, presence of children, and presence of a senior 
+* Senior: 1 or 2 person households with seniors
+
+These are the following measures of equity.
+
+### Accessibility 
+Logsums can be considered a weighted average accessibility. In this analysis, the major accessibility metrics (single occupant vehicles, transit and walk) are the logsums from three separate gravity models. These models take into consideration both the time separation between zones and the number of attractions informed by the diversity of development within the zone.
+Accessibility maps are generated using TRMG2 standard outputs joined to the TAZ layer. Initial breakpoints were identified using TransCAD’s “optimal breaks” setting, those breakpoints were then hard coded so that all scenarios use the same cutoffs as the base year scenario. These maps are stored in output/_summaries/accessibility. 
+
+### Jobs within 30 minutes
+Using zone to zone travel times for auto, transit, walk and non-auto during the AM period, identify all zonal interchanges with a travel time less than 30 minutes. Identify the number of jobs available at the destination location. Tabulate the number of jobs accessible for all zones identified as poverty, zero car, and senior and store this information on the output socio-economic data table. Generate thematic maps that show the magnitude of jobs available for each zone by disadvantaged community.  These maps are stored in output/_summaries/equity/maps.
+
+### Non-motorized trip share
+Using the non-motorized model output by person, aggregate on the household ID and sum the NM trips by household. Calculate the total NM trips and the NM trip share for each disadvantaged community designation. This is stored in output/_summaries/equity/ mode_shares.
+
+### Transit mode share
+Using the output from the mode choice model, summarize the mode share (auto and transit) for zones with walk access to transit only. These are in the output/_summaries/equity/mode_shares folder.
+
+### Average commute time
+Using zone to zone travel times for auto and transit and the zone to zone home-based work trips calculate a weighted travel time for both modes. Transit uses the total transit time and only the zone interchanges with transit. Summarize the average commute time for auto and the average commute time for transit. These stats are located under output/_summaries/equity/ coc_skim_AM.mtx.
+
+### Vehicle-hours of delay and congested VMT
+Skim the loaded network minimizing congested travel time and skimming delay and VMT. Use the output matrices to calculate the average delay and congested VMT for each disadvantaged community. These are located under output/_summaries/equity/ coc_skim_AM.mtx. 
+
 # Matrices
 
 Matrices can be used to summarize and investigate various steps of the model.
