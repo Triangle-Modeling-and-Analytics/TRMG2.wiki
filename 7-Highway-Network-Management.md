@@ -58,7 +58,7 @@ null values). Thus, if a project is in the p1ID field, then **fill out ALL p1 at
 
 In general, create the .net file before starting any highway coding. Also, keep the MasterRoutes.rts file open (but it can be hidden) during highway coding. This method allows the transit route system to update automatically for most highway attribute changes.
 
-## Roadway Improvements near Validation Year
+## Roadway Improvements around Validation Year
 While reviewing the master links layer, if links have incorrectly coded attributes in the validated base year, then those attributes should be updated. This would typically apply to HCMType, AB/BALanes, PostedSpeed, DTWB, HCMmedian, etc. However, if roadways have been improved after the current validation year (e.g. after 1/1/2020 for TRMG2v1.3), then a project should be created in the p1ID-p4ID fields and these projects should be added to the first year of the MTP cycle project list (e.g. for the 2050 MTP, these project IDs would be added to the 2030 project list).  When the validation year gets pushed out, these projects should be added to the base attributes of the new master links layer and the p1ID-p4IDs would be removed from the master links layer and the interim year project lists.
 
 ## Links with Multiple Projects
