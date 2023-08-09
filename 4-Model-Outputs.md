@@ -59,7 +59,7 @@ The TRMG2 built-in summaries include output performance measures that can suppor
 Calculations: for the given criteria, calculate the percentage of households with that criteria per zone for all zones. Use the zonal percentages to determine the 75th percentile threshold for the region. Any zone above the threshold is identified as a disadvantaged community for the given criteria.    
 
 * Zero car: households with no vehicles 
-* Poverty: households that are within 150% of the poverty threshold defined by Census using income, household size, presence of children, and presence of a senior 
+* Poverty: households that are within 150% of the poverty threshold defined by Census using income, household size, presence of children, and presence of a senior (for example, if the Census 2-person household poverty line is set at $20,000 annual household income, TRMG2 identifies households earning less than $20,000 * 150% = $30,000 as poverty households)
 * Senior: households with seniors
 
 These are the following measures of equity.
