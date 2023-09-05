@@ -35,14 +35,4 @@ TRMG2. The model can be cloned or unzipped into any directory you choose.
 Find the 'trmg2.model' file, drag and drop it into TransCAD (or from TC, use File -> Open).
 
 All model scripts are compiled automatically when the flowchart is opened. This
-simplifies model installation and also ensures that the latest scripts are used.
-
-<h1>Run the model</h1>
-
-Follow these steps to run the model:
-
-1. From the scenario drop-down menu and select the desired scenario. Click the Add/Remove Scenarios button if a desired scenario doesn't appear within the drop-down menu.
-2. From the TRMG2 menu, select Create Scenario. Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the Create Scenario step. 
-3. Click the Modify Parameters button to access a variety of adjustable parameters. This steps is OPTIONAL. 
-4. Use the green arrow buttons to start the model run(s). 
- 
+simplifies model installation and also ensures that the latest scripts are used. 
