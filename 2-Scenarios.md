@@ -82,7 +82,7 @@ under active development.
 
 6. Note that Area Type is dynamic. It is a calculated field based on the scenario's SE data and network geography. Apply caution when comparing TAZ area type across multiple scenarios, as the value and designation may change.
 
-# Running the scenario
+# Run scenarios
 
 The scenario can be run using the green play arrow in the toolbar. This is the
 most common method. Alternatively, individual model steps can be run by right
