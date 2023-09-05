@@ -67,6 +67,8 @@ in GitHub easier. The flowchart can be used to browse to those files or open
 them in TransCAD. Currently, CSV files cannot be edited in TransCAD, but this is
 under active development.
 
+6. From the TRMG2 menu, select Create Scenario. Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the Create Scenario step.
+
 ## Other Helpful Tips
 1. Change the initial congested time to 2020 or 2050 (e.g. init_cong_time_2050.bin ) based on the scenario being run.  This will reduce model run time.  
 
