@@ -1,4 +1,4 @@
-Tools are embedded in TRMG2 and no further installation required. The user can run these tools after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Tools”. All tools can be called from there.
+Tools are embedded in TRMG2 and no further installation required. The user can run these tools after one or two model runs are complete. These tools are located under the “TRMG2” menu that appears after the model is opened in TransCAD. Click “TRMG2” on the menu bar and select, “Tools”. All tools can be called from there. Make sure the dropdown menu has the appropriate scenario selected before running the tools (user may need to re-select the appropriate scenario).
 
 # Highway Analysis
 
