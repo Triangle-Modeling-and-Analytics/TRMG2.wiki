@@ -144,6 +144,24 @@ nm_summary.csv
 <td style="text-align:left;">
 summary table of motorized and non-motorized trips for each trip purpose
 </td>
+<tr>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+overall_mode_shares_bycounty.bin
+</td>
+<td style="text-align:left;">
+total trips by mode and county
+</td>
+<tr>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+overall_mode_shares_bytaz.bin
+</td>
+<td style="text-align:left;">
+total trips by mode and TAZ
+</td>
 </tr>
 <tr>
 <td style="text-align:left;">
