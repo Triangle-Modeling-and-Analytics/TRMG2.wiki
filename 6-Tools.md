@@ -42,8 +42,7 @@ converged travel demand and use the Fixed OD assignment utility.
   - Large changes in the roadway network that might affect destination choice
   decisions. For example, a new alternative with many new projects included.
 
-- Create a new scenario
-  Create a new scenario following the 
+- Create a new scenario following the 
   [[scenario creation guide|Scenario-Creation]]. This scenario should look almost 
   the same as an already run scenario, but it may have an extra project included 
   or have small changes in the roadway network after the automated creation.
