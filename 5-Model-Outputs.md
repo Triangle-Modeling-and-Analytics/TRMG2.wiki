@@ -130,6 +130,15 @@ Brief Description
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
+hhstrata.csv
+</td>
+<td style="text-align:left;">
+total number of households within each of the 5 household strata
+</td>
+<tr>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
 nm_summary.csv
 </td>
 <td style="text-align:left;">
