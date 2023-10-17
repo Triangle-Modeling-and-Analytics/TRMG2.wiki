@@ -340,7 +340,7 @@ LOS D and E hourly lane capacities calculated using HCMType and area
 type.
 </td>
 <td style="text-align:left;">
-Caliper
+The primary source for capacities is the North Carolina Statewide Model (NCSTM) model, averaged over the entire piedmont and calibrated using NCHRP 825 and observed counts. Differentiation by median type was included.
 </td>
 </tr>
 <tr>
