@@ -163,6 +163,12 @@ TollType = 'HOT' (all vehicles pay toll except HOV: SOV – 1x, HOV – 0x, SUT 
 Note that the percentage of vehicles with transponders (TollCostT vs TollCostNT) 
 can be changed in the model setup. See parameter 'TransponderRatio'.
 
+For existing toll links (Triangle Expressway and NC 540 from I-40 to NC 55), tolls are applied at the specific links where existing toll gantries are located.
+
+Because future toll gantry locations are unknown, for future toll links (NC540 from NC 55 east), tolls are applied on individual links on a per mile basis using the same rate (transponder $0.20/mile, non-transponder $0.39/mile). 
+
+For Managed Lane projects, the same toll values were used. Note that because of the model structure (congestion and delay are calculated differently and this impacts how traffic is assigned to parallel facilities), the managed lanes had very low assignments. Toll rates may be revisited in the future.
+
 ## HCMedian Type
 
 HCMMedian should be coded consistently across the region: 
