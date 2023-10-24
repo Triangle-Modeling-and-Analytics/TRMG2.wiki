@@ -294,9 +294,9 @@ that by adjusting all non-modified zones to maintain the original totals.
 - Input
   - Original SE: the original SE data file which is used to calculate county
     control totals. It is not modified by the tool.
-  - New SE: new SE data where some zones have been modified. This file is modified by the tool.
+  - New SE: new SE data where some zones have been modified. This file is modified by the user and the tool. When changing HH or HH_Pop in a TAZ, it is important to keep the HH / HH_Pop ratio consistent within that TAZ.  For example, in a TAZ if you initially have 366 HHs and 1277 HH_Pop and want to reduce HH_Pop by 1000, then HHs should be reduced by a similar margin; the new HHs would be 80.
   - Base SE: Optional argument that if provided, only the growth since the base year
-    is modified (no zone will have less than base year se data).
+    is modified (no zone will have less than base year se data). This file is NOT modified, but is only used to determine the growth between the base and original SE data to determine which TAZs should be changed in the New SE file.
   - TAZ Layer: Defaults to the master TAZ layer. The TAZ layer is not modified,
     and is only used to lookup the county for each zone.
 
