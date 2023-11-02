@@ -1,7 +1,7 @@
 # Acronyms
 
-This is a page of acronyms found in the model. These are often used to shorten
-file, field, or matrix core names.
+These acronyms are used in the model often to shorten
+file, field, or matrix core names. 
 
 ## Market Segments
 
