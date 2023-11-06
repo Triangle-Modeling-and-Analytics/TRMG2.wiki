@@ -5,7 +5,7 @@ trmg2.model file.
 <h1>TransCAD and Computer Information</h1>
 
 TRMG2 v1.0 uses TransCAD 9 Build 32765. Later versions require different 
-Builds (e.g. v1.1 requires 32875 ; v1.2 requires 32885). See the release notes for which Build is required. 
+Builds (e.g. v1.1 requires 32875 ; v1.2 requires 32885 ; v1.3 requires 32895). See the release notes for which Build is required. 
 If your version of TC is too old, a warning message will appear when opening the flow chart.
 
 As of 2022, Caliper achieved the best processing times using the latest Dell
@@ -34,3 +34,14 @@ Find the 'trmg2.model' file, drag and drop it into TransCAD (or from TC, use Fil
 
 All model scripts are compiled automatically when the flowchart is opened. This
 simplifies model installation and also ensures that the latest scripts are used. 
+
+<h1>Model Numbering Convention</h1>
+
+TRMG(a)v(b).(c).(d)
+
+(a) -- model built, calibrated, validated
+(b) -- major changes completed (study area expansion, SE data forecast revisions, MTP project edits)
+(c) -- moderate changes completed (capacity restrained assignment type or mode choice model parameter modification)
+(d) -- minor changes completed (network coding error correction or zonal centroid connector modification)
+
+For example, TRMG2v1.3.1.
