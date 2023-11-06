@@ -58,7 +58,7 @@ Trip types have the following pattern:
   - Short: Activity below 30 minutes
   - All: Long and short durations (meaning duration was not used to stratify)
 
-## University Trips
+## University Trip Types
 
 - UC1: On Campus
 - UCC: Inter Campus (campus to campus)
