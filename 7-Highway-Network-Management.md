@@ -36,7 +36,7 @@ This file must be present even if no projects are being included in the scenario
 (a base year network). To create a base year network, simply create a
 RoadwayProjectList.csv file with the ProjID column without including any IDs.
 
-# Project Coding
+# Project Coding Info & Tips
 
 Within the master link layer, use 'highway projects' to represent roadway widenings, new alignments or closings. Each project is associated with a user-defined project ID. During scenario creation, if the project ID is listed in the RoadwayProjectList.csv file, the project attributes overwrite the base attributes.
 
