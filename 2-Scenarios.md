@@ -69,19 +69,6 @@ under active development.
 
 6. From the TRMG2 menu, select Create Scenario. Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the Create Scenario step.
 
-## Other Helpful Tips
-1. Change the initial congested time to 2020 or 2050 (e.g. init_cong_time_2050.bin ) based on the scenario being run.  This will reduce model run time.  
-
-2. The save turning movement tool will not run during a regular model run by default, unless the user turns it on. It can be turned on by making the saveturn parameter=1 in the assignment section in the scenario parameter manager. To turn it on, click the "Modify parameters" button highlighted below and find the assignment section. Then change the value to 1 (default is 0).
-
-3. If a fixed OD assignment will be run, create the new scenario and then go into the scenario input folder to make changes to the scenario links layer, scenario_se.bin file, etc.
-
-4. The ‘UpdatedWithP’ field will indicate which project was the last one to update on the base network attributes. If it is empty, the scenario links layer for that link is using the base master link layer attributes. This field is at the end of the master links layer field list just prior to the scenario link attribute calculations.
-
-5. If a FY scenario will be run, double check that the SE file in the ‘Master SE’ field, under the Master Files section is pointing to the correct file prior to creating the scenario. 
-
-6. Note that Area Type is dynamic. It is a calculated field based on the scenario's SE data and network geography. Apply caution when comparing TAZ area type across multiple scenarios, as the value and designation may change.
-
 # Run scenarios
 
 The scenario can be run using the green play arrow in the toolbar. This is the
