@@ -7,7 +7,6 @@
 * Ensure there is enough disk space (100+ GB) before running the model.
 * Check the initial congested times file and ensure it is set to the correct year. Find this under Modify Parameters / Network Calculations / Speeds & Tolls. This will minimize model running time. 
 * Check the Master SE data file and ensure it is set to the correct year. Find this under Modify Parameters / Master Files.
-* The save turning movement tool will not run by default. To turn it on, go to Modify Parameters / Assignment and change the "saveturn" parameter value from 0 to 1. 
 
 ## During a Model Run
 
@@ -21,6 +20,13 @@
 * Get familiar with the wiki which contains LOTS of helpful information. 
 * Interesting and potentially helpful information on POPULATION is located in the Population synthesis files output\resident\population_synthesis and scenario se data bin file output\sedata\scenario_se.bin
 * Interesting and potentially helpful information on the NETWORK is located within the output network \output\networks\scenario_links.dbd.
+
+## Others
+* To test how the model reacts to a small network or sedata modification, use the Fixed OD Assignment Tool. First, create the new scenario, then within the scenario input folder, make the network changes within the scenario links layer, scenario_se.bin file, etc. And then utilize the tool. The model will complete in significantly less time than completing an entire new model run.
+* The save turning movement tool will not run by default. To turn it on, go to Modify Parameters / Assignment and change the "saveturn" parameter value from 0 to 1. 
+* In the output network layer, the ‘UpdatedWithP’ field will indicate which project was used to update network attributes. If it is empty, base master link layer attributes were used. 
+* Note that Area Type is dynamic. It is a calculated field based on the scenario's SE data and network geography. Apply caution when comparing TAZ area type across multiple scenarios as the value and designation may change. 
+
 
 # Acronyms
 
