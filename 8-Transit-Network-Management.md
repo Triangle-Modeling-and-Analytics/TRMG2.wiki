@@ -40,15 +40,13 @@ attribute will be used.
 Note on mode codes: see the 'Mode_ID' field in networks/transit_mode_table.csv
 to see which integer mode codes line up with which transit types.
 
-# Project Coding
+# Project Coding Info & Tips
 
 Within the master route layer, use 'transit projects' to represent new transit systems or routes or attribute changes to existing routes. Each project is associated with a user-defined project ID. During scenario creation, if the project ID is listed in the TransitProjectList.csv file, that route will be included and the project attributes overwrite the base attributes.
 
 The project attribute fields include: Fare and Headway (AM, MD, PM, NT)
 
 To begin transit route coding, open the MasterRoutes.rts file. Create a new .net file, then activate the Route Editing toolbar.
-
-## Tips for Successful Project Coding
 
 1. Initially code a new transit route without stops. Then begin to add stops by selecting the newly created route and all other existing routes along that corridor. Place new stops at the same location as existing stops (for other routes). This method allows stops for multiple routes to be associated to one node, including the beginning and end stops. This technique also minimizes instances of ‘node clusters’ along a highway link which results in excessive small link segments.
 
