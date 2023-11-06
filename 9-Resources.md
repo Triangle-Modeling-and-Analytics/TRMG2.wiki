@@ -7,6 +7,7 @@
 * Ensure there is enough disk space (100+ GB) before running the model.
 * Check the initial congested times file and ensure it is set to the correct year. Find this under Modify Parameters / Network Calculations / Speeds & Tolls. This will minimize model running time. 
 * Check the Master SE data file and ensure it is set to the correct year. Find this under Modify Parameters / Master Files.
+* Detailed information and tips for Network & Transit Route Coding are located within those respective sections of the Wiki.
 
 ## During a Model Run
 
