@@ -3,15 +3,17 @@
 These acronyms are used in the model often to shorten
 file, field, or matrix core names. 
 
-## Market Segments
+## Travel Modes 
 
-- v0: zero-vehicle
-- ilvi: income-low; vehicle-insufficient
-- ilvs: income-low; vehicle-sufficient
-- ihvi: income-high; vehicle-insufficient
-- ihvs: income-high; vehicle-sufficient
+- SOV: Single-occupancy vehicle
+- HOV2: High-occupancy vehicle (2 passengers)
+- HOV3: High-occupancy vehicle (3+ passengers)
+- Auto Pay (Uber/Lyft/Taxi)
+- CV: commercial vehicle
+- SUT: Single-unit trucks
+- MUT: Multi-unit trucks
 
-## Transit
+## Transit Modes
 
 Transit networks/skims/assignment files have the following pattern:
 [access mode]_[primary mode])
@@ -27,17 +29,6 @@ Transit networks/skims/assignment files have the following pattern:
   - cr: commuter rail (Mode = 5)
   - lr: light rail (Mode = 6)
   - all: non-home-based transit trips which use any transit mode
-
-
-## Other Modes
-
-- SOV: Single-occupancy vehicle
-- HOV2: High-occupancy vehicle (2 passengers)
-- HOV3: High-occupancy vehicle (3+ passengers)
-- Auto Pay (Uber/Lyft/Taxi)
-- CV: commercial vehicle
-- SUT: Single-unit trucks
-- MUT: Multi-unit trucks
 
 ## Trip Types
 
@@ -74,3 +65,12 @@ Trip types have the following pattern:
 - UCO: Cambus-based-other (campus to other)
 - UNC: Home-based-campus (home to campus)
 - UHO: Home-based-other (home to other)
+
+## Market Segments
+
+- v0: zero-vehicle
+- ilvi: income-low; vehicle-insufficient
+- ilvs: income-low; vehicle-sufficient
+- ihvi: income-high; vehicle-insufficient
+- ihvs: income-high; vehicle-sufficient
+
