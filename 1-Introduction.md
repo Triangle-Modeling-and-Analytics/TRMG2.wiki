@@ -1,5 +1,3 @@
-<h1>Introduction</h1>
-
 TRMG2 is written entirely in GISDK using the native flowchart interface in
 TransCAD. As a consequence, model installation occurs by opening the
 trmg2.model file.
