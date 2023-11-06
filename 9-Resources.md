@@ -14,6 +14,14 @@
 * After an error pops up (including workspace errors) first fix the errors. Utilize the TRMG2 documentation and wiki plus TransCAD help as resources. 
 * Upon fixing errors (1) delete the entire scenario Input and Output folders before restarting and (2) restart from Create Scenario as the error may impact files generated prior to the error, thus the need to restart from the beginning. 
 
+## After a Model Run
+* Use the Matrix Delete Tool to delete 50GB of model output files that generally aren't used. 
+* Get familiar with the numerous helpful summary outputs located in scenario\output\_summaries 
+* Get familiar with the numerous helpful tools to utilize on a scenario after the model has completely run. Go to the TRMG2 menu / Tools.
+* Get familiar with the wiki which contains LOTS of helpful information. 
+* Interesting and potentially helpful information on POPULATION is located in the Population synthesis files output\resident\population_synthesis and scenario se data bin file output\sedata\scenario_se.bin
+* Interesting and potentially helpful information on the NETWORK is located within the output network \output\networks\scenario_links.dbd.
+
 # Acronyms
 
 These acronyms are used in the model often to shorten
