@@ -39,9 +39,9 @@ simplifies model installation and also ensures that the latest scripts are used.
 
 TRMG(a)v(b).(c).(d)
 
-(a) -- model built, calibrated, validated
-(b) -- major changes completed (study area expansion, SE data forecast revisions, MTP project edits)
-(c) -- moderate changes completed (capacity restrained assignment type or mode choice model parameter modification)
-(d) -- minor changes completed (network coding error correction or zonal centroid connector modification)
+- (a) model built, calibrated, validated
+- (b) major changes completed (study area expansion, SE data forecast revisions, MTP project edits)
+- (c) moderate changes completed (capacity restrained assignment type or mode choice model parameter modification)
+- (d) minor changes completed (network coding error correction or zonal centroid connector modification)
 
 For example, TRMG2v1.3.1.
