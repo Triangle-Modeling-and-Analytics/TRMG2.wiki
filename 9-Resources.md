@@ -1,6 +1,6 @@
 # Tips & Tricks
 
-## Before Running the Model
+## Before a Model Run
 * Use the correct TransCAD version and build number (listed in GitHub Releases). 
 * Run the model directly from your computer’s local hard drive. Do not run from the Desktop or a shared drive.  
 * Open the model by simply dragging and dropping the TRMG2 icon from Windows Explorer onto the TransCAD desktop.
@@ -8,6 +8,11 @@
 * Check the initial congested times file and ensure it is set to the correct year. Find this under Modify Parameters / Network Calculations / Speeds & Tolls. This will minimize model running time. 
 * Check the Master SE data file and ensure it is set to the correct year. Find this under Modify Parameters / Master Files.
 * The save turning movement tool will not run by default. To turn it on, go to Modify Parameters / Assignment and change the "saveturn" parameter value from 0 to 1. 
+
+## During a Model Run
+
+* After an error pops up (including workspace errors) first fix the errors. Utilize the TRMG2 documentation and wiki plus TransCAD help as resources. 
+* Upon fixing errors (1) delete the entire scenario Input and Output folders before restarting and (2) restart from Create Scenario as the error may impact files generated prior to the error, thus the need to restart from the beginning. 
 
 # Acronyms
 
