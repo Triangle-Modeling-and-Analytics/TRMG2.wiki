@@ -44,9 +44,9 @@ In general, create the .net file before starting any highway coding. Also, keep 
 
 ## Link Attributes
 
-* *Dir* - Standard TransCAD directional field. For a project, if a two-way link should be changed to one-way, change p1Dir (orp2Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the topology and link direction. If not, the scenario will build correctly, but the 
+* **Dir** - Standard TransCAD directional field. For a project, if a two-way link should be changed to one-way, change p1Dir (orp2Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the topology and link direction. If not, the scenario will build correctly, but the 
 model run will result in an error.
-* NCDOTClass
+* **NCDOTClass** - This field does not affect model output and is only used for reporting purposes. The NCDOT roadway classification is political and does not always accurately reflect the road's operating characteristics. For a project, this attribute can be maintained, ignored, or assign it to the most close fit.
 * HCMType
 * AB/BALanes
 * PostedSpeed
