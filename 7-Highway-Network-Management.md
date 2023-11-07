@@ -52,9 +52,9 @@ model run will result in an error.
 * **PostedSpeed** - Speed as posted on roadway signage. For transit only links (fixed guideway), average operating speed can be used.
 * **HCMMedian** - This can be Restrictive (with median or barrier and divided facility), NonRestrictive (center turn lanes, one-way streets) or None (no median, typically two- or four-lane highways with no turn lane, median or barrier). This field is ignored for freeways and superstreets (restrictive median is assumed). In general, NonRestrictive gives a 4% capacity increase and Restrictive gives an 8% capacity increase. This attribute (in conjunction with HCMType and Area Type) are used to determine capacity.
 * **DTWB** - Drive/Transit/Walk/Bike. Use this field to determine which modes are allowed on the link. Note that if a "D" is not included, vehicle trips will not be allowed to use the link.
-* **HOV** 
-* **BOSSS**
-* **TollType**
+* **HOV** - This can be None (No occupancy restriction) or HOV (Requires at least 2 occupants to use).
+* **BOSSS** - Bus on Side Shoulder Speed is only used if busses are allowed to operate on the shoulder. The coded value is the maximum bus speed. In congested conditions, busses are only allowed to travel 15 mph faster than auto traffic.
+* **TollType** This can be Free (no tolls), HOT (tolls but HOV is free) or Toll (everyone pays a toll). Value of toll is in two separate fields based on whether the vehicle has a toll transponder or not.
  
 ## Project Groups
 There are several important pieces of information; read through carefully to understand thoroughly:
