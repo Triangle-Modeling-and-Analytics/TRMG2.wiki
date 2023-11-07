@@ -64,36 +64,29 @@ If you change a two-way link to one-way, then change the direction on the projec
 topology and link direction. If not, the scenario will build correctly, but the 
 model run will result in an error. 
 
-## Turn Penalties
+## HCMedian Type
 
-Turn penalties are used to penalize or prohibit vehicle flows in the
-model that cannot (or are not) made in the real world. For example, as freeway
-congestion increases, the model might send vehicles down off-ramps and back up 
-on-ramps to make use of excess capacity. 
+HCMMedian should be coded consistently across the region: 
+- Restrictive - 8% capacity increase, with median or barrier and divided facility.
+- NonRestrictive - 4% capacity increase, center turn lanes, one-way streets. 
+- None – no median, typically two- or four-lane highways with no turn lane, median or barrier. 
 
-A turn penalty is often employed to prevent this movement. However, turn penalties are based on link
-IDs which can change over time as people edit the master link layer.
-Updating the turn penalty file may get forgotten. 
+Ignored for freeways and superstreets (restrictive median is assumed). 
 
-The preferred approach is to use link geography to prevent flows. This way,
-flow restrictions are clear.
+# Unique Roadways
 
-An example is shown below. The US-1 / I-40 interchange near Crossroads
-has auxiliary lanes that vehicles use to exit and enter the
-freeway. In the real world, it is physically possible for cars to use those
-lanes for through travel, but no meaningful volume does so. The image below
-shows how the link layer is modified to reflect this without using
-turn penalties. Vehicles can follow the red or green paths, but they cannot
-travel directly through the interchange on the auxiliary lane as the red and
+## Facilities with Restricted Turns 
+
+Turn penalties are often used to penalize or prohibit vehicle flows in the model that cannot (or are not) made in the real world. For example, as freeway
+congestion increases, the model might send vehicles down off-ramps and back up on-ramps to make use of excess capacity. However, turn penalties are based on link IDs which can change over time as the master link layer is edited.
+
+The preferred approach is to use link geography to prevent flows. This way, flow restrictions are clear. An example is shown below. The US-1 / I-40 interchange near Crossroads has auxiliary lanes that vehicles use to exit and enter the freeway. In the real world, it is physically possible for cars to use those lanes for through travel, but no meaningful volume does so. The image below shows how the link layer is modified to reflect this without using
+turn penalties. Vehicles can follow the red or green paths, but they cannot travel directly through the interchange on the auxiliary lane as the red and
 green paths do not intersect at a node.
 
 ![Interchange 2](images/roadway_manager/turnpen1.png)
 
-A second example is shown below at the interchange of US 70 and NC 540 in Brier
-Creek. Again, an auxiliary lane exists and technically could be used for through
-trips. In the model, there is a small disconnect between the red and green
-links. This preserves the look of the link layer but prevents flow. (If the
-appearance is not important, the red link could be removed entirely.)
+A second example is shown below at the interchange of US 70 and NC 540 in Brier Creek. Again, an auxiliary lane exists and technically could be used for through trips. In the model, there is a small disconnect between the red and green links. This preserves the look of the link layer but prevents flow. (If the appearance is not important, the red link could be removed entirely.)
 
 ![Interchange 2](images/roadway_manager/turnpen2.png)
 
@@ -101,12 +94,11 @@ A third case is at the intersection of Walnut Street and Piney Plains.
 
 ![Interchange 3](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/intersection3.png)
 
-In nearly every case, turn penalties can be avoided by editing the
-link layer.
+In nearly every case, turn penalties are avoided by editing the link layer.
 
-## Toll Links
+## Toll Facilities
 
-For all toll links, enter the toll cost on the base field TollCostT/TollCostNT and 
+For all toll facilities, enter the toll cost in the base fields TollCostT/TollCostNT and 
 identify the toll type in the project (p1-p5) TollType field. Note that the 
 TollCost represents the total toll for that link. It can be entered as a lump 
 sum for a particular section of toll road (e.g., at a toll gantry) or as a cost 
@@ -114,7 +106,7 @@ on all links of a project by multiplying the toll cost per mile by the link
 length. 
 
 A link should not be identified with TollCostT/TollCostNT unless it has 
-TollCost assigned to it. For now, since the TollCost is a base data item, the 
+TollCost assigned to it. For now, since the TollCost is a base attribute, the 
 toll cost value cannot be adjusted in a scenario. If toll gantries are being 
 used, care must be taken to make sure that all links on the toll road are 
 covered by a gantry to prevent assignment by non-tolled vehicles. 
@@ -133,18 +125,9 @@ Because future toll gantry locations are unknown, for future toll links (NC540 f
 
 For Managed Lane projects, the same toll values were used. Note that because of the model structure (congestion and delay are calculated differently and this impacts how traffic is assigned to parallel facilities), the managed lanes had very low assignments. Toll rates may be revisited in the future.
 
-## HCMedian Type
-
-HCMMedian should be coded consistently across the region: 
-- Restrictive - 8% capacity increase, with median or barrier and divided facility.
-- NonRestrictive - 4% capacity increase, center turn lanes, one-way streets. 
-- None – no median, typically two- or four-lane highways with no turn lane, median or barrier. 
-
-Ignored for freeways and superstreets (restrictive median is assumed). 
-
 ## Ramps
 
-Ramps are treated differently in TRMG2. Capacities of ramps are not required. During a model 
+TRMG2 treats ramps differently than other roadway types. Capacities for ramps are not required. During a model 
 run, the ramp HCMType takes the classification of a link that it is attached to. 
 This change is noted in the scenario_links.dbd layer in the field ‘ramp’. This 
 field is added to note that it was originally classified as a ramp but the HCMType 
