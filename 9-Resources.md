@@ -16,7 +16,8 @@
 
 ## After a Model Run
 * Use the Matrix Delete Tool to delete 50GB of model output files that generally aren't used. 
-* Get familiar with the numerous helpful summary outputs located in scenario\output\_summaries 
+* Get familiar with the numerous helpful summary outputs located in scenario\output\_summaries.
+* Most TransCAD data files have helpful information for each field. Hover the mouse arrow over the field header to see the descriptions. Alternatively, use Dataview, Table, Structure to see field descriptions.
 * Get familiar with the numerous helpful tools to utilize on a scenario after the model has completely run. Go to the TRMG2 menu / Tools.
 * Get familiar with the wiki which contains LOTS of helpful information. 
 * Interesting and potentially helpful information on POPULATION is located in the Population synthesis files output\resident\population_synthesis and scenario se data bin file output\sedata\scenario_se.bin
