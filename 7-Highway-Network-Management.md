@@ -52,26 +52,17 @@ There are several important pieces of information; read through carefully to und
 'UpdatedWithP' field. 
 * The project ID fields (p1ID, p2ID,) are text fields. In the master_links layer, the project ID field can be a decimal number, however, when the project IDs appear in the RoadwayProjectList.csv file, they are treated as numbers. If they include a decimal and a zero at the end (e.g., 182.10), the zero will be dropped (e.g., 182.1). Therefore, if using numeric project IDs with decimals and zeros, ensure they do not end in a zero.  If the project ID begins with a letter (e.g., A421.10), the project ID will be treated as a text field in the .csv file and will retain the zero.
 
-## Roadway Improvements around Validation Year
-While reviewing the master links layer, if links have incorrectly coded attributes in the validated base year, then those attributes should be updated. This would typically apply to HCMType, AB/BALanes, PostedSpeed, DTWB, HCMmedian, etc. However, if roadways have been improved after the current validation year (e.g. after 1/1/2020 for TRMG2v1.3), then a project should be created in the p1ID-p4ID fields and these projects should be added to the first year of the MTP cycle project list (e.g. for the 2050 MTP, these project IDs would be added to the 2030 project list).  When the validation year gets pushed out, these projects should be added to the base attributes of the new master links layer and the p1ID-p4IDs would be removed from the master links layer and the interim year project lists.
+## New Location and Road Closure Projects
+To represent road closures, enter 99 into the project lane fields (e.g., p1ABLanes/p1BALanes).  If 
+the project is included in the scenario, the -99 lane information will cause the link to be removed. During scenario creation, after selecting the appropriate project attributes, the model takes a second pass and removes any link that has -99 in both lane fields.
+
+New location projects have a -99 in the base lane fields (ABLanes/BALanes). If the project is not included in the scenario project list, these links get removed. If the project is included within the scenario project list, it remains in the network and gets the attributes associated with that project. 
 
 ## Link Directionality
 If you change a two-way link to one-way, then change the direction on the project 
 (p1Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the 
 topology and link direction. If not, the scenario will build correctly, but the 
 model run will result in an error. 
-
-## New Location and Road Closure Projects
-During scenario creation, after selecting the appropriate project attributes,
-the model takes a second pass of the network.  If any link has -99 lanes in both
-directions it is removed.
-
-To represent road closures, make the project lane fields (e.g., p1ABLanes/p1BALanes) contain -99.  If 
-the project is included in the scenario, the -99 lane information will cause the 
-link to be removed. 
-
-New location projects have a -99 in the base lane fields 
-(e.g., ABLanes/BALanes) attribute information.  If the project is included within the scenario project list, it remains in the network. If the project is not included in the scenario project list, these links get removed.
 
 ## Turn Penalties
 
@@ -170,3 +161,10 @@ For controlled access facilities with ramps, a continuous on/off ramp (auxiliary
 * I-40 EB from Wade Ave to NC 54 (a continuous on/off ramp between Wade and NC 54) 
 
 There is an informal agreement with FHWA (in regards to the MTP and air quality) that any auxiliary lane greater than 1 mile (measured from gore to gore) should be coded as an extra lane of capacity. Thus any auxiliary lane that is less than 1 mile should not be coded as an extra lane of capacity.
+
+# Network Errors
+
+While reviewing the master links layer, if links have incorrectly coded base year attributes, those attributes should be updated (use the GitHub Issues to report errors). 
+
+If roadways have been improved after the current validation year (e.g. after 1/1/2020 for TRMG2v1.3), then the improvement should be reflected within a project field (p1ID-p4ID) and this project should be added to the first year of the MTP cycle project list (e.g. for the 2050 MTP, add within 2030 project list). When the validation year gets pushed out, these projects should be added to the base attributes of the new master links layer.
+
