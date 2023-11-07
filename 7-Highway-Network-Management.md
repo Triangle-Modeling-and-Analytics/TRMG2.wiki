@@ -40,47 +40,20 @@ RoadwayProjectList.csv file with the ProjID column without including any IDs.
 
 Within the master link layer, use 'highway projects' to represent roadway widenings, new alignments or closings. Each project is associated with a user-defined project ID. During scenario creation, if the project ID is listed in the RoadwayProjectList.csv file, the project attributes overwrite the base attributes.
 
-The project attribute fields include:p1ID, p1ABLanes, p1BALanes, p1PostedSpeed, p1HCMMedian, p1DTWB, p1HOV, p1BOSSS and p1TollType
-
-Here is an example of a link with the following attributes within the master link layer:
-
-- ABLanes: 2
-- p1ID: A121
-- p1ABLanes: 3
-
-If project ID A121 is included in the RoadwayProjectList.csv, then the scenario
-network will have an ABLanes value of 3 for this link. If A121 is not included, the ABLanes
-value will remain 2. 
-
-During scenario creation, ALL fields for a selected 
-project will be copied over to the base project attributes (even fields with 
-null values). Thus, if a project is in the p1ID field, then **fill out ALL p1 attribute fields**. If it is left blank intentionally, those attribute values will also be blank (or zero). A good way to avoid this is to copy and paste all network attributes into the p1 attribute fields and manually change those associated with the project. Note that the project ID that was used to update attributes will appear in the ‘UpdatedWithP’ field.
-
 In general, create the .net file before starting any highway coding. Also, keep the MasterRoutes.rts file open (but it can be hidden) during highway coding. This method allows the transit route system to update automatically for most highway attribute changes.
+
+## Projects and Project Groups
+There are several important pieces of information; read through carefully to understand thoroughly:
+
+* There are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These accommodate links with multiple projects. 
+* All links associated with a given project should use the same project ID and should be coded in the same set of fields. For example, if project A1000 uses p2ID on a given link, then A1000 should use p2ID on all other project links. 
+* TRMG2 will check for errors where a project spans multiple fields (e.g. p1 and p2 fields) and try to reconcile mismatches. In some cases, the tool will not be able to reconcile projects into the same group and will create an error. In this case, the user should manually place projects in the same group. Either way, once attribute data is fixed, the Create Scenario step needs to be rerun. 
+* If a subset of links has two projects, A121 and A122, project A121 should use p1 attributes fields, and project A122 should use p2 attribute fields. **If both A121 and A122 are included in a given scenario, the one listed last in RoadwayProjectList.csv will be used.** This project will appear in the 
+'UpdatedWithP' field. 
+* The project ID fields (p1ID, p2ID,) are text fields. In the master_links layer, the project ID field can be a decimal number, however, when the project IDs appear in the RoadwayProjectList.csv file, they are treated as numbers. If they include a decimal and a zero at the end (e.g., 182.10), the zero will be dropped (e.g., 182.1). Therefore, if using numeric project IDs with decimals and zeros, ensure they do not end in a zero.  If the project ID begins with a letter (e.g., A421.10), the project ID will be treated as a text field in the .csv file and will retain the zero.
 
 ## Roadway Improvements around Validation Year
 While reviewing the master links layer, if links have incorrectly coded attributes in the validated base year, then those attributes should be updated. This would typically apply to HCMType, AB/BALanes, PostedSpeed, DTWB, HCMmedian, etc. However, if roadways have been improved after the current validation year (e.g. after 1/1/2020 for TRMG2v1.3), then a project should be created in the p1ID-p4ID fields and these projects should be added to the first year of the MTP cycle project list (e.g. for the 2050 MTP, these project IDs would be added to the 2030 project list).  When the validation year gets pushed out, these projects should be added to the base attributes of the new master links layer and the p1ID-p4IDs would be removed from the master links layer and the interim year project lists.
-
-## Links with Multiple Projects
-Also note that there are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These 
-accommodate links with overlapping projects. If the p1 fields are filled with
-attributes of the A121 project, then project A122 attributes can be placed in
-the p2 fields. **If you include both A121 and A122 in the same scenario, the one**
-**listed last in RoadwayProjectList.csv will be used and is the one listed in the 
-'UpdatedWithP' field.** 
-
-## Projects and Project Groups
-Projects with the same project ID should be coded in the same field across links. For example, if project A1000 is added to p2ID on a given link, then A1000 should be added in at p2ID on all other links associated with this project. TRMG2 will check for this and update the scenario links layer, but the scenario creation step will need to be restarted to complete this model step. In some cases, the tool will not be able to reconcile the projects into the same group and will create an error. In this case, manually place the projects in the same group.
-
-## Project ID naming convention
-The project ID fields (p1ID, P2Id, etc) are text fields. In the master_links layer, 
-the project ID field can be a decimal number and end in zero (e.g., 182.10), however, 
-when a scenario is built using the RoadwayProjectList.csv file and the project ID is 
-included in the .csv file, these projects will be treated as numbers and will lose 
-the zero at the end. Therefore, if you use project IDs that are numbers, do not end 
-them in a zero (e.g.,182.10).  If you begin the project ID with a letter (e.g., A421.10), 
-the project ID will be treated as a text field in the .csv file and will retain 
-the zero.
 
 ## Link Directionality
 If you change a two-way link to one-way, then change the direction on the project 
