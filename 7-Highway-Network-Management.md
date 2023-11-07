@@ -42,27 +42,22 @@ Within the master link layer, use 'highway projects' to represent roadway wideni
 
 In general, create the .net file before starting any highway coding. Also, keep the MasterRoutes.rts file open (but it can be hidden) during highway coding. This method allows the transit route system to update automatically for most highway attribute changes.
 
-## Projects and Project Groups
-There are several important pieces of information; read through carefully to understand thoroughly:
+## Link Attributes
 
-* There are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These accommodate links with multiple projects. 
-* All links associated with a given project should use the same project ID and should be coded in the same set of fields. For example, if project A1000 uses p2ID on a given link, then A1000 should use p2ID on all other project links. 
-* TRMG2 will check for errors where a project spans multiple fields (e.g. p1 and p2 fields) and try to reconcile mismatches. In some cases, the tool will not be able to reconcile projects into the same group and will create an error. In this case, the user should manually place projects in the same group. Either way, once attribute data is fixed, the Create Scenario step needs to be rerun. 
-* If a subset of links has two projects, A121 and A122, project A121 should use p1 attributes fields, and project A122 should use p2 attribute fields. **If both A121 and A122 are included in a given scenario, the one listed last in RoadwayProjectList.csv will be used.** This project will appear in the 
-'UpdatedWithP' field. 
-* The project ID fields (p1ID, p2ID,) are text fields. In the master_links layer, the project ID field can be a decimal number, however, when the project IDs appear in the RoadwayProjectList.csv file, they are treated as numbers. If they include a decimal and a zero at the end (e.g., 182.10), the zero will be dropped (e.g., 182.1). Therefore, if using numeric project IDs with decimals and zeros, ensure they do not end in a zero.  If the project ID begins with a letter (e.g., A421.10), the project ID will be treated as a text field in the .csv file and will retain the zero.
+* *Dir* - Standard TransCAD directional field. For a project, if a two-way link should be changed to one-way, change p1Dir (orp2Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the topology and link direction. If not, the scenario will build correctly, but the 
+model run will result in an error.
+* NCDOTClass
+* HCMType
+* AB/BALanes
+* PostedSpeed
+* HCMMedian
+* DTWB
+* HOV
+* BOSSS
+* TollType
+ 
 
-## New Location and Road Closure Projects
-To represent road closures, enter 99 into the project lane fields (e.g., p1ABLanes/p1BALanes).  If 
-the project is included in the scenario, the -99 lane information will cause the link to be removed. During scenario creation, after selecting the appropriate project attributes, the model takes a second pass and removes any link that has -99 in both lane fields.
-
-New location projects have a -99 in the base lane fields (ABLanes/BALanes). If the project is not included in the scenario project list, these links get removed. If the project is included within the scenario project list, it remains in the network and gets the attributes associated with that project. 
-
-## Link Directionality
-If you change a two-way link to one-way, then change the direction on the project 
-(p1Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the 
-topology and link direction. If not, the scenario will build correctly, but the 
-model run will result in an error. 
+ 
 
 ## HCMedian Type
 
@@ -72,6 +67,22 @@ HCMMedian should be coded consistently across the region:
 - None – no median, typically two- or four-lane highways with no turn lane, median or barrier. 
 
 Ignored for freeways and superstreets (restrictive median is assumed). 
+
+## Project Groups
+There are several important pieces of information; read through carefully to understand thoroughly:
+
+* There are multiple sets of project fields (e.g. p1ID, p2ID, p3ID). These accommodate links with multiple projects. 
+* All links associated with a given project should use the same project ID and should be coded in the same set of fields. For example, if project A1000 uses p2ID on a given link, then A1000 should use p2ID on all other project links. 
+* TRMG2 will check for errors where a project spans multiple fields (e.g. p1 and p2 fields) and try to reconcile mismatches. In some cases, the tool will not be able to reconcile projects into the same group and will create an error. In this case, the user should manually place projects in the same group. Either way, once attribute data is fixed, the Create Scenario step needs to be rerun. 
+* If a subset of links has two projects, A121 and A122, project A121 should use p1 attributes fields, and project A122 should use p2 attribute fields. **If both A121 and A122 are included in a given scenario, the one listed last in RoadwayProjectList.csv will be used.** This project will appear in the 
+'UpdatedWithP' field. 
+* The project ID fields (p1ID, p2ID,) are text fields. In the master_links layer, the project ID field can be a decimal number, however, when the project IDs appear in the RoadwayProjectList.csv file, they are treated as numbers. If they include a decimal and a zero at the end (e.g., 182.10), the zero will be dropped (e.g., 182.1). Therefore, if using numeric project IDs with decimals and zeros, ensure they do not end in a zero.  If the project ID begins with a letter (e.g., A421.10), the project ID will be treated as a text field in the .csv file and will retain the zero.
+
+## New Locations and Road Closures
+To represent road closures, enter 99 into the project lane fields (e.g., p1ABLanes/p1BALanes).  If 
+the project is included in the scenario, the -99 lane information will cause the link to be removed. During scenario creation, after selecting the appropriate project attributes, the model takes a second pass and removes any link that has -99 in both lane fields.
+
+New location projects have a -99 in the base lane fields (ABLanes/BALanes). If the project is not included in the scenario project list, these links get removed. If the project is included within the scenario project list, it remains in the network and gets the attributes associated with that project. 
 
 # Unique Roadways
 
