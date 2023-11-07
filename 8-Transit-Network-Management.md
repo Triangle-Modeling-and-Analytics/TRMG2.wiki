@@ -54,6 +54,8 @@ To begin transit route coding, open the MasterRoutes.rts file. Create a new .net
 
 3. New transit routes or alternative alignment for existing routes need to be coded in the Master Routes file. Transit route coding should not occur in a scenario route system. The stops associated with these routes need to be tagged or recognized by TRMG2 and this only happens during the Create Scenario step.
 
+4. Modify route attributes within the TransitProjectList.csv file. Attributes listed in here will override master route attributes. This eliminates the need to code duplicate routes simply to capture attribute changes (e.g. an identical route but with shorter headways). Empty cells within the TransitProjectList.csv file infer that the master attributes will be used.
+
 # Comparing Scenario Routes with Master Routes 
 
 The rts_creation_results.csv file is generated upon running the Create Scenario model step. It will be located in the same directory as the scenario route system and it contains information to determine if the transfer from the master to the scenario worked well.
