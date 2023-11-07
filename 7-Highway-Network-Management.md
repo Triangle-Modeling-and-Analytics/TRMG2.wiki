@@ -47,27 +47,15 @@ In general, create the .net file before starting any highway coding. Also, keep 
 * **Dir** - Standard TransCAD directional field. For a project, if a two-way link should be changed to one-way, change p1Dir (orp2Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the topology and link direction. If not, the scenario will build correctly, but the 
 model run will result in an error.
 * **NCDOTClass** - This field does not affect model output and is only used for reporting purposes. The NCDOT roadway classification is political and does not always accurately reflect the road's operating characteristics. For a project, this attribute can be maintained, ignored, or assign it to the most close fit.
-* HCMType
-* AB/BALanes
-* PostedSpeed
-* HCMMedian
-* DTWB
-* HOV
-* BOSSS
-* TollType
+* **HCMType** - Highway Capacity Manual Type which describes the operational characteristics of the link and is used to determine capacity and free flow speed (in conjunction with HCMMedian and Area Type).
+* **AB/BALanes** - The number of lanes in the topological direction.
+* **PostedSpeed** - Speed as posted on roadway signage. For transit only links (fixed guideway), average operating speed can be used.
+* **HCMMedian** - This can be Restrictive (with median or barrier and divided facility), NonRestrictive (center turn lanes, one-way streets) or None (no median, typically two- or four-lane highways with no turn lane, median or barrier). This field is ignored for freeways and superstreets (restrictive median is assumed). In general, NonRestrictive gives a 4% capacity increase and Restrictive gives an 8% capacity increase. This attribute (in conjunction with HCMType and Area Type) are used to determine capacity.
+* **DTWB** - Drive/Transit/Walk/Bike. Use this field to determine which modes are allowed on the link. Note that if a "D" is not included, vehicle trips will not be allowed to use the link.
+* **HOV** 
+* **BOSSS**
+* **TollType**
  
-
- 
-
-## HCMedian Type
-
-HCMMedian should be coded consistently across the region: 
-- Restrictive - 8% capacity increase, with median or barrier and divided facility.
-- NonRestrictive - 4% capacity increase, center turn lanes, one-way streets. 
-- None – no median, typically two- or four-lane highways with no turn lane, median or barrier. 
-
-Ignored for freeways and superstreets (restrictive median is assumed). 
-
 ## Project Groups
 There are several important pieces of information; read through carefully to understand thoroughly:
 
