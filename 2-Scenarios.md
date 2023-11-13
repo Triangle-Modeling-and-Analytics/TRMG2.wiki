@@ -60,6 +60,8 @@ If se data alterations are involved in this scenario, right click in the model p
 
 ![master_se](images/scenario_creation/master_se.png)
 
+Also, check the initial congested times file and ensure it is set to the correct year. Find this under Modify Parameters / Network Calculations / Speeds & Tolls. This will minimize model running time.
+
 Other parameters are unlikely to be changed for most model applications.
 
 Many of the model's parameters are stored in CSV files to make viewing them
