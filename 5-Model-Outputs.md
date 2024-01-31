@@ -139,15 +139,6 @@ total number of households within each of the 5 household strata
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-hb_nm_summary.csv
-</td>
-<td style="text-align:left;">
-summary table of resident homebased non-motorized trips coming out of the resident NM model
-</td>
-<tr>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
 overall_mode_shares_bycounty.bin
 </td>
 <td style="text-align:left;">
@@ -350,6 +341,16 @@ hb_trip_stats_by_type.csv
 </td>
 <td style="text-align:left;">
 total HB trips by trip type
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+hb_nm_summary.csv
+</td>
+<td style="text-align:left;">
+summary table of resident homebased non-motorized trips coming out of the resident NM model
 </td>
 </tr>
 <tr>
