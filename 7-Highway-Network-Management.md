@@ -55,6 +55,11 @@ model run will result in an error.
 * **HOV** - This can be None (No occupancy restriction) or HOV (Requires at least 2 occupants to use).
 * **BOSSS** - Bus on Side Shoulder Speed is only used if busses are allowed to operate on the shoulder. The coded value is the maximum bus speed. In congested conditions, busses are only allowed to travel 15 mph faster than auto traffic.
 * **TollType** This can be Free (no tolls), HOT (tolls but HOV is free) or Toll (everyone pays a toll). Value of toll is in two separate fields based on whether the vehicle has a toll transponder or not.
+
+## Capacity 
+If you want to visualize how HCMType, HCMMedian, and Areatype impact capacity, see the attached spreadsheet. If you want to better understand how the capacity values are derived, see the attached memo.
+[capacity_pivot.xlsx](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/files/14114362/capacity_pivot.xlsx)
+
  
 ## Project Groups
 There are several important pieces of information; read through carefully to understand thoroughly:
