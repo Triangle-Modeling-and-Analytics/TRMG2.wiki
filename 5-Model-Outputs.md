@@ -139,10 +139,10 @@ total number of households within each of the 5 household strata
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-nm_summary.csv
+hb_nm_summary.csv
 </td>
 <td style="text-align:left;">
-summary table of motorized and non-motorized trips for each trip purpose
+summary table of resident homebased non-motorized trips coming out of the resident NM model
 </td>
 <tr>
 <td style="text-align:left;">
