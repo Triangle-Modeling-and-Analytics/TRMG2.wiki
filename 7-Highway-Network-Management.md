@@ -57,10 +57,10 @@ model run will result in an error.
 * **TollType** This can be Free (no tolls), HOT (tolls but HOV is free) or Toll (everyone pays a toll). Value of toll is in two separate fields based on whether the vehicle has a toll transponder or not.
 
 ## Capacity 
-If you want to visualize how HCMType, HCMMedian, and Areatype impact capacity, see the attached spreadsheet. If you want to better understand how the capacity values are derived, see the attached memo.
-[capacity_pivot.xlsx](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/files/14114362/capacity_pivot.xlsx)
+If you want to visualize how HCMType, HCMMedian, and Areatype impact capacity, see the attached spreadsheet: [capacity_pivot.xlsx](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/files/14114362/capacity_pivot.xlsx)
 
- 
+If you want to better understand how the capacity values are derived, see the attached memo: [Capacity Memo.pdf](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/files/14114389/Capacity.Memo.pdf)
+
 ## Project Groups
 There are several important pieces of information; read through carefully to understand thoroughly:
 
