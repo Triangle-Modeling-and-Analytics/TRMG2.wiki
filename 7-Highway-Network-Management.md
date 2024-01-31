@@ -47,7 +47,7 @@ In general, create the .net file before starting any highway coding. Also, keep 
 * **Dir** - Standard TransCAD directional field. For a project, if a two-way link should be changed to one-way, change p1Dir (orp2Dir-p5Dir). Also make sure that the project AB/BA lanes correctly match the topology and link direction. If not, the scenario will build correctly, but the 
 model run will result in an error.
 * **NCDOTClass** - This field does not affect model output and is only used for reporting purposes. The NCDOT roadway classification is political and does not always accurately reflect the road's operating characteristics. For a project, this attribute can be maintained, ignored, or assign it to the most close fit.
-* **HCMType** - Highway Capacity Manual Type which describes the operational characteristics of the link and is used to determine capacity and free flow speed (in conjunction with HCMMedian and Area Type).
+* **HCMType** - Highway Capacity Manual Type which describes the operational characteristics of the link and is used to determine capacity and free flow speed (in conjunction with HCMMedian and Area Type). Acceptable values include Freeway, MLHighway, TLHighway, Superstreet, MajorArterial, Arterial, MajorCollector, Collector, Local, and CC (centroid connector).
 * **AB/BALanes** - The number of lanes in the topological direction.
 * **PostedSpeed** - Speed as posted on roadway signage. For transit only links (fixed guideway), average operating speed can be used.
 * **HCMMedian** - This can be Restrictive (with median or barrier and divided facility), NonRestrictive (center turn lanes, one-way streets) or None (no median, typically two- or four-lane highways with no turn lane, median or barrier). This field is ignored for freeways and superstreets (restrictive median is assumed). In general, NonRestrictive gives a 4% capacity increase and Restrictive gives an 8% capacity increase. This attribute (in conjunction with HCMType and Area Type) are used to determine capacity.
@@ -57,6 +57,8 @@ model run will result in an error.
 * **TollType** This can be Free (no tolls), HOT (tolls but HOV is free) or Toll (everyone pays a toll). Value of toll is in two separate fields based on whether the vehicle has a toll transponder or not.
 
 ## Capacity 
+The calculation of capacity is based on a lookup table that uses values for HCMType, HCMMedian, and Areatype. Areatype is a model calculated value based on underlying land use. HCMType and HCMMedian are user input values as discussed above. 
+
 If you want to visualize how HCMType, HCMMedian, and Areatype impact capacity, see the attached spreadsheet: [capacity_pivot.xlsx](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/files/14114362/capacity_pivot.xlsx)
 
 If you want to better understand how the capacity values are derived, see the attached memo: [Capacity Memo.pdf](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/files/14114389/Capacity.Memo.pdf)
