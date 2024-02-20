@@ -349,5 +349,68 @@ This tool copies data from each of a model run's .csv files into the \output\_su
   - Note that if the tool cannot locate a file listed in this table -- concatenate_tablenames.csv -- it will create a warning note, but will continue running. If this happens, just click through the warnings.  
   - Each time the tool is run, the concatenate_summary.csv output file will be overwritten with new data. Rename the file or save as an .xlsx file in order to keep the previous results.  
 
+# TIA Site Analysis
+This tool was developed to support the use of VMT as a metric for project evaluation during a Traffic Impact Analysis (TIA) using the TRMG2.
+Depending on the project’s land use characteristics, a TIA site analysis using VMT as reporting measure may require different forms of VMT metrics. As identified during the VMT study for City of Raleigh, there are 4 VMT metrics under 2 categories supported in this suite of tools:
+- Zone VMT Metrics
+  - Total VMT/capita (useful to evaluate large area land use plans) 
+  - Home-based VMT per resident (useful to evaluate residential projects) 
+  - Home-based work VMT per employee (useful to evaluate commercial projects) 
+- Link VMT Metric
+  - Total VMT: link VMT of the market area served by the project (useful to evaluate retail projects over 50,000 sqft).
 
+A detailed definition of each metric can be found in the attached report. If your project has only one land use type or has a dominant use, then only one appropriate metric needs to be calculated. However, if the project is mixed use, the recommended approach is to distribute each land use type into separate TAZs in order to isolate the impact.
 
+## Zone VMT Metrics
+This tool calculates the three zone VMT metrics as mentioned above.
+- Using the Tool
+  - First, using the Model dropdown menu in the TRMG2 interface, select the scenario of interest.
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> TIA Site Analysis -> Zone VMT Metrics
+  - The default boundary used to generate a baseline threshold is for the City of Raleigh. NOTE: If the user would like to customize the geographic boundary used to generate the baseline threshold, this can be done by editing the boundary file located under the installation folder and path TRMG2\other\_reportingtool\TIA_boundary.bin. Open the bin file and modify field name “is_in_boundary” to include a “1” only for the boundary zones of interest.
+  
+<img width="294" alt="TIA1" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/12397769/a8af84da-028e-4410-b154-6a4760d9c6ce">
+
+- Output
+  - Outputs are saved here: \output\_summaries\VMT_TIA
+  - The following files are generated: 
+    - Zone_VMT.csv: this spreadsheet contains the three zone VMT metrics by TAZ.
+    - TransCAD maps showing whether TAZ performs better or worse than the threshold determined by the input boundary.
+## Link VMT Metric
+Calculating link VMT metric is more complicated than zone VMT. It consisted of three steps – two of them are automated using this tool while the other one requires some manual work. These steps are described below:
+### 1 Select link analysis
+This tool calculates traffic flow going into the study zone(s) of the TIA project. Before running this tool, you will need to build the link query   - using the incoming direction of the centroid connectors of the study zone(s) and name the query “Query1”. 
+- Using the Tool
+  - First, using the Model dropdown menu in the TRMG2 interface, select the scenario of interest.
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> TIA Site Analysis -> Link VMT Metric -> Select Link Analysis
+<img width="247" alt="TIA2" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/12397769/6fbc1a4a-f0a2-49bd-80d0-639c5d611d68">
+
+- Output
+  - Outputs are saved here: \output\networks
+  - The following file is updated: 
+    - Scenario_links.dbd: it will include critical query directional flow fields for each time of day. 
+
+### 2 Define market served by the project
+In this step, you will need to identify the cutoff threshold for the local and extended markets served by the project. This step is done manually outside of the tool by following the steps below:
+1. Create the “Total_Flow_Query1” field in the scenario_links.dbd file of the project scenario using the formula “AB_Flow_Query1_AM + BA_Flow_Query1_AM + AB_Flow_Query1_MD + BA_Flow_Query1_MD + AB_Flow_Query1_PM + BA_Flow_Query1_PM + AB_Flow_Query1_NT + BA_Flow_Query1_NT”
+2. Create a selection set of links named “highway” that exclude non-highway links using query “HCMType <> 'TransitOnly' and HCMType <> null and HCMType <> 'CC'”
+3. Calculate the sum of “Total_Flow_Query1” for “highway” selection set – this serves as the regional select link flow total. 
+4. Calculate 96% and 90% of the regional select link flow total, which will become the target value for the extended market flow total and the local market flow total, respectively.
+5. Starting with a general default value of 5 trips, create a subset of “highway” using query “Total_Flow_Query1 >= 5” and see if the sum of “Total_Flow_Query1” for the new subset matches the targeted local market flow as calculated in Step 4 (or within 1% difference). 
+    - If yes, then “5” becomes the minimum number of trips for local market. 
+    - If not, repeat step #5 with a new cutoff number.
+6. Repeat step #5 to define the minimum number of trips for the extended market, such that you match the targeted extended market flow. The starting point for this minimum number of trips will be lower than that identified for the local market. 
+
+### 3 Calculate link VMT
+This tool calculates total daily VMT of the markets specified in the earlier step (local, extended, and regional) served by the project. Before running this tool, make sure have two completed scenarios: a scenario with the project and a base scenario without the project. 
+  
+- Using the Tool
+  - First, using the Model dropdown menu in the TRMG2 interface, select the scenario with the project.
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> TIA Site Analysis -> Link VMT Metric -> Calculate Link VMT
+  - Fill the minimum number of trips for each market based on the cutoff threshold defined in earlier step.
+  - Select the scenario directory without the project as the base scenario.
+<img width="293" alt="TIA3" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/12397769/5f73b602-8ada-4064-8f84-48ea86c5308b">
+
+- Output
+  - Outputs are saved here: \output\_summaries\VMT_TIA 
+  - The following file is generated: 
+    - Link_vmt.csv: it will include total daily link VMT for each markets and scenario.
