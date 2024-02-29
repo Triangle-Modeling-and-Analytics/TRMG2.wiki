@@ -43,7 +43,7 @@ converged travel demand and use the Fixed OD assignment utility.
   decisions. For example, a new alternative with many new projects included.
 
 - Create a new scenario following the 
-  [[scenario creation guide|Scenario-Creation]]. This scenario should look almost 
+  [create scenario guide](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/wiki/2-Scenarios#create-scenarios). This scenario should look almost 
   the same as an already run scenario, but it may have an extra project included 
   or have small changes in the roadway network after the automated creation.
 
