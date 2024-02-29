@@ -350,6 +350,8 @@ This tool copies data from each of a model run's .csv files into the \output\_su
   - Each time the tool is run, the concatenate_summary.csv output file will be overwritten with new data. Rename the file or save as an .xlsx file in order to keep the previous results.  
 
 # TIA Site Analysis
+**NOTE: This tool is not intended for systems planning analysis or MTP development. It is only intended for use in calculating the change in vehicle miles traveled (VMT) that will result from a change to land use entitlement for a specific location. Running the select link analysis as a part of this tool will overwrite the existing link assignment data fields, as intended, yielding slightly different results.**
+
 This tool was developed to support the use of VMT as a metric for project evaluation during a Traffic Impact Analysis (TIA) using the TRMG2.
 Depending on the project’s land use characteristics, a TIA site analysis using VMT as reporting measure may require different forms of VMT metrics. As identified during the VMT study for City of Raleigh, there are 4 VMT metrics under 2 categories supported in this suite of tools:
 - Zone VMT Metrics
