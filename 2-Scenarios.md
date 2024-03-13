@@ -13,12 +13,14 @@ project lists.
 
 To select it in the flowchart, use the scenario dropdown menu as shown below.
 
-*added new figure
 ![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/3e409410-0631-431a-9f22-65c880b39183)
 
+
 Once the scenario is selected, in the TRMG2 drop down menu, choose "Create Scenario."
-*this figure is ok
+
+
 ![create_scenario](images/scenario_creation/create_scenario_menu.png)
+
 
 This will build the scenario from the master files and include the appropriate
 transit routes and roadway projects.
@@ -35,7 +37,6 @@ scenarios or be created as a new scenario. In the 'Scenario Selection' dropdown,
  
 For this example, we set up a new scenario without inheriting anything by highlighting "Design or Edit Model" first.
 
-* new figure
 ![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/ba85804c-c530-428f-9246-035ba440629d)
 
 This will have the same parameters as the base year scenario, but importantly,
@@ -44,7 +45,6 @@ scenario. For child scenarios, changes made to parent scenarios are inherited fr
 
 3. From the "Add/Remove Scenario" menu item dropdown, choose the "Add a New Scenario" button
 
-*new figure
 ![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/642584b9-f954-4dad-9b7f-a396c1a0e80d)
 
 4. Name the new scenario, accepting all other defaults, and click "OK".
@@ -58,12 +58,12 @@ space in the flowchart to open the parameter editor, or select the "Modify Param
 
 Some common parameters to edit include:
 Make sure that the Scenario Folder is pointing to the correct location. To change it, click on the folder icon on the right. In the pop-up, select the folder location in the "Value" section and browse to the correct folder location in the dropdown.
-* this figure is ok
+
+
 ![scen_folder](images/scenario_creation/scen_folder.png)
 
 If se data alterations are involved in this scenario (e.g. you're running the 2050 scenario), right click in the model panel beside the flow chart, select "master files" and then "Master SE". Click the icon to the right of the file name to select the edited se_xxxx.bin input file. Note that this is the se_xxxx.bin file that will be copied to the scenario folder (_name) as "scenario_se.bin". The SE data file is located here:
 
-*this figure is ok
 ![master_se](images/scenario_creation/master_se.png)
 
 Also, check the initial congested times file and ensure it is set to the correct year. Find this under Modify Parameters / Network Calculations / Speeds & Tolls. This will minimize model running time.
