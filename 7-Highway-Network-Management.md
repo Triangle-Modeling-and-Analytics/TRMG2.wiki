@@ -71,10 +71,10 @@ There are several important pieces of information; read through carefully to und
 * TRMG2 will check for errors where a project spans multiple fields (e.g. p1 and p2 fields) and try to reconcile mismatches. In some cases, the tool will not be able to reconcile projects into the same group and will create an error. In this case, the user should manually place projects in the same group. Either way, once attribute data is fixed, the Create Scenario step needs to be rerun. 
 * If a subset of links has two projects, A121 and A122, project A121 should use p1 attributes fields, and project A122 should use p2 attribute fields. **If both A121 and A122 are included in a given scenario, the one listed last in RoadwayProjectList.csv will be used.** This project will appear in the 
 'UpdatedWithP' field. 
-* The project ID fields (p1ID, p2ID,) are text fields. In the master_links layer, the project ID field can be a decimal number, however, when the project IDs appear in the RoadwayProjectList.csv file, they are treated as numbers. If they include a decimal and a zero at the end (e.g., 182.10), the zero will be dropped (e.g., 182.1). Therefore, if using numeric project IDs with decimals and zeros, ensure they do not end in a zero.  If the project ID begins with a letter (e.g., A421.10), the project ID will be treated as a text field in the .csv file and will retain the zero.
+* The project ID fields (p1ID, p2ID,) are text fields. In the master_links layer, the project ID field can be a decimal number, however, when the project IDs appear in the RoadwayProjectList.csv file, they are treated as numbers. If they include a decimal and a zero at the end (e.g., 182.10), the zero will be dropped (e.g., 182.1). Therefore, if using numeric project IDs with decimals and zeros, ensure they do not end in a zero.  If the project ID begins with a letter (e.g. A421.10), the project ID will be treated as a text field in the .csv file and will retain the zero. For best result, always begin a project iD with a letter.
 
 ## New Locations and Road Closures
-To represent road closures, enter 99 into the project lane fields (e.g., p1ABLanes/p1BALanes).  If 
+To represent road closures, enter -99 into the project lane fields (e.g., p1ABLanes/p1BALanes).  If 
 the project is included in the scenario, the -99 lane information will cause the link to be removed. During scenario creation, after selecting the appropriate project attributes, the model takes a second pass and removes any link that has -99 in both lane fields.
 
 New location projects have a -99 in the base lane fields (ABLanes/BALanes). If the project is not included in the scenario project list, these links get removed. If the project is included within the scenario project list, it remains in the network and gets the attributes associated with that project. 
@@ -113,7 +113,7 @@ length.
 
 A link should not be identified with TollCostT/TollCostNT unless it has 
 TollCost assigned to it. For now, since the TollCost is a base attribute, the 
-toll cost value cannot be adjusted in a scenario. If toll gantries are being 
+toll cost value cannot be adjusted during scenario creation. If toll gantries are being 
 used, care must be taken to make sure that all links on the toll road are 
 covered by a gantry to prevent assignment by non-tolled vehicles. 
 
