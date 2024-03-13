@@ -33,7 +33,7 @@ will produce the desired results.
 
 A common use of the model is to measure a small change to the roadway
 transportation network. In these cases, a full model run is often not required.
-Instead, TRMG2 lets you point to an already-completed scenario as the source of
+Instead, TRMG2 lets you point to an already completed scenario as the source of
 converged travel demand and use the Fixed OD assignment utility.
 
 - When not to use this tool
@@ -43,9 +43,7 @@ converged travel demand and use the Fixed OD assignment utility.
   decisions. For example, a new alternative with many new projects included.
 
 - Create a new scenario following the 
-  [create scenario guide](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/wiki/2-Scenarios#create-scenarios). This scenario should look almost 
-  the same as an already run scenario, but it may have an extra project included 
-  or have small changes in the roadway network after the automated creation.
+  [create scenario guide](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/wiki/2-Scenarios#create-scenarios). When created, this scenario will look the same as an already run scenario.  A common change is to add an extra project or make small changes in the roadway network file (input\networks\scenario_links.dbd) after the automated scenario creation.
 
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Fixed OD Assignment
