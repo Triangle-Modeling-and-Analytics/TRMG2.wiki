@@ -33,7 +33,7 @@ Custom scenarios can be created using the following steps.
 and transit project lists with the appropriate project IDs.
 
 2. New scenarios can inherit parameters from other scenarios becoming child
-scenarios or be created as a new scenario. In the 'Scenario Selection' dropdown, Select 'Design or Edit Model' to create a new scenario that uses the master files or the scenario to inherit from.
+scenarios or be created as a new scenario. In the "Scenario Selection" dropdown, Select "Design or Edit Model" to create a new scenario that uses the master files or the scenario to inherit from.
  
 For this example, we set up a new scenario without inheriting anything by highlighting "Design or Edit Model" first.
 
@@ -57,18 +57,22 @@ space in the flowchart to open the parameter editor, or select the "Modify Param
 ![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/9e55cffe-9c24-4165-acfc-37c6ecdd9b06)
 
 Some common parameters to edit include:
+
 Make sure that the Scenario Folder is pointing to the correct location. To change it, click on the folder icon on the right. In the pop-up, select the folder location in the "Value" section and browse to the correct folder location in the dropdown.
 
-
-![scen_folder](images/scenario_creation/scen_folder.png)
+![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/b31a924f-0e0c-4baa-b715-8ca62193efc0)
 
 If se data alterations are involved in this scenario (e.g. you're running the 2050 scenario), right click in the model panel beside the flow chart, select "master files" and then "Master SE". Click the icon to the right of the file name to select the edited se_xxxx.bin input file. Note that this is the se_xxxx.bin file that will be copied to the scenario folder (_name) as "scenario_se.bin". The SE data file is located here:
 
-![master_se](images/scenario_creation/master_se.png)
+![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/885c3d8c-3d46-49bb-923b-60727bdc2ae3)
 
 Also, check the initial congested times file and ensure it is set to the correct year. Find this under Modify Parameters / Network Calculations / Speeds & Tolls. This will minimize model running time.
 
+![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/9e8cac61-f73a-4c97-ab91-2005ead840e9)
+
 Other parameters are unlikely to be changed for most model applications. However, if you'd like to save turns for the AM/PM assignment, you can change the save turn flag to 1.  Find this under Modify Parameters / Assignment
+
+![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/d3988db7-60bf-4981-9d58-9251c6980c20)
 
 Many of the model's parameters are stored in CSV files to make viewing them
 in GitHub easier. The flowchart can be used to browse to those files or open
