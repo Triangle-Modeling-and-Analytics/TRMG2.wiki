@@ -51,12 +51,13 @@ scenario. For child scenarios, changes made to parent scenarios are inherited fr
 
 5. Click "OK" again to close the scenario dialog box. 
 
+6. Check/modify common scenario input parameters:
+
 Select the created scenario (e.g. test) from the scenario dropdown box and double click empty
 space in the flowchart to open the parameter editor, or select the "Modify Parameters" menu option. 
 
 ![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/9e55cffe-9c24-4165-acfc-37c6ecdd9b06)
 
-6. Some common parameters to check/edit include:
 
 Make sure that the Scenario Folder is pointing to the correct location. To change it, click on the folder icon on the right. In the pop-up, select the folder location in the "Value" section and browse to the correct folder location in the dropdown.
 
