@@ -16,7 +16,7 @@ To select it in the flowchart, use the scenario dropdown menu as shown below.
 ![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/3e409410-0631-431a-9f22-65c880b39183)
 
 
-Once the scenario is selected, in the TRMG2 drop down menu, choose "Create Scenario."
+Once the scenario is selected in the TRMG2 drop down menu, check the input parameters as noted in section 6 below. Once confirmed, choose "Create Scenario."
 
 
 ![create_scenario](images/scenario_creation/create_scenario_menu.png)
@@ -56,7 +56,7 @@ space in the flowchart to open the parameter editor, or select the "Modify Param
 
 ![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/9e55cffe-9c24-4165-acfc-37c6ecdd9b06)
 
-Some common parameters to edit include:
+6. Some common parameters to check/edit include:
 
 Make sure that the Scenario Folder is pointing to the correct location. To change it, click on the folder icon on the right. In the pop-up, select the folder location in the "Value" section and browse to the correct folder location in the dropdown.
 
