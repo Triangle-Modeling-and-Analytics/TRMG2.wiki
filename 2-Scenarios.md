@@ -1,11 +1,11 @@
-# Intro
+# Introduction
 
 Models are used to predict travel behavior given various scenarios of land use
 and transport capacity. Validation year scenarios are used to verify that model
 predictions are reasonable while future year scenarios are used to make
 planning decisions. The model package includes validation year, the MTP year, plus interim year scenarios.
 
-# Validation year scenario
+# Validation Year Scenario
 
 The model comes with the validation year scenario folder included. Find it under
 the "scenarios" directory. Note that it includes both the highway and transit
@@ -23,7 +23,7 @@ Once the scenario is selected in the TRMG2 drop down menu, check the input param
 
 
 This will build the scenario from the master files and include the appropriate
-transit routes and roadway projects.
+transit routes and roadway projects. Note that this step is REQUIRED prior to running the model and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step.
 
 # Create New Scenarios
 
@@ -80,9 +80,9 @@ in GitHub easier. The flowchart can be used to browse to those files or open
 them in TransCAD. Currently, CSV files cannot be edited in TransCAD, but this is
 under active development.
 
-6. From the TRMG2 menu, highlight the new scenario, and select "Create Scenario" from TRMG2 menu option. Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step.
+7. From the TRMG2 menu, highlight the new scenario, and select "Create Scenario" from TRMG2 menu option. Note that this step is REQUIRED and must be run without error. If an error message is returned, after fixing the issue, rerun the "Create Scenario" step.
 
-# Run scenarios
+# Run Scenarios
 
 The scenario can be run using the green play arrow in the toolbar. This is the
 most common method. Alternatively, individual model steps can be run by right
