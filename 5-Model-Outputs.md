@@ -47,7 +47,7 @@ This directory contains many useful maps, tables and matrices including:
 - Maps (VOC, speed, count difference)
 - Daily parking matrix
 - Resident HB and NHB destination choice and mode choice summaries 
-- Link summaries (congested VMT, VHT, delay and demand)
+- Link summaries (congested VMT, VHT, delay and demand)- For congested VMT, note that the congested VMT in this file (\scenarios\2050\output\_summaries\roadway_tables) is based off of a VoCD >.75. The congested VMT included in the VMT_Delay_by_xx file (\scenarios\2050\output\_summaries\VMT_Delay) is based off of a VoCD of >1.0.  For scenario comparison purposes, the congested VMT in the roadway_tables folder should be used.
 - Transit summaries (ridership, passenger miles and hours, transit flow by link)
 - VMT and delay (delay, VMT, and VMT impacted by congestion)
 
@@ -78,10 +78,10 @@ Using the non-motorized model output by person, aggregate on the household ID an
 Using the output from the mode choice model, summarize the mode share (auto and transit) for zones with walk access to transit only. These are in the output/_summaries/equity/mode_shares folder.
 
 ### Average commute time
-Using zone to zone travel times for auto and transit and the zone to zone home-based work trips calculate a weighted travel time for both modes. Transit uses the total transit time and only the zone interchanges with transit. Summarize the average commute time for auto and the average commute time for transit. These stats are located under output/_summaries/equity/ coc_skim_AM.mtx.
+Using zone to zone travel times for auto and transit and the zone to zone home-based work trips calculate a weighted travel time for both modes. Transit uses the total transit time and only the zone interchanges with transit. Summarize the average commute time for auto and the average commute time for transit. These stats are located under output/_summaries/equity/dc_skim_AM.mtx.
 
-### Vehicle-hours of delay and congested VMT
-Skim the loaded network minimizing congested travel time and skimming delay and VMT. Use the output matrices to calculate the average delay and congested VMT for each disadvantaged community. These are located under output/_summaries/equity/ coc_skim_AM.mtx. 
+### Equity Vehicle-hours of delay and equity congested VMT
+Skim the loaded network minimizing congested travel time and skimming delay. Use the output matrices to calculate the average delay and congested VMT for each disadvantaged community (Zero Car, Senior, Poverty) . The congested length CongLength (Skim) is the sum of only those links that are congested within each From/To TAZ trip pair. The length of any non-congested link in a From/To TAZ trip pair is not added to this congested length. The “Length (Skim)” is the sum of the am sov trip length of all links between each From/To TAZ trip pair regardless of whether it is congested or not? These are located under output/_summaries/equity/dc_skim_AM.mtx. This file also has other equity tables that are appropriate for analysis and comparison between scenarios.
 
 # Matrices
 
@@ -93,7 +93,7 @@ Resident matrices include:
 - Parking: output/resident/parking/
 - Mode Choice: output/resident/mode (for logsums and probabilities)
 - Destination Choice: output/resident/dc (for logsums and probabilities)
-- PA trips: output/resident/trip_tables
+- PA trips: \output\resident\trip_matrices\
 
 The PA trip matrices above contain cores from MC and DC. For example:
 - dc_v0: person trip matrix from DC for the v0 segment
