@@ -47,6 +47,8 @@ This directory contains many useful maps, tables and matrices including:
 - Maps (VOC, speed, count difference)
 - Daily parking matrix
 - Resident HB and NHB destination choice and mode choice summaries 
+  -HB mode shares - The table output\_summaries\resident_hb\hb_trip_mode_shares.csv contains home based trips by mode (sov, hov2, hov3,auot_pay, schools_bus, other_auto (non home auto), and the transit modes.  Although some HBU trips may originate from the home, since the model has separate university model, these trips are not included in this summary, however, they are included in the PA trip aggregation
+
 - Link summaries (congested VMT, VHT, delay and demand)- For congested VMT, note that the congested VMT in this file (\scenarios\2050\output\_summaries\roadway_tables) is based off of a VoCD >.75. The congested VMT included in the VMT_Delay_by_xx file (\scenarios\2050\output\_summaries\VMT_Delay) is based off of a VoCD of >1.0.  For scenario comparison purposes, the congested VMT in the roadway_tables folder should be used.
 - Transit summaries (ridership, passenger miles and hours, transit flow by link)
 - VMT and delay (delay, VMT, and VMT impacted by congestion)
