@@ -121,14 +121,11 @@ TRMG2 generates disaggregate results and users may want to combine outputs for a
 
 - Using the tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Matrix Aggregation –> Motorized Trip Matrix Aggregation
+![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/182821cf-c0da-4535-8f6c-89aa368502a4)
 
-![](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/Nita/WikiImages/agg.png)
-
-  - Outputs from the scenario selected in the G2 interface will be aggregated.
-
-- Output
-  - The outputs are saved in the new scenario directory: \output\_summaries\PersonTrip_aggregation
-  - PA motorized trip tables for each time period and daily are created
+  - Output
+  - The outputs are saved in the scenario directory: \output\_summaries\PersonTrip_aggregation\pa_mototrip_matrix_daily.mtx
+  - PA motorized person trip tables for each time period and daily are created. The trip tables include HBW, HBSch, HBO and HBU.
 
 ## Nonmotorized Trip Matrix Aggregation
 TRMG2 generates disaggregate results and users may want to combine outputs for analysis. This tool mimics a traditional trip based model by restructuring nonmotorized production-attraction person trip matrices (resident, university, and non-home based) into 5 trip purposes: HBW, HBSch, HBO, HBU, and NHB.
