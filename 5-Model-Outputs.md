@@ -321,7 +321,7 @@ flows for parkwalk and parkshuttle
 hb_trip_mode_shares.csv
 </td>
 <td style="text-align:left;">
-total HB trips by trip type and mode
+total HB person trips by trip type and mode for the resident trip models only. This table does not include HBU trips. While some HBU trips may originate from the home, they are developed in a separate HBU model, and are reported separately.
 </td>
 </tr>
 <tr>
