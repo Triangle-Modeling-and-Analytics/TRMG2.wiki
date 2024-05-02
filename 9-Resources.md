@@ -111,10 +111,10 @@ Trip types have the following pattern:
 The parking model component of the TRMG2 determines where auto travelers will park and either walk or take transit to their ultimate destination. The model is only applied to CBD and university areas where parking is generally limited and requires payment. There are eight parking districts
 
 - 1 - Carrboro
-- 2. UNC (including remote parking areas)
-- 3. Durham Downtown
-- 4. Duke University
-- 5. NCSU (Main Campus, Centennial Campus and Fairgrounds PnR)
-- 6. NCCU
-- 7. Raleigh Downtown
-- 8. Hillsborough
+- 2 - UNC (including remote parking areas)
+- 3 - Durham Downtown
+- 4 - Duke University
+- 5 - NCSU (Main Campus, Centennial Campus and Fairgrounds PnR)
+- 6 - NCCU
+- 7 - Raleigh Downtown
+- 8 - Hillsborough
