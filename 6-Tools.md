@@ -63,6 +63,26 @@ converged travel demand and use the Fixed OD assignment utility.
   New roadway map summaries are created along with summary tables. These can be
   used to measure and observe the impact of the project.
 
+## Fixed OD (Multiple Projects)
+
+This is an extension of the Fixed OD tool that allows the user to run many single-project scenarios. For example, you might have 10 projects and you want to run 10 scenarios (one for each project).
+
+The tool requires two things:
+
+1. A fully-run scenario used as the reference.
+2. A list of projects to be analyzed.
+
+<img width="247" alt="image" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/10221750/6a0263aa-21e4-4ecd-8def-725a39a2ae0f">
+
+The reference scenario could be the base year or a future existing+committed scenario. The project list contains projects not included in that scenario.
+
+The result of the run will be many different scenarios folders based on the reference scenario. In the image below, the base_2020 scenario was the reference.
+
+<img width="131" alt="image" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/10221750/efc288be-a81a-4340-b392-c8128b64d14c">
+
+In each folder, you'll have the same outputs and summaries produced by the fixed OD tool.
+
+
 # Accessibility Analysis
 
 ## Population and employment accessibility
