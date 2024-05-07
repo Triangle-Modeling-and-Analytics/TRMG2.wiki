@@ -65,6 +65,8 @@ converged travel demand and use the Fixed OD assignment utility.
 
 ## Fixed OD (Multiple Projects)
 
+<img width="461" alt="image" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/10221750/fac16ddf-8548-4b8a-b157-3ce5341de2b0">
+
 This is an extension of the Fixed OD tool that allows the user to run many single-project scenarios. For example, you might have 10 projects and you want to run 10 scenarios (one for each project).
 
 The tool requires two things:
