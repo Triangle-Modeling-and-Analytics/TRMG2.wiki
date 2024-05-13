@@ -74,9 +74,10 @@ The tool requires two things:
 1. A fully-run scenario used as the reference.
 2. A list of projects to be analyzed.
 
-<img width="247" alt="image" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/10221750/6a0263aa-21e4-4ecd-8def-725a39a2ae0f">
+<img width="357" alt="image" src="https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/10221750/89290ca2-09f8-46f2-b0cc-c69c15f30adb">
 
-The reference scenario could be the base year or a future existing+committed scenario. The project list contains projects not included in that scenario.
+The reference scenario could be the base year, a future existing+committed scenario, or a full MTP scenario. The project list contains the project IDs to be analyzed individually. The radio button specifies whether projects in the list should be added to the reference scenario
+or removed. The tool will check that projects to add don't exist in the reference scenario and that projects to remove do exist.
 
 The result of the run will be many different scenarios folders based on the reference scenario. In the image below, the base_2020 scenario was the reference.
 
