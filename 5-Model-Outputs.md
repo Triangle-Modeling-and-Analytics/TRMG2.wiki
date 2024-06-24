@@ -143,7 +143,7 @@ total number of households within each of the 5 household strata
 overall_mode_shares_bycounty.bin
 </td>
 <td style="text-align:left;">
-combines all travel markets (resident, univ, trucks, etc) into total mode share in the model. total trips by mode and county.
+combines all travel markets (resident, university, trucks, airport, external, etc) into total mode share in the model. total trips by mode and county.
 </td>
 <tr>
 <td style="text-align:left;">
@@ -152,7 +152,7 @@ combines all travel markets (resident, univ, trucks, etc) into total mode share 
 overall_mode_shares_bytaz.bin
 </td>
 <td style="text-align:left;">
-combines all travel markets (resident, univ, trucks, etc) into total mode share in the model. total trips by mode and TAZ. 
+combines all travel markets (resident, university, trucks, airport, external, etc) into total mode share in the model. total trips by mode and TAZ. 
 </td>
 </tr>
 <tr>
