@@ -23,6 +23,9 @@
 * Get familiar with the wiki which contains LOTS of helpful information. 
 * Interesting and potentially helpful information on POPULATION is located in the Population synthesis files output\resident\population_synthesis and scenario se data bin file output\sedata\scenario_se.bin
 * Interesting and potentially helpful information on the NETWORK is located within the output network \output\networks\scenario_links.dbd.
+* The Feedback Convergence for DC and MC is currently set at 0.1% with a maximum number of iterations of 5.  Currently, a typical model run using 0.1% convergence and the “hot start” speeds (initial congested speeds instead of posted speeds) results in a convergence after three iterations. For preliminary model/scenario work, changing the closure to 1.0% reduces the number of feedback iterations by one, and, depending on the computer being used, can reduce a model run time by up to 25%. This lessened convergence has minimal impact on vehicle assignment and other output model performance measures. It is recommended that once a final scenario is determined, that the Feedback Convergence be reset to the default of 0.1%.
+![image](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/assets/71019177/d3306a2f-994a-454d-aae7-377207bdd262)
+
 
 ## Others
 * To test how the model reacts to a small network or sedata modification, use the Fixed OD Assignment Tool. First, create the new scenario, then within the scenario input folder, make the network changes within the scenario links layer, scenario_se.bin file, etc. And then utilize the tool. The model will complete in significantly less time than completing an entire new model run.
