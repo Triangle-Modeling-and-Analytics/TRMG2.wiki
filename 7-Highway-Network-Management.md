@@ -20,12 +20,17 @@ This layer is in the "master/networks" folder.
 The layer contains fields for base and project attributes. **All future year projects should be coded within this layer, using the coding guidance provided below.** There is space for links to have up to 5 associated projects.
 Note that the master route system is built off of the master link layer.  
 
-# RoadwayProjectList.csv
+# Roadway Project List
 
-Each scenario must have a copy of this file as an input.  It is located in the
-top level of the scenario directory.
+Each scenario must provide a copy of roadway project list(s). It is located in the
+top level of the scenario directory. Different model versions requires slightly different input:
+* v1 series models: a combined project list named "RoadwayProjectList.csv" is required to build a scenario.
+* v2 series models: 
+  * Provide both "RoadwayProjectList_CAMPO.csv" and "RoadwayProjectList_DCHC.csv": if both projects are present, G2 will combine two lists automatically to build scenario network
+  * Provide only "RoadwayProjectList.csv": if MPO project lists are missing, G2 will look for this combined list to build scenario network
 
-![PList Location](images/roadway_manager/project_list_location.png)
+
+![Capture](https://github.com/user-attachments/assets/0f096885-b10c-4635-a3b8-ae7d6994dcea)
 
 The file contains a single column named "ProjID" along with a list of project
 IDs that will be included in the scenario. Note that the order projects appear is important. Projects should be listed in the order that they will be implemented. The attributes associated with the link’s last project will be used to update values. See Project Coding for further details.
