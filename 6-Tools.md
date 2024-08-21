@@ -437,3 +437,10 @@ This tool calculates total daily VMT of the markets specified in the earlier ste
   - Outputs are saved here: \output\_summaries\VMT_TIA 
   - The following file is generated: 
     - Link_vmt.csv: it will include total daily link VMT for each markets and scenario.
+
+# Non-motorized Project Evaluation Enhancement
+ITRE has enhanced the TRMG2 to include speed override fields for both walking and biking. These fields are intended to increase walk/bike speeds where sidewalks, bike lanes, and other infrastructure has been built to support these modes. “Unincluded attributes” is a phrase most commonly used when discussing the rail mode, because most models do not understand things like safety, cleanliness, or reliability. Instead, bonus time is given to rail to approximate the value of these features.
+
+In the same way, walk and bike speed can now be increased to approximate the value of safety, attractiveness, or other attributes that might induce more people to walk. By default, these field values are null and walk/bike speeds default to 3mph and 15mph, respectively.
+
+Currently, this feature is intended for scenario testing only. The base year network has not been updated to reflect a full sidewalk or bike lane inventory, and the model has not been calibrated to account for these changes. This should be considered as a future improvement to the model, but for now these fields can be used to measure non-motorized project impacts.
