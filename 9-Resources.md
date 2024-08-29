@@ -106,10 +106,10 @@ Trip types have the following pattern:
 ## Market Segments
 
 - v0: zero-vehicle
-- ilvi: income-low; vehicle-insufficient
-- ilvs: income-low; vehicle-sufficient
-- ihvi: income-high; vehicle-insufficient
-- ihvs: income-high; vehicle-sufficient
+- ilvi: income-low (lower than 750k); vehicle-insufficient
+- ilvs: income-low (lower than 750k); vehicle-sufficient
+- ihvi: income-high (higher than 750k); vehicle-insufficient
+- ihvs: income-high (higher than 750k); vehicle-sufficient
 
 ## Parking Districts
 The parking model component of the TRMG2 determines where auto travelers will park and either walk or take transit to their ultimate destination. The model is only applied to CBD and university areas where parking is generally limited and requires payment. There are eight parking districts
