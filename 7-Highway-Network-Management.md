@@ -136,6 +136,8 @@ Because future toll gantry locations are unknown, for future toll links (NC540 f
 
 For Managed Lane projects, the same toll values were used. Note that because of the model structure (congestion and delay are calculated differently and this impacts how traffic is assigned to parallel facilities), the managed lanes had very low assignments. Toll rates may be revisited in the future.
 
+If toll rates change in the future (e.g. removal of tolls, tolling existing non-tolled links, etc), chnages will need to be made in the sceanrio network instead of the master links layer.
+ 
 ## Ramps
 
 TRMG2 treats ramps differently than other roadway types. Capacities for ramps are not required. During a model 
