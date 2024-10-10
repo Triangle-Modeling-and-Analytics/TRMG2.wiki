@@ -26,7 +26,7 @@ Each scenario must provide a copy of roadway project list(s). It is located in t
 top level of the scenario directory. Different model versions requires slightly different input:
 * v1 series models: a combined project list named "RoadwayProjectList.csv" is required to build a scenario.
 * v2 series models: 
-  * Provide both "RoadwayProjectList_CAMPO.csv" and "RoadwayProjectList_DCHC.csv": if both projects are present, G2 will combine two lists automatically to build scenario network
+  * Provide both "RoadwayProjectList_CAMPO.csv" and "RoadwayProjectList_DCHC.csv": if both project lists are present, G2 will combine two lists automatically to build scenario network
   * Provide only "RoadwayProjectList.csv": if MPO project lists are missing, G2 will look for this combined list to build scenario network
 
 
