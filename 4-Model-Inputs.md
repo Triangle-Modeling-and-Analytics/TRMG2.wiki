@@ -67,7 +67,7 @@ scenario_se.bin
 <td style="text-align:left;">
 TAZ-level socio-economic data including HH, pop, population descriptive
 variables, employment, univ stud, K12 stud, parking data, external
-station perc
+station percent. Future year data comes from a CommunityViz allocation run and is added to the base year SE data. Adjustments in HH's or HH_pop can be made using the 'Update SE Data Tool'. When changing HH or HH_Pop in a TAZ, it is important to keep the HH / HH_Pop ratio consistent within that TAZ. For example, in a TAZ if you initially have 366 HHs and 1277 HH_Pop and want to reduce HH_Pop by 1000, then HHs should be reduced by a similar margin; the new HHs would be 80. Also note that each county has a specific HH, HH_Pop and employment control total. The  'Update SE Data Tool' will automaticall make adjustents to other TAZs in the same county to maintain these control totals.
 </td>
 <td style="text-align:left;">
 Census, MPOs, TJCOG (CommunityViz)
