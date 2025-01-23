@@ -444,3 +444,44 @@ ITRE has enhanced the TRMG2 to include speed override fields for both walking an
 In the same way, walk and bike speed can now be increased to approximate the value of safety, attractiveness, or other attributes that might induce more people to walk. By default, these field values are null and walk/bike speeds default to 3mph and 15mph, respectively.
 
 Currently, this feature is intended for scenario testing only. The base year network has not been updated to reflect a full sidewalk or bike lane inventory, and the model has not been calibrated to account for these changes. This should be considered as a future improvement to the model, but for now these fields can be used to measure non-motorized project impacts.
+
+# Communities of Concern Tool
+The CoC tool allows the user to select various combinations of communities of concern and then generate statistics about them. After a scenario has been run, the tool can be used from the drop-down menu:
+
+![image](https://github.com/user-attachments/assets/99cbfc52-d290-43e9-9393-b73522e4f55e)
+
+When the tool opens, a few options are available:
+
+![image](https://github.com/user-attachments/assets/a8ca1697-dec9-49c2-a7b7-c0374a619b9c)
+
+  * CoC definition file
+    * A simple CSV that establishes the communities of concern and assigns TAZs to each.
+  * Select zones using
+    * Selected categories: the user can select from the listed categories (hold Control).
+    * Number of categories: zones that match at least N number of categories will be selected.
+  * Combine categories using
+    * If using selected categories, "and" means a zone must match all categories while "or" means any category.
+  * MPO Filter
+    * Select which MPO(s) or neither MPO
+
+Press "Run" to run the analysis
+
+## Output
+
+All outputs are written to the scenarios "output/_summaries/coc" folder. A separate folder is created for each unique analysis run:
+
+![image](https://github.com/user-attachments/assets/e2c5ebe7-7cc4-4004-ad6f-c54a217c8723)
+
+Each analysis generates maps and summary tables:
+
+![image](https://github.com/user-attachments/assets/d5f19213-f96a-4c15-b7b1-123bfaf6c464)
+
+Example summary map:
+
+![image](https://github.com/user-attachments/assets/a3a245b9-35e5-477a-b7e3-09e9e7079487)
+
+Example summary table:
+
+| DC  | Population | HoT      | HoT_per_capita | Delay   | Delay_per_capita |
+|-----|------------|----------|----------------|---------|------------------|
+| CoC | 1235.14    | 27.52047 | 0.022281       | 0.31658 | 0.000256         |
