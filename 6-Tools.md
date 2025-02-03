@@ -485,3 +485,35 @@ Example summary table:
 | DC  | Population | HoT      | HoT_per_capita | Delay   | Delay_per_capita |
 |-----|------------|----------|----------------|---------|------------------|
 | CoC | 1235.14    | 27.52047 | 0.022281       | 0.31658 | 0.000256         |
+
+Example dc skim file
+
+Matrix |  Description
+-- | --|
+CongTime | -| 
+FFTime (Skim) |  -|
+CongLength (Skim) | -| 
+HBW_Trips |  -|
+All_Trips |  -|
+TransitTime |  -|
+WalkTime |  -|
+NonAutoTime |  -|
+Employment |  -|
+CoC_dc |  -|
+CoC_HBW_Trips |  -|
+CoC_All_Trips |  -|
+CoC_HBW_HoT |  -|
+CoC_All_HoT |  -|
+CoC_MPO |  -|
+CoC_HBW_MPO_Trips |  -|
+CoC_HBW_MPO_HoT |  -|
+CoC_HBW_Delay |  -|
+CoC_All_Delay |  -|
+CoC_All_MPO_Delay |  -|
+CoC_HBW_CongVMT |  -|
+CoC_All_CongVMT |  -|
+CoC_Jobs_auto |  -|
+CoC_Jobs_walk |  -|
+CoC_Jobs_transit |  -|
+CoC_Jobs_nonauto |  -|
+
