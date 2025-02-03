@@ -480,11 +480,25 @@ Example summary map:
 
 ![image](https://github.com/user-attachments/assets/a3a245b9-35e5-477a-b7e3-09e9e7079487)
 
-Example summary table:
+Example AM_per_capita_metrics.csv summary table:
 
-| DC  | Population | HoT      | HoT_per_capita | Delay   | Delay_per_capita |
-|-----|------------|----------|----------------|---------|------------------|
-| CoC | 1235.14    | 27.52047 | 0.022281       | 0.31658 | 0.000256         |
+| DC  | Population | HoT      | HoT_per_capita | Delay   | Delay_per_capita|Avg_HBW_TravelTime|CoC_TAZs_in_Geo|CoC_TAZs_w_TT_lt_Avg|Avg_Delay_per_capita|CoC_TAZs_w_DPC_lt_Avg
+|-----|----------|--------|-----|----------|-----|------|--------|------|----|---
+| CoC | 1,688,208| 58,766 | .035| 8,425.27 | .005|18.475|1,302.00|756.00|.005|793
+
+Field |  Description
+-- | --|
+DC | -| 
+Population | -| 
+HoT| -| 
+HoT_per_capita | -| 
+Delay  | -| 
+Delay_per_capita | -| 
+Avg_HBW_TravelTime | -| 
+CoC_TAZs_in_Geo | -| 
+CoC_TAZs_w_TT_lt_Avg | -| 
+Avg_Delay_per_capita| -| 
+CoC_TAZs_w_DPC_lt_Avg | -| 
 
 Example dc skim file
 
