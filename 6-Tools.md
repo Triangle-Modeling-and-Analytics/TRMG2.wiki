@@ -488,46 +488,32 @@ Example AM_per_capita_metrics.csv summary table:
 
 Field |  Description
 -- | --|
-DC | -| 
-Population | -| 
-HoT| -| 
-HoT_per_capita | -| 
-Delay  | -| 
-Delay_per_capita | -| 
-Avg_HBW_TravelTime | -| 
-CoC_TAZs_in_Geo | -| 
-CoC_TAZs_w_TT_lt_Avg | -| 
-Avg_Delay_per_capita| -| 
-CoC_TAZs_w_DPC_lt_Avg | -| 
+DC | Name of disadvantaged community (always 'CoC')| 
+Population | CoC population| 
+HoT| Hours of travel| 
+HoT_per_capita | HoT / CoC population| 
+Delay  | Hours of delay experienced by CoC| 
+Delay_per_capita | Delay / CoC population| 
+Avg_HBW_TravelTime | Average HBW travel time| 
+CoC_TAZs_in_Geo | # of TAZs that are CoC| 
+CoC_TAZs_w_TT_lt_Avg | CoC TAZs with < average travel time| 
+Avg_Delay_per_capita| Average delay per CoC population| 
+CoC_TAZs_w_DPC_lt_Avg | CoC TAZs with < average delay per capita| 
 
 Example dc skim file
 
 Matrix |  Description
 -- | --|
-CongTime | -| 
-FFTime (Skim) |  -|
-CongLength (Skim) | sum of only those links that are congested within each From/To TAZ trip pair. The length of any non-congested link in a From/To TAZ trip pair is not added to this congested length| 
-HBW_Trips |  -|
-All_Trips |  -|
-TransitTime |  -|
-WalkTime |  -|
-NonAutoTime |  -|
-Employment |  -|
-CoC_dc |  -|
-CoC_HBW_Trips |  -|
-CoC_All_Trips |  -|
-CoC_HBW_HoT |  -|
-CoC_All_HoT |  -|
-CoC_MPO |  -|
-CoC_HBW_MPO_Trips |  -|
-CoC_HBW_MPO_HoT |  -|
-CoC_HBW_Delay |  -|
-CoC_All_Delay |  -|
-CoC_All_MPO_Delay |  -|
-CoC_HBW_CongVMT |  -|
-CoC_All_CongVMT |  -|
-CoC_Jobs_auto |  -|
-CoC_Jobs_walk |  -|
-CoC_Jobs_transit |  -|
-CoC_Jobs_nonauto |  -|
+CongTime | Congested time| 
+FFTime (Skim) |  Freeflow time|
+CongLength (Skim) | total length of links that are congested| 
+HBW_Trips |  Home-based work trips|
+All_Trips |  All trips|
+TransitTime |  Transit Time|
+WalkTime |  Walk time|
+NonAutoTime |  Minimum of walk and transit time|
+Employment |  Total employment|
+COC |  Marks the origin as a CoC TAZ|
+
+The remaining fields calculate various metrics for only the CoC TAZs in the matrix. Their exact formulas can be found [here](https://github.com/Triangle-Modeling-and-Analytics/TRMG2/blob/main/src/19%20-%20Summaries.rsc#L2058).
 
