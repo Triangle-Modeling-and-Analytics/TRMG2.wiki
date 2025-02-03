@@ -492,7 +492,7 @@ Matrix |  Description
 -- | --|
 CongTime | -| 
 FFTime (Skim) |  -|
-CongLength (Skim) | -| 
+CongLength (Skim) | sum of only those links that are congested within each From/To TAZ trip pair. The length of any non-congested link in a From/To TAZ trip pair is not added to this congested length| 
 HBW_Trips |  -|
 All_Trips |  -|
 TransitTime |  -|
