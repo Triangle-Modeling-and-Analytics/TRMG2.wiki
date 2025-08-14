@@ -328,7 +328,7 @@ that by adjusting all non-modified zones to maintain the original totals.
 
 - Notes
   - Make sure there are no negative values after running this tool. If negative values are 
-  found, manually change these to zeros. This will be fixed in the next model version.
+  found, manually change these to the base year HH or employment for that TAZ. This will be fixed in the next model version.
 
 # Performance Measures
 
