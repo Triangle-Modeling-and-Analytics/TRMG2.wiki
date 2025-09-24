@@ -107,6 +107,14 @@ A third case is at the intersection of Walnut Street and Piney Plains.
 
 In nearly every case, turn penalties are avoided by editing the link layer.
 
+## U-Turns
+
+By default, G2 prohibits u-turns.  U-turns are defined as any turn less than 15 degrees. Such cases may occur at nodes or median links connecting opposite directions of bifurcated facilities.  Care should be taken to make sure that the angle of connection is greater than 15 degrees.  Here is a sample of coding that will allow u-turns.
+
+<img width="1183" height="539" alt="image" src="https://github.com/user-attachments/assets/aa76aea3-9d3f-476a-bc8f-95a9fd70dade" />
+
+
+
 ## Toll Facilities
 
 For all toll facilities, enter the toll cost in the base fields TollCostT/TollCostNT and 
