@@ -307,7 +307,9 @@ that by adjusting all non-modified zones to maintain the original totals.
 - Using the Tool
   Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Update SE Data
 
-  ![UI](images/se_update_tool/ui.png)
+ 
+<img width="524" height="392" alt="image" src="https://github.com/user-attachments/assets/e5f5f8e8-3032-41f6-9ff5-a9d971c8ff31" />
+
 
 - Input
   - Original SE: the original SE data file (e.g. se_2055) which is used to calculate county
