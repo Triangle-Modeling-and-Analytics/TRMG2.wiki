@@ -301,7 +301,7 @@ those disparate edits back together.
 ## Update SE data
 
 For some applications, a modeler may want to increase the employment or housing
-in several zones while maintaining the county-level totals. This tool facilitates
+in several zones while maintaining the county-level control totals. This tool facilitates
 that by adjusting all non-modified zones to maintain the original totals.
 
 - Using the Tool
@@ -310,11 +310,11 @@ that by adjusting all non-modified zones to maintain the original totals.
   ![UI](images/se_update_tool/ui.png)
 
 - Input
-  - Original SE: the original SE data file which is used to calculate county
+  - Original SE: the original SE data file (e.g. se_2055) which is used to calculate county
     control totals. It is not modified by the tool.
-  - New SE: new SE data where some zones have been modified. This file is modified by the user and the tool. When changing HH or HH_Pop in a TAZ, it is important to keep the HH / HH_Pop ratio consistent within that TAZ.  For example, in a TAZ if you initially have 366 HHs and 1277 HH_Pop and want to reduce HH_Pop by 1000, then HHs should be reduced by a similar margin; the new HHs would be 80.
-  - Base SE: Optional argument that if provided, only the growth since the base year
-    is modified (no zone will have less than base year se data). This file is NOT modified, but is only used to determine the growth between the base and original SE data to determine which TAZs should be changed in the New SE file.
+  - New SE: new SE data where some zones have been modified. This file is modified by the user. When changing HH or HH_Pop in a TAZ, it is important to keep the HH_Pop / HH ratio consistent within that TAZ.  For example, in a TAZ if you initially have 366 HHs and 1277 HH_Pop and want to reduce HH_Pop by 1000, then HHs should be reduced by a similar margin by calculating the ppDU for that particular TAZ (HH_pop/HH); the new HHs would be 80.
+  - Base SE: Used to calculate the growth since the base year by both TAZ and developing the control totals for each category by county.
+    This file is NOT modified, but is only used to determine the growth between the base and original SE data to determine which TAZs should be changed in the New SE file.
   - TAZ Layer: Defaults to the master TAZ layer. The TAZ layer is not modified,
     and is only used to lookup the county for each zone.
 
@@ -324,11 +324,16 @@ that by adjusting all non-modified zones to maintain the original totals.
     - Employment fields
 
 - Output
-  - The 'New SE' file is modified by the tool to preserve county-level totals.
+  - The Original SE and new SE files are not modified by the tool. The adjusted numbers by TAZ and category are written to a new file that is based on the new SE file name: e.g. se_2055_DP2_testFranklin_update.bin.
 
 - Notes
-  - Make sure there are no negative values after running this tool. If negative values are 
-  found, manually change these to the base year HH or employment for that TAZ. This will be fixed in the next model version.
+  - Adjsutments are made in two ways.
+  - 1. If there is enough growth by county by catgegory (e.g. HH, HH_pop, etc), to accomodate the new growth allocated to a TAZ in the 'new SE' file, then each non-affected TAZ loses part of it's new growth based on a ratio of growth/total_growth*new se data. In no case should the SE data by catgegory be less than the value that is in the 'Base SE' file.
+  - 2. In some cases the new growth by category and TAZ will exceed the available allocation by county.  In this case, the new growth will be accepted for the adjusted TAZs.  In the GUI, the user will also be asked to enter a factor for cases when the new growth exceeds the allocation in any one category by county.  Factors between 0 and 1 can be entered.  In all cases below, the totals in the new_SE will be more than the original control total by county and category.
+       -2a. a factor of 0 should keep the base_SE values for each TAZ and the new total of any category affected will be the base_SE value plus the new SE in any adjusted TAZ.
+       -2b. a factor of .5 should keep the base_SE values plus half of the growth between base_SE and the original_SE and the new total of any category affected will be the base_SE value plus one half of the growth by TAZ plus the new SE in any adjusted TAZ.
+       -2c. a factor of 1 should keep the base_SE values plus all of the growth between base_SE and the original_SE and the new total of any category affected will be the base_SE value plus the full growth allocation plus the plus the new SE in any adjusted TAZ.
+
 
 # Performance Measures
 
