@@ -61,7 +61,7 @@ model run will result in an error.
 * **BOSSS** - Bus on Side Shoulder Speed is only used if busses are allowed to operate on the shoulder. The coded value is the maximum bus speed. In congested conditions, busses are only allowed to travel 15 mph faster than auto traffic.
 * **TollType** This can be Free (no tolls), HOT (tolls but HOV is free) or Toll (everyone pays a toll). Value of toll is in two separate fields based on whether the vehicle has a toll transponder or not.
 
-##Time of Day Tolls
+* **Time of Day Tolls**
 The model allows for modifying the toll by link by TOD.  Currently, a link can be designated as a toll link by specifting the TollType = "Toll".  A project link can also be designated a toll link by specifying the p1-p4TollType field = "Toll".  However, for each toll link (whether a base link or a project link), the toll cost (TollCostT or TollCostNT) can only be specified as a base year attribute. For example, if a new toll link is in the master network with an ABLane/BALane = -99, the toll cost field must also be included as it can't be specified as a p1-p4 project attributes. With the release of the model for the 2055 adopted MTP, TOD factors can now be specified for each toll link by giving it TollProfile code of 1-5 which is specified in the ..\master\networks\toll_profile_factors.csv. Note that in order for the model to run correctly with the new TOD toll, all toll links with a TollCostT/TollCostNT greater than 0.00 must have a TollProfile code of 1-5.  
 
 ## Capacity 
