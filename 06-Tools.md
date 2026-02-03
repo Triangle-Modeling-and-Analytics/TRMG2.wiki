@@ -374,6 +374,20 @@ This tool copies data from each of a model run's .csv files into the \output\_su
   - Note that if the tool cannot locate a file listed in this table -- concatenate_tablenames.csv -- it will create a warning note, but will continue running. If this happens, just click through the warnings.  
   - Each time the tool is run, the concatenate_summary.csv output file will be overwritten with new data. Rename the file or save as an .xlsx file in order to keep the previous results.  
 
+## Highway Buffer Performance
+This tool selects all links within a user-defined buffer distance of an identified corridor (set of links) and sums attributes (volumes, capacities. delays, etc).
+
+- Using the Tool
+  - First, a link ID CSV file needs to be created. A simple way to do so is to open the network and select all desired links. Copy the selected link IDs to an empty spreadsheet and save it as CSV format. The output summary will be named after this CSV file so please make it descriptive. For instance, an identified corridor on US 70 can be called "us70.csv". Note: this CSV file must not have a header.
+  - Using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on. 
+  - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Performance Measures -> Highway Buffer Performance
+  - Choose the link ID CSV you just created.
+  - Choose the desired buffer distance.
+
+- Output
+  - Outputs are saved here: \output\_summaries\Highway_Buffer_Performance  
+
+
 # TIA Site Analysis
 **CAUTION: Do not run this tool prior to reading the study report documenting this process. The report is titled Using Vehicle Miles Traveled as a Metric for Evaluating the Transportation Impacts of Land Use Changes located here.**
 [TIA Final Report.pdf](https://github.com/user-attachments/files/15916765/TIA.Final.Report_091823.pdf)
