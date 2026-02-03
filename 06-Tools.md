@@ -383,6 +383,7 @@ This tool selects all links within a user-defined buffer distance of an identifi
   - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Performance Measures -> Highway Buffer Performance
   - Choose the link ID CSV you just created.
   - Choose the desired buffer distance.
+<img width="1108" height="831" alt="image" src="https://github.com/user-attachments/assets/80424d9f-b39f-4cee-832c-77e3a7b99b8f" />
 
 - Output
   - Outputs are saved here: \output\_summaries\Highway_Buffer_Performance  
