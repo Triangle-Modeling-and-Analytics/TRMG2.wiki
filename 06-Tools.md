@@ -375,19 +375,23 @@ This tool copies data from each of a model run's .csv files into the \output\_su
   - Each time the tool is run, the concatenate_summary.csv output file will be overwritten with new data. Rename the file or save as an .xlsx file in order to keep the previous results.  
 
 ## Highway Buffer Performance
-This tool selects all links within a user-defined buffer distance of an identified corridor (set of links) and sums attributes (volumes, capacities. delays, etc).
+This tool selects all links within a user-defined buffer distance of an identified corridor (set of links) or a node(s) and sums attributes (volumes, capacities. delays, etc). For links that cross the buffered area, the links are clipped.
+<img width="614" height="384" alt="image" src="https://github.com/user-attachments/assets/d75d41d9-f60f-4bf4-8226-9251614f3c26" />
 
 - Using the Tool
-  - First, a link ID CSV file needs to be created. A simple way to do so is to open the network and select all desired links. Copy the selected link IDs to an empty spreadsheet and save it as CSV format. The output summary will be named after this CSV file so please make it descriptive. For instance, an identified corridor on US 70 can be called "us70.csv". Note: this CSV file must not have a header.
-  - Using the Model dropdown menu in the TRMG2 interface, select the scenario to apply this tool on. 
+  - First, a link or node ID CSV file needs to be created. A simple way to do so is to open the network and select all desired links or selected node(s). Copy the selected link/node IDs to an empty spreadsheet and save it as CSV format. The output summary will be named after this CSV file so please make it descriptive. For instance, an identified corridor on US 70 can be called "us70.csv". Note: this CSV file must not have a header.
+  - Using the Model drop down menu in the TRMG2 interface, select the scenario to apply this tool on. 
   - Find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Performance Measures -> Highway Buffer Performance
   - Choose the link ID CSV you just created.
   - Choose the desired buffer distance.
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/80424d9f-b39f-4cee-832c-77e3a7b99b8f" />
+<img width="623" height="452" alt="image" src="https://github.com/user-attachments/assets/73ef4564-8b89-433c-a2c9-0b309d3c55db" />
 
 - Output
   - Outputs are saved here: \output\_summaries\Highway_Buffer_Performance  
+  - Using the node option allows you to analyze the measures at an intersection 
+<img width="692" height="647" alt="image" src="https://github.com/user-attachments/assets/2e24867a-e562-4893-926f-47eabfe29a73" />
 
+  - Various buffer distances are provided. If the buffer distance is .005, this allows for the summary of measures focusing on the corridor in question with minimal other links included. A buffer distance of .25 mile would be good for an intersection analysis.  For corridors, a buffer distance of .50 mile would work well. 
 
 # TIA Site Analysis
 **CAUTION: Do not run this tool prior to reading the study report documenting this process. The report is titled Using Vehicle Miles Traveled as a Metric for Evaluating the Transportation Impacts of Land Use Changes located here.**
