@@ -15,8 +15,8 @@ specific zones or districts (using district2 field) and uses aggregation to impr
   ![UI](images/desire_lines/pic1.png)
 
 - Input
-  - Origin or Destination (flows to or from selected zones)
-  - Aggregation (selected zones aggregated to the district2 field or remain separate)
+  - Origin or Destination - shows flows to or from selected zones. 
+  - Aggregation - origin/destination trips will show from selected zones or aggregated to a new temporary area made up of the selected TAZs. The origin/destination trips to/from the selected zones/districts or will always be aggregated at the district2 level.
   - Create Selection Set (opens a map to select the zone(s) of interest)
   - Time of Day (select which time period to view)
   - Mode (select which mode of travel to view)
