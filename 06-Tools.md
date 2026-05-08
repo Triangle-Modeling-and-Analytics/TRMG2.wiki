@@ -7,7 +7,7 @@ Tools are embedded in TRMG2 and no further installation required. The user can r
 This tool facilitates the creation of desire line maps that are easy to
 interpret. Desire line maps that show all trips between all zones are difficult
 to find meaningful patterns. This tool helps isolate flows to/from
-specific zones or districts and uses aggregation to improve map readability.
+specific zones or districts (using district2 field) and uses aggregation to improve map readability.
 
 - Using the Tool
   - Find it in the TRMG2 drop down menu: TRMG2 -> Tools -> Highway Analysis -> Desire Lines
@@ -16,7 +16,7 @@ specific zones or districts and uses aggregation to improve map readability.
 
 - Input
   - Origin or Destination (flows to or from selected zones)
-  - Aggregation (selected zones aggregated to a district or remain separate)
+  - Aggregation (selected zones aggregated to the district2 field or remain separate)
   - Create Selection Set (opens a map to select the zone(s) of interest)
   - Time of Day (select which time period to view)
   - Mode (select which mode of travel to view)
