@@ -336,6 +336,21 @@ that by adjusting all non-modified zones to maintain the original totals.
 - 2b. a factor of .5 should keep the base_SE values plus half of the growth between base_SE and the original_SE and the new total of any category affected will be the base_SE value plus one half of the growth by TAZ plus the new SE in any adjusted TAZ.
 - 2c. a factor of 1 should keep the base_SE values plus all of the growth between base_SE and the original_SE and the new total of any category affected will be the base_SE value plus the full growth allocation plus the plus the new SE in any adjusted TAZ.
 
+## Route Import
+This tool is used to import transit routes onto a selected highway layer. There are two types of input supported: transit RTS file or multiple GTFS text files. This tool can fix transit routes broken during highway editing and save time in transit editing if the route has GTFS file available from transit agency. 
+<img width="365" height="161" alt="image" src="https://github.com/user-attachments/assets/97885bc3-5e69-4367-8e2b-00d5b577e385" />
+
+- Using the Tool
+  - First, find the tool in the TRMG2 drop down menu: TRMG2 -> Tools -> Input Data Processing -> Route Import
+  - Select the highway link layer that you want to import the routes. 
+  - Add routes file. You can either import one RTS file or multiple GTFS text files. 
+  - Set buffer. The buffer size is only used if the inputs are GTFS files. If the tool cannot find available highway link at the exact location to place transit route, it will first try to find the minimum path within the buffer. If still not available, then the route will be placed on the highway links with minimum travel time. This is used to ensure transit route alignment is correct.
+
+- Output
+  - The route layer generated will be saved in the same directory as the highway layer.
+  - If importing RTS file, a creation report will be generated under the highway layer directory which summarized the difference between input and output route layer. 
+
+
 
 # Performance Measures
 
